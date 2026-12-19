@@ -1,0 +1,682 @@
+{
+  "config": {
+    "ac_line_source_columns": {
+      "angle_max": 1,
+      "angle_min": 0,
+      "b_from": 2,
+      "b_to": 3,
+      "r": 4,
+      "rate_a": 6,
+      "x": 5
+    },
+    "base_diameter": 5,
+    "batch_size": 1024,
+    "deep_layers": 6,
+    "dropout": 0.1,
+    "edge_features_unified": [
+      "angle_min",
+      "angle_max",
+      "r",
+      "x",
+      "rate_a",
+      "tap",
+      "shift",
+      "b_from",
+      "b_to",
+      "is_ac_line",
+      "is_transformer"
+    ],
+    "epochs": 60,
+    "graphgps_heads": 2,
+    "hidden": 64,
+    "layers": 3,
+    "learning_rate": 0.001,
+    "max_observed_n_minus_one_diameter": 6,
+    "models": "gcn,gat,deep_gat,local_gate,deep_local_gate,fixed_er,physical_er_gate,physical_er_feature,graphgps,st_d,st_a",
+    "node_features": [
+      "base_kV",
+      "bus_type",
+      "voltage_min",
+      "voltage_max"
+    ],
+    "patience": 12,
+    "physical_conductance": "AC line: 1/abs(x); transformer: 1/(abs(x)*abs(tap)); shift is retained as an edge feature but not used in conductance",
+    "resolved_device": "cuda",
+    "rwse_walk_length": 8,
+    "seeds": "42,43,44,45,46,47,48,49,50,51",
+    "split": "official 13500/750/750",
+    "transformer_handling": "separate schema mapped to common 11-column representation; tap modifies DC off-diagonal magnitude",
+    "transformer_source_columns": {
+      "angle_max": 1,
+      "angle_min": 0,
+      "b_from": 9,
+      "b_to": 10,
+      "r": 2,
+      "rate_a": 4,
+      "shift": 8,
+      "tap": 7,
+      "x": 3
+    },
+    "tuning": "none; one fixed budget for every model",
+    "weight_decay": 0.0001
+  },
+  "deviations": [],
+  "runs": {
+    "deep_gat": [
+      {
+        "best_epoch": 60,
+        "parameters": 109890,
+        "peak_memory_mb": 1046.19775390625,
+        "seconds": 555.6804794,
+        "seed": 42,
+        "test": {
+          "mae_mean": 0.009593951515853405,
+          "mae_per_target": [
+            0.011552896350622177,
+            0.0076350062154233456
+          ],
+          "rmse_mean": 0.01276567205786705,
+          "rmse_per_target": [
+            0.014928813092410564,
+            0.01060253195464611
+          ]
+        }
+      },
+      {
+        "best_epoch": 59,
+        "parameters": 109890,
+        "peak_memory_mb": 1046.19775390625,
+        "seconds": 559.1905852,
+        "seed": 43,
+        "test": {
+          "mae_mean": 0.009802086278796196,
+          "mae_per_target": [
+            0.01214381493628025,
+            0.007460357621312141
+          ],
+          "rmse_mean": 0.012837393209338188,
+          "rmse_per_target": [
+            0.015180464833974838,
+            0.010494322516024113
+          ]
+        }
+      },
+      {
+        "best_epoch": 59,
+        "parameters": 109890,
+        "peak_memory_mb": 1045.9326171875,
+        "seconds": 556.5352899000009,
+        "seed": 44,
+        "test": {
+          "mae_mean": 0.009315991774201393,
+          "mae_per_target": [
+            0.011479241773486137,
+            0.0071527427062392235
+          ],
+          "rmse_mean": 0.012396708130836487,
+          "rmse_per_target": [
+            0.014531786553561687,
+            0.01026163063943386
+          ]
+        }
+      },
+      {
+        "best_epoch": 60,
+        "parameters": 109890,
+        "peak_memory_mb": 1046.390625,
+        "seconds": 555.1690204999995,
+        "seed": 45,
+        "test": {
+          "mae_mean": 0.010168679989874363,
+          "mae_per_target": [
+            0.01232842169702053,
+            0.008008938282728195
+          ],
+          "rmse_mean": 0.013343868777155876,
+          "rmse_per_target": [
+            0.015986600890755653,
+            0.010701137594878674
+          ]
+        }
+      },
+      {
+        "best_epoch": 59,
+        "parameters": 109890,
+        "peak_memory_mb": 1046.2578125,
+        "seconds": 555.5201230000002,
+        "seed": 46,
+        "test": {
+          "mae_mean": 0.00958271324634552,
+          "mae_per_target": [
+            0.01142390351742506,
+            0.0077415225096046925
+          ],
+          "rmse_mean": 0.012672110460698605,
+          "rmse_per_target": [
+            0.014737769961357117,
+            0.010606450960040092
+          ]
+        }
+      },
+      {
+        "best_epoch": 53,
+        "parameters": 109890,
+        "peak_memory_mb": 1046.45068359375,
+        "seconds": 555.071989600001,
+        "seed": 47,
+        "test": {
+          "mae_mean": 0.00946480967104435,
+          "mae_per_target": [
+            0.01141357235610485,
+            0.007516047917306423
+          ],
+          "rmse_mean": 0.012947656214237213,
+          "rmse_per_target": [
+            0.015396280214190483,
+            0.010499031282961369
+          ]
+        }
+      },
+      {
+        "best_epoch": 58,
+        "parameters": 109890,
+        "peak_memory_mb": 1046.45068359375,
+        "seconds": 555.3963669999976,
+        "seed": 48,
+        "test": {
+          "mae_mean": 0.010372424498200417,
+          "mae_per_target": [
+            0.012905826792120934,
+            0.007839023135602474
+          ],
+          "rmse_mean": 0.013656705617904663,
+          "rmse_per_target": [
+            0.01657298393547535,
+            0.010740427300333977
+          ]
+        }
+      },
+      {
+        "best_epoch": 56,
+        "parameters": 109890,
+        "peak_memory_mb": 1046.53857421875,
+        "seconds": 555.0678542000023,
+        "seed": 49,
+        "test": {
+          "mae_mean": 0.009744765236973763,
+          "mae_per_target": [
+            0.011853409931063652,
+            0.007636120077222586
+          ],
+          "rmse_mean": 0.012949417345225811,
+          "rmse_per_target": [
+            0.015373799949884415,
+            0.010525034740567207
+          ]
+        }
+      },
+      {
+        "best_epoch": 58,
+        "parameters": 109890,
+        "peak_memory_mb": 1046.0498046875,
+        "seconds": 555.6550883999989,
+        "seed": 50,
+        "test": {
+          "mae_mean": 0.009605029597878456,
+          "mae_per_target": [
+            0.011291422881186008,
+            0.00791863538324833
+          ],
+          "rmse_mean": 0.012701863422989845,
+          "rmse_per_target": [
+            0.014741106890141964,
+            0.010662620887160301
+          ]
+        }
+      },
+      {
+        "best_epoch": 59,
+        "parameters": 109890,
+        "peak_memory_mb": 1046.19775390625,
+        "seconds": 554.977077399999,
+        "seed": 51,
+        "test": {
+          "mae_mean": 0.009866067208349705,
+          "mae_per_target": [
+            0.01160159520804882,
+            0.008130539208650589
+          ],
+          "rmse_mean": 0.013178979977965355,
+          "rmse_per_target": [
+            0.015565108507871628,
+            0.010792850516736507
+          ]
+        }
+      }
+    ],
+    "gat": [
+      {
+        "best_epoch": 59,
+        "parameters": 49410,
+        "peak_memory_mb": 630.81640625,
+        "seconds": 535.9049866999994,
+        "seed": 42,
+        "test": {
+          "mae_mean": 0.01215002965182066,
+          "mae_per_target": [
+            0.01513953972607851,
+            0.009160519577562809
+          ],
+          "rmse_mean": 0.016419891268014908,
+          "rmse_per_target": [
+            0.020946521311998367,
+            0.011893261224031448
+          ]
+        }
+      },
+      {
+        "best_epoch": 43,
+        "parameters": 49410,
+        "peak_memory_mb": 630.81640625,
+        "seconds": 491.41200899999967,
+        "seed": 43,
+        "test": {
+          "mae_mean": 0.012449121102690697,
+          "mae_per_target": [
+            0.015778949484229088,
+            0.009119291789829731
+          ],
+          "rmse_mean": 0.017030302435159683,
+          "rmse_per_target": [
+            0.022162744775414467,
+            0.01189785823225975
+          ]
+        }
+      },
+      {
+        "best_epoch": 60,
+        "parameters": 49410,
+        "peak_memory_mb": 630.65673828125,
+        "seconds": 536.0757819999999,
+        "seed": 44,
+        "test": {
+          "mae_mean": 0.01248135045170784,
+          "mae_per_target": [
+            0.015731828287243843,
+            0.009230872616171837
+          ],
+          "rmse_mean": 0.01670173555612564,
+          "rmse_per_target": [
+            0.021486276760697365,
+            0.011917195282876492
+          ]
+        }
+      },
+      {
+        "best_epoch": 57,
+        "parameters": 49410,
+        "peak_memory_mb": 630.931640625,
+        "seconds": 536.0215707999996,
+        "seed": 45,
+        "test": {
+          "mae_mean": 0.012024744413793087,
+          "mae_per_target": [
+            0.014545482583343983,
+            0.009504006244242191
+          ],
+          "rmse_mean": 0.016599364578723907,
+          "rmse_per_target": [
+            0.021151753142476082,
+            0.012046976014971733
+          ]
+        }
+      },
+      {
+        "best_epoch": 59,
+        "parameters": 49410,
+        "peak_memory_mb": 630.85302734375,
+        "seconds": 535.9667931999993,
+        "seed": 46,
+        "test": {
+          "mae_mean": 0.011891968548297882,
+          "mae_per_target": [
+            0.014675871469080448,
+            0.009108064696192741
+          ],
+          "rmse_mean": 0.01611025631427765,
+          "rmse_per_target": [
+            0.020399756729602814,
+            0.011820757761597633
+          ]
+        }
+      },
+      {
+        "best_epoch": 60,
+        "parameters": 49410,
+        "peak_memory_mb": 630.96826171875,
+        "seconds": 535.5497755999986,
+        "seed": 47,
+        "test": {
+          "mae_mean": 0.011995145119726658,
+          "mae_per_target": [
+            0.014888355508446693,
+            0.009101934731006622
+          ],
+          "rmse_mean": 0.016454247757792473,
+          "rmse_per_target": [
+            0.021082503721117973,
+            0.011825991794466972
+          ]
+        }
+      },
+      {
+        "best_epoch": 56,
+        "parameters": 49410,
+        "peak_memory_mb": 630.96826171875,
+        "seconds": 535.9791323000009,
+        "seed": 48,
+        "test": {
+          "mae_mean": 0.012307857163250446,
+          "mae_per_target": [
+            0.015180007554590702,
+            0.00943570677191019
+          ],
+          "rmse_mean": 0.016572263091802597,
+          "rmse_per_target": [
+            0.021183285862207413,
+            0.01196124218404293
+          ]
+        }
+      },
+      {
+        "best_epoch": 60,
+        "parameters": 49410,
+        "peak_memory_mb": 631.02099609375,
+        "seconds": 535.7789627000002,
+        "seed": 49,
+        "test": {
+          "mae_mean": 0.012142290361225605,
+          "mae_per_target": [
+            0.015062146820127964,
+            0.009222433902323246
+          ],
+          "rmse_mean": 0.016788974404335022,
+          "rmse_per_target": [
+            0.021708527579903603,
+            0.01186942309141159
+          ]
+        }
+      },
+      {
+        "best_epoch": 58,
+        "parameters": 49410,
+        "peak_memory_mb": 630.72705078125,
+        "seconds": 538.1153596000004,
+        "seed": 50,
+        "test": {
+          "mae_mean": 0.011745955795049667,
+          "mae_per_target": [
+            0.014285157434642315,
+            0.00920675415545702
+          ],
+          "rmse_mean": 0.01613634079694748,
+          "rmse_per_target": [
+            0.020377594977617264,
+            0.011895084753632545
+          ]
+        }
+      },
+      {
+        "best_epoch": 59,
+        "parameters": 49410,
+        "peak_memory_mb": 630.81640625,
+        "seconds": 535.5215933,
+        "seed": 51,
+        "test": {
+          "mae_mean": 0.012846563011407852,
+          "mae_per_target": [
+            0.016114696860313416,
+            0.009578430093824863
+          ],
+          "rmse_mean": 0.0171218141913414,
+          "rmse_per_target": [
+            0.0220191590487957,
+            0.01222447119653225
+          ]
+        }
+      }
+    ],
+    "gcn": [
+      {
+        "best_epoch": 58,
+        "parameters": 13314,
+        "peak_memory_mb": 129.7509765625,
+        "seconds": 562.5262318,
+        "seed": 42,
+        "test": {
+          "mae_mean": 0.01284714788198471,
+          "mae_per_target": [
+            0.016778061166405678,
+            0.008916234597563744
+          ],
+          "rmse_mean": 0.018037784844636917,
+          "rmse_per_target": [
+            0.02423982508480549,
+            0.011835746467113495
+          ]
+        }
+      },
+      {
+        "best_epoch": 60,
+        "parameters": 13314,
+        "peak_memory_mb": 129.7509765625,
+        "seconds": 530.9859987,
+        "seed": 43,
+        "test": {
+          "mae_mean": 0.012422194704413414,
+          "mae_per_target": [
+            0.016246439889073372,
+            0.008597949519753456
+          ],
+          "rmse_mean": 0.01792879030108452,
+          "rmse_per_target": [
+            0.02412904053926468,
+            0.011728538200259209
+          ]
+        }
+      },
+      {
+        "best_epoch": 59,
+        "parameters": 13314,
+        "peak_memory_mb": 129.74169921875,
+        "seconds": 528.6715583000005,
+        "seed": 44,
+        "test": {
+          "mae_mean": 0.012404294684529305,
+          "mae_per_target": [
+            0.016145680099725723,
+            0.008662908338010311
+          ],
+          "rmse_mean": 0.017774850130081177,
+          "rmse_per_target": [
+            0.023863287642598152,
+            0.011686412617564201
+          ]
+        }
+      },
+      {
+        "best_epoch": 60,
+        "parameters": 13314,
+        "peak_memory_mb": 129.759765625,
+        "seconds": 528.8982113000002,
+        "seed": 45,
+        "test": {
+          "mae_mean": 0.012544066645205021,
+          "mae_per_target": [
+            0.01624106429517269,
+            0.00884706899523735
+          ],
+          "rmse_mean": 0.017807122319936752,
+          "rmse_per_target": [
+            0.02382349781692028,
+            0.011790746822953224
+          ]
+        }
+      },
+      {
+        "best_epoch": 58,
+        "parameters": 13314,
+        "peak_memory_mb": 129.74560546875,
+        "seconds": 529.2519165000003,
+        "seed": 46,
+        "test": {
+          "mae_mean": 0.012592624872922897,
+          "mae_per_target": [
+            0.016263775527477264,
+            0.00892147421836853
+          ],
+          "rmse_mean": 0.017685098573565483,
+          "rmse_per_target": [
+            0.023702261969447136,
+            0.011667936109006405
+          ]
+        }
+      },
+      {
+        "best_epoch": 59,
+        "parameters": 13314,
+        "peak_memory_mb": 129.76220703125,
+        "seconds": 529.8416353000002,
+        "seed": 47,
+        "test": {
+          "mae_mean": 0.012485586106777191,
+          "mae_per_target": [
+            0.016073867678642273,
+            0.008897303603589535
+          ],
+          "rmse_mean": 0.017940983176231384,
+          "rmse_per_target": [
+            0.02403535321354866,
+            0.011846615001559258
+          ]
+        }
+      },
+      {
+        "best_epoch": 60,
+        "parameters": 13314,
+        "peak_memory_mb": 129.76220703125,
+        "seconds": 528.6155466999999,
+        "seed": 48,
+        "test": {
+          "mae_mean": 0.012570546939969063,
+          "mae_per_target": [
+            0.01630617305636406,
+            0.00883492175489664
+          ],
+          "rmse_mean": 0.01767125353217125,
+          "rmse_per_target": [
+            0.023672185838222504,
+            0.01167032029479742
+          ]
+        }
+      },
+      {
+        "best_epoch": 60,
+        "parameters": 13314,
+        "peak_memory_mb": 129.76513671875,
+        "seconds": 529.0515778999998,
+        "seed": 49,
+        "test": {
+          "mae_mean": 0.012512674555182457,
+          "mae_per_target": [
+            0.016336757689714432,
+            0.008688591420650482
+          ],
+          "rmse_mean": 0.017782239243388176,
+          "rmse_per_target": [
+            0.02386108785867691,
+            0.011703391559422016
+          ]
+        }
+      },
+      {
+        "best_epoch": 58,
+        "parameters": 13314,
+        "peak_memory_mb": 129.74560546875,
+        "seconds": 529.0166437999997,
+        "seed": 50,
+        "test": {
+          "mae_mean": 0.012853840366005898,
+          "mae_per_target": [
+            0.0169090423732996,
+            0.008798637427389622
+          ],
+          "rmse_mean": 0.018037445843219757,
+          "rmse_per_target": [
+            0.024227937683463097,
+            0.011846954002976418
+          ]
+        }
+      },
+      {
+        "best_epoch": 58,
+        "parameters": 13314,
+        "peak_memory_mb": 129.7509765625,
+        "seconds": 529.2306004000011,
+        "seed": 51,
+        "test": {
+          "mae_mean": 0.012638457119464874,
+          "mae_per_target": [
+            0.016425278037786484,
+            0.008851636201143265
+          ],
+          "rmse_mean": 0.017818819731473923,
+          "rmse_per_target": [
+            0.02385547384619713,
+            0.011782163754105568
+          ]
+        }
+      }
+    ],
+    "local_gate": [
+      {
+        "best_epoch": 60,
+        "parameters": 40149,
+        "peak_memory_mb": 262.92822265625,
+        "seconds": 529.3505602999976,
+        "seed": 42,
+        "test": {
+          "mae_mean": 0.010324938222765923,
+          "mae_per_target": [
+            0.012781930156052113,
+            0.007867947220802307
+          ],
+          "rmse_mean": 0.014693559147417545,
+          "rmse_per_target": [
+            0.018482917919754982,
+            0.010904200375080109
+          ]
+        }
+      },
+      {
+        "best_epoch": 59,
+        "parameters": 40149,
+        "peak_memory_mb": 262.92822265625,
+        "seconds": 532.3629574000006,
+        "seed": 43,
+        "test": {
+          "mae_mean": 0.010449233464896679,
+          "mae_per_target": [
+            0.013246788643300533,
+            0.007651678752154112
+          ],
+          "rmse_mean": 0.01473928615450859,
+          "rmse_per_target": [
+            0.018648851662874222,
+            0.010829719714820385
+          ]
+        }
+      }
+    ]
+  }
+}

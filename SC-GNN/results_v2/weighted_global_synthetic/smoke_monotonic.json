@@ -1,0 +1,338 @@
+{
+  "config": {
+    "analytic_verification_max_error": 5.960464477539063e-08,
+    "batch_size": 64,
+    "classification_threshold": 0.6188582181930542,
+    "device": "cuda",
+    "epochs": 10,
+    "learning_rate": 0.002,
+    "models": "local_weight,fixed_spanning,learned_spanning",
+    "output": "results_v2\\weighted_global_synthetic\\smoke_monotonic.json",
+    "patience": 5,
+    "resolved_device": "cuda",
+    "seeds": "42",
+    "test_graphs": 100,
+    "train_graphs": 200,
+    "val_graphs": 60,
+    "weight_decay": 1e-05
+  },
+  "references": {
+    "constant_mean": {
+      "feature_ood": {
+        "accuracy": 0.61,
+        "mae": 0.14127687533795832,
+        "r2": -0.08514558509232817,
+        "rmse": 0.17093923700438696
+      },
+      "id": {
+        "accuracy": 0.51,
+        "mae": 0.12215975135564804,
+        "r2": -0.0062042878159758175,
+        "rmse": 0.1451019716645506
+      },
+      "topology_ood": {
+        "accuracy": 0.75,
+        "mae": 0.1399198981374502,
+        "r2": -0.3930121118864869,
+        "rmse": 0.16446722687765636
+      }
+    },
+    "oracle": {
+      "feature_ood": {
+        "accuracy": 1.0,
+        "mae": 0.0,
+        "r2": 1.0,
+        "rmse": 0.0
+      },
+      "id": {
+        "accuracy": 1.0,
+        "mae": 0.0,
+        "r2": 1.0,
+        "rmse": 0.0
+      },
+      "topology_ood": {
+        "accuracy": 1.0,
+        "mae": 0.0,
+        "r2": 1.0,
+        "rmse": 0.0
+      }
+    }
+  },
+  "results": {
+    "fixed_spanning": [
+      {
+        "best_epoch": 10,
+        "feature_ood": {
+          "accuracy": 0.72,
+          "mae": 0.11937229067087174,
+          "r2": 0.2662103305722201,
+          "rmse": 0.1405670575187693
+        },
+        "id": {
+          "accuracy": 0.68,
+          "mae": 0.09890982747077942,
+          "r2": 0.252464085664973,
+          "rmse": 0.12506801676228504
+        },
+        "seconds": 8.069239499978721,
+        "seed": 42,
+        "topology_ood": {
+          "accuracy": 0.76,
+          "mae": 0.08512220680713653,
+          "r2": 0.4455757071878965,
+          "rmse": 0.10375834814556313
+        }
+      }
+    ],
+    "learned_spanning": [
+      {
+        "best_epoch": 10,
+        "feature_ood": {
+          "accuracy": 0.9,
+          "conductance_spearman": 0.9964359308664088,
+          "mae": 0.04703851029276848,
+          "r2": 0.8602160811347527,
+          "rmse": 0.06135166637788342
+        },
+        "id": {
+          "accuracy": 0.91,
+          "conductance_spearman": 0.997552877500296,
+          "mae": 0.025647712200880052,
+          "r2": 0.9491687803172385,
+          "rmse": 0.03261335645399033
+        },
+        "seconds": 11.614556399988942,
+        "seed": 42,
+        "topology_ood": {
+          "accuracy": 0.99,
+          "conductance_spearman": 0.9974675410527536,
+          "mae": 0.02059032291173935,
+          "r2": 0.9612243978518304,
+          "rmse": 0.027439816252095475
+        }
+      }
+    ],
+    "local_weight": [
+      {
+        "best_epoch": 10,
+        "feature_ood": {
+          "accuracy": 0.58,
+          "conductance_spearman": 0.31703798196411515,
+          "mae": 0.13207158088684082,
+          "r2": 0.0956614679807084,
+          "rmse": 0.1560498210728753
+        },
+        "id": {
+          "accuracy": 0.66,
+          "conductance_spearman": 0.4023569236071383,
+          "mae": 0.10875911384820938,
+          "r2": 0.1774473276052957,
+          "rmse": 0.13119343122562863
+        },
+        "seconds": 1.1440121999476105,
+        "seed": 42,
+        "topology_ood": {
+          "accuracy": 0.48,
+          "conductance_spearman": 0.4157024419913939,
+          "mae": 0.14689539670944213,
+          "r2": -0.4498747487064778,
+          "rmse": 0.1677904220941774
+        }
+      }
+    ]
+  },
+  "summary": {
+    "fixed_spanning": {
+      "feature_ood": {
+        "accuracy": {
+          "ci95": 0.0,
+          "mean": 0.72
+        },
+        "mae": {
+          "ci95": 0.0,
+          "mean": 0.11937229067087174
+        },
+        "r2": {
+          "ci95": 0.0,
+          "mean": 0.2662103305722201
+        },
+        "rmse": {
+          "ci95": 0.0,
+          "mean": 0.1405670575187693
+        }
+      },
+      "id": {
+        "accuracy": {
+          "ci95": 0.0,
+          "mean": 0.68
+        },
+        "mae": {
+          "ci95": 0.0,
+          "mean": 0.09890982747077942
+        },
+        "r2": {
+          "ci95": 0.0,
+          "mean": 0.252464085664973
+        },
+        "rmse": {
+          "ci95": 0.0,
+          "mean": 0.12506801676228504
+        }
+      },
+      "topology_ood": {
+        "accuracy": {
+          "ci95": 0.0,
+          "mean": 0.76
+        },
+        "mae": {
+          "ci95": 0.0,
+          "mean": 0.08512220680713653
+        },
+        "r2": {
+          "ci95": 0.0,
+          "mean": 0.4455757071878965
+        },
+        "rmse": {
+          "ci95": 0.0,
+          "mean": 0.10375834814556313
+        }
+      }
+    },
+    "learned_spanning": {
+      "feature_ood": {
+        "accuracy": {
+          "ci95": 0.0,
+          "mean": 0.9
+        },
+        "conductance_spearman": {
+          "ci95": 0.0,
+          "mean": 0.9964359308664088
+        },
+        "mae": {
+          "ci95": 0.0,
+          "mean": 0.04703851029276848
+        },
+        "r2": {
+          "ci95": 0.0,
+          "mean": 0.8602160811347527
+        },
+        "rmse": {
+          "ci95": 0.0,
+          "mean": 0.06135166637788342
+        }
+      },
+      "id": {
+        "accuracy": {
+          "ci95": 0.0,
+          "mean": 0.91
+        },
+        "conductance_spearman": {
+          "ci95": 0.0,
+          "mean": 0.997552877500296
+        },
+        "mae": {
+          "ci95": 0.0,
+          "mean": 0.025647712200880052
+        },
+        "r2": {
+          "ci95": 0.0,
+          "mean": 0.9491687803172385
+        },
+        "rmse": {
+          "ci95": 0.0,
+          "mean": 0.03261335645399033
+        }
+      },
+      "topology_ood": {
+        "accuracy": {
+          "ci95": 0.0,
+          "mean": 0.99
+        },
+        "conductance_spearman": {
+          "ci95": 0.0,
+          "mean": 0.9974675410527536
+        },
+        "mae": {
+          "ci95": 0.0,
+          "mean": 0.02059032291173935
+        },
+        "r2": {
+          "ci95": 0.0,
+          "mean": 0.9612243978518304
+        },
+        "rmse": {
+          "ci95": 0.0,
+          "mean": 0.027439816252095475
+        }
+      }
+    },
+    "local_weight": {
+      "feature_ood": {
+        "accuracy": {
+          "ci95": 0.0,
+          "mean": 0.58
+        },
+        "conductance_spearman": {
+          "ci95": 0.0,
+          "mean": 0.31703798196411515
+        },
+        "mae": {
+          "ci95": 0.0,
+          "mean": 0.13207158088684082
+        },
+        "r2": {
+          "ci95": 0.0,
+          "mean": 0.0956614679807084
+        },
+        "rmse": {
+          "ci95": 0.0,
+          "mean": 0.1560498210728753
+        }
+      },
+      "id": {
+        "accuracy": {
+          "ci95": 0.0,
+          "mean": 0.66
+        },
+        "conductance_spearman": {
+          "ci95": 0.0,
+          "mean": 0.4023569236071383
+        },
+        "mae": {
+          "ci95": 0.0,
+          "mean": 0.10875911384820938
+        },
+        "r2": {
+          "ci95": 0.0,
+          "mean": 0.1774473276052957
+        },
+        "rmse": {
+          "ci95": 0.0,
+          "mean": 0.13119343122562863
+        }
+      },
+      "topology_ood": {
+        "accuracy": {
+          "ci95": 0.0,
+          "mean": 0.48
+        },
+        "conductance_spearman": {
+          "ci95": 0.0,
+          "mean": 0.4157024419913939
+        },
+        "mae": {
+          "ci95": 0.0,
+          "mean": 0.14689539670944213
+        },
+        "r2": {
+          "ci95": 0.0,
+          "mean": -0.4498747487064778
+        },
+        "rmse": {
+          "ci95": 0.0,
+          "mean": 0.1677904220941774
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,338 @@
+{
+  "config": {
+    "analytic_verification_max_error": 5.960464477539063e-08,
+    "batch_size": 32,
+    "classification_threshold": 0.6285319328308105,
+    "device": "cuda",
+    "epochs": 2,
+    "learning_rate": 0.002,
+    "models": "local_weight,fixed_spanning,learned_spanning",
+    "output": "results_v2\\weighted_global_synthetic\\smoke.json",
+    "patience": 2,
+    "resolved_device": "cuda",
+    "seeds": "42",
+    "test_graphs": 80,
+    "train_graphs": 100,
+    "val_graphs": 40,
+    "weight_decay": 1e-05
+  },
+  "references": {
+    "constant_mean": {
+      "feature_ood": {
+        "accuracy": 0.5625,
+        "mae": 0.1360388451963663,
+        "r2": -0.040989324925482684,
+        "rmse": 0.164759083501676
+      },
+      "id": {
+        "accuracy": 0.45,
+        "mae": 0.11855999872088434,
+        "r2": -0.003095709509057576,
+        "rmse": 0.1400984116928327
+      },
+      "topology_ood": {
+        "accuracy": 0.7625,
+        "mae": 0.14037593773007392,
+        "r2": -0.36319112761688177,
+        "rmse": 0.16261892849182188
+      }
+    },
+    "oracle": {
+      "feature_ood": {
+        "accuracy": 1.0,
+        "mae": 0.0,
+        "r2": 1.0,
+        "rmse": 0.0
+      },
+      "id": {
+        "accuracy": 1.0,
+        "mae": 0.0,
+        "r2": 1.0,
+        "rmse": 0.0
+      },
+      "topology_ood": {
+        "accuracy": 1.0,
+        "mae": 0.0,
+        "r2": 1.0,
+        "rmse": 0.0
+      }
+    }
+  },
+  "results": {
+    "fixed_spanning": [
+      {
+        "best_epoch": 2,
+        "feature_ood": {
+          "accuracy": 0.4375,
+          "mae": 0.18876245506107808,
+          "r2": -1.0204869924401265,
+          "rmse": 0.22953782329677222
+        },
+        "id": {
+          "accuracy": 0.55,
+          "mae": 0.15051919035613537,
+          "r2": -0.755934208588372,
+          "rmse": 0.1853600530696405
+        },
+        "seconds": 1.1118017000844702,
+        "seed": 42,
+        "topology_ood": {
+          "accuracy": 0.2375,
+          "mae": 0.22605727873742582,
+          "r2": -2.447059699352637,
+          "rmse": 0.25859321297811844
+        }
+      }
+    ],
+    "learned_spanning": [
+      {
+        "best_epoch": 2,
+        "feature_ood": {
+          "accuracy": 0.4375,
+          "conductance_spearman": -0.9196559592198511,
+          "mae": 0.18800187148153782,
+          "r2": -1.001192744708196,
+          "rmse": 0.22843923089723356
+        },
+        "id": {
+          "accuracy": 0.55,
+          "conductance_spearman": -0.9287581763614127,
+          "mae": 0.1499299645423889,
+          "r2": -0.7414588756790867,
+          "rmse": 0.18459444889209592
+        },
+        "seconds": 1.4253918000031263,
+        "seed": 42,
+        "topology_ood": {
+          "accuracy": 0.2375,
+          "conductance_spearman": -0.9293750292910734,
+          "mae": 0.22592159248888494,
+          "r2": -2.439149952597977,
+          "rmse": 0.25829635395626427
+        }
+      }
+    ],
+    "local_weight": [
+      {
+        "best_epoch": 2,
+        "feature_ood": {
+          "accuracy": 0.4375,
+          "conductance_spearman": 0.16382175979233832,
+          "mae": 0.19055221304297448,
+          "r2": -1.0652789455064706,
+          "rmse": 0.2320681757254198
+        },
+        "id": {
+          "accuracy": 0.55,
+          "conductance_spearman": 0.11040673023308278,
+          "mae": 0.15786012783646583,
+          "r2": -0.8941672320123775,
+          "rmse": 0.19251793067691597
+        },
+        "seconds": 0.7848862999817356,
+        "seed": 42,
+        "topology_ood": {
+          "accuracy": 0.2375,
+          "conductance_spearman": 0.12312298502137148,
+          "mae": 0.23342830799520015,
+          "r2": -2.615592394481669,
+          "rmse": 0.26483931249978276
+        }
+      }
+    ]
+  },
+  "summary": {
+    "fixed_spanning": {
+      "feature_ood": {
+        "accuracy": {
+          "ci95": 0.0,
+          "mean": 0.4375
+        },
+        "mae": {
+          "ci95": 0.0,
+          "mean": 0.18876245506107808
+        },
+        "r2": {
+          "ci95": 0.0,
+          "mean": -1.0204869924401265
+        },
+        "rmse": {
+          "ci95": 0.0,
+          "mean": 0.22953782329677222
+        }
+      },
+      "id": {
+        "accuracy": {
+          "ci95": 0.0,
+          "mean": 0.55
+        },
+        "mae": {
+          "ci95": 0.0,
+          "mean": 0.15051919035613537
+        },
+        "r2": {
+          "ci95": 0.0,
+          "mean": -0.755934208588372
+        },
+        "rmse": {
+          "ci95": 0.0,
+          "mean": 0.1853600530696405
+        }
+      },
+      "topology_ood": {
+        "accuracy": {
+          "ci95": 0.0,
+          "mean": 0.2375
+        },
+        "mae": {
+          "ci95": 0.0,
+          "mean": 0.22605727873742582
+        },
+        "r2": {
+          "ci95": 0.0,
+          "mean": -2.447059699352637
+        },
+        "rmse": {
+          "ci95": 0.0,
+          "mean": 0.25859321297811844
+        }
+      }
+    },
+    "learned_spanning": {
+      "feature_ood": {
+        "accuracy": {
+          "ci95": 0.0,
+          "mean": 0.4375
+        },
+        "conductance_spearman": {
+          "ci95": 0.0,
+          "mean": -0.9196559592198511
+        },
+        "mae": {
+          "ci95": 0.0,
+          "mean": 0.18800187148153782
+        },
+        "r2": {
+          "ci95": 0.0,
+          "mean": -1.001192744708196
+        },
+        "rmse": {
+          "ci95": 0.0,
+          "mean": 0.22843923089723356
+        }
+      },
+      "id": {
+        "accuracy": {
+          "ci95": 0.0,
+          "mean": 0.55
+        },
+        "conductance_spearman": {
+          "ci95": 0.0,
+          "mean": -0.9287581763614127
+        },
+        "mae": {
+          "ci95": 0.0,
+          "mean": 0.1499299645423889
+        },
+        "r2": {
+          "ci95": 0.0,
+          "mean": -0.7414588756790867
+        },
+        "rmse": {
+          "ci95": 0.0,
+          "mean": 0.18459444889209592
+        }
+      },
+      "topology_ood": {
+        "accuracy": {
+          "ci95": 0.0,
+          "mean": 0.2375
+        },
+        "conductance_spearman": {
+          "ci95": 0.0,
+          "mean": -0.9293750292910734
+        },
+        "mae": {
+          "ci95": 0.0,
+          "mean": 0.22592159248888494
+        },
+        "r2": {
+          "ci95": 0.0,
+          "mean": -2.439149952597977
+        },
+        "rmse": {
+          "ci95": 0.0,
+          "mean": 0.25829635395626427
+        }
+      }
+    },
+    "local_weight": {
+      "feature_ood": {
+        "accuracy": {
+          "ci95": 0.0,
+          "mean": 0.4375
+        },
+        "conductance_spearman": {
+          "ci95": 0.0,
+          "mean": 0.16382175979233832
+        },
+        "mae": {
+          "ci95": 0.0,
+          "mean": 0.19055221304297448
+        },
+        "r2": {
+          "ci95": 0.0,
+          "mean": -1.0652789455064706
+        },
+        "rmse": {
+          "ci95": 0.0,
+          "mean": 0.2320681757254198
+        }
+      },
+      "id": {
+        "accuracy": {
+          "ci95": 0.0,
+          "mean": 0.55
+        },
+        "conductance_spearman": {
+          "ci95": 0.0,
+          "mean": 0.11040673023308278
+        },
+        "mae": {
+          "ci95": 0.0,
+          "mean": 0.15786012783646583
+        },
+        "r2": {
+          "ci95": 0.0,
+          "mean": -0.8941672320123775
+        },
+        "rmse": {
+          "ci95": 0.0,
+          "mean": 0.19251793067691597
+        }
+      },
+      "topology_ood": {
+        "accuracy": {
+          "ci95": 0.0,
+          "mean": 0.2375
+        },
+        "conductance_spearman": {
+          "ci95": 0.0,
+          "mean": 0.12312298502137148
+        },
+        "mae": {
+          "ci95": 0.0,
+          "mean": 0.23342830799520015
+        },
+        "r2": {
+          "ci95": 0.0,
+          "mean": -2.615592394481669
+        },
+        "rmse": {
+          "ci95": 0.0,
+          "mean": 0.26483931249978276
+        }
+      }
+    }
+  }
+}

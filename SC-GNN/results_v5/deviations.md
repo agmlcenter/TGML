@@ -1,0 +1,14 @@
+# V5 deviations
+
+This file was created with the preregistration, before V5 runs. Every deviation will be appended with its reason and impact; no model or seed will be dropped silently.
+
+- None at preregistration time.
+- The requested finite-conductance marginal tolerance is mathematically incompatible with decoy conductance `1e-4`: at n=24 the exact decoy masses are approximately 1.002382 (class 0) and 2.00164--2.00169 (class 1), outside ±0.001. The test therefore checks the exact 1/2 identity in the zero-conductance limit (using `1e-8`) and separately checks that the specified finite-conductance values approach that limit from above. This changes no training data or labels.
+- The official PyG Google Cloud bucket returns HTTP 403 (`service is not available in your location`). The identical OPFData group archives are therefore downloaded from the public `aigrids/OPFData` Hugging Face mirror and then processed by PyG's installed `OPFDataset` implementation. Archive provenance and URLs are retained in the download log.
+- The preregistered colour-blind audit detects structural leakage for Fixed ER at n=24: mean test accuracy is 0.8604 over five seeds (>0.55). The same audit is near chance at n=40 (0.4920) and n=64 (0.4976). This is reported as an outcome and no task or criterion is changed.
+- case30 A-ST(8) omitted by 3x rule; clean A-ST/local epoch ratio was 5.816.
+- case500 A-ST(8) omitted by 3x rule; clean A-ST/local epoch ratio was 52.725.
+- Scaling outputs are sharded as `opf_case30.json`, `opf_case57.json`, `opf_case118.json`, and `opf_case500.json` rather than one monolithic `opf_scaling.json`. This allowed atomic per-case recovery after power interruption; the schema and planned comparisons are unchanged, and `SUMMARY.md` aggregates the shards.
+- Cases30, 57, and 118 were initially launched concurrently and Cases57/118 crossed interruption and resume boundaries. Epoch timers synchronize CUDA, but their recorded wall-time values can include cross-process contention and are not treated as the clean scaling-runtime benchmark. Accuracy/statistics are unaffected. The final report uses the solo Case500 timings for the large-grid cost comparison and retains the V4 clean benchmark for the smaller real-data tasks.
+- Resume exposed two engineering defects: cached physical-gate keys did not include parallel-edge multiplicity, and CUDA checkpoint loading moved CPU RNG states onto CUDA. The cache key and RNG restore path were corrected, all 30 tests passed, and failed partial epochs were resumed from atomic checkpoints. No completed seed result was discarded.
+- Windows PowerShell 5 treated a harmless PyTorch attention warning on stderr as a terminating `NativeCommandError`. The queue wrapper was changed to use the Python exit code as the failure criterion. This affected orchestration only, not model computation or saved results.

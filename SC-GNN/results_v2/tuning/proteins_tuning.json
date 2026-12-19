@@ -1,0 +1,2866 @@
+{
+  "best": {
+    "degree_gate": {
+      "dropout": 0.2,
+      "hidden": 64,
+      "layers": 2,
+      "learning_rate": 0.0003,
+      "validation_mean": 0.7687687687687688,
+      "weight_decay": 0.001
+    },
+    "diffwire": {
+      "dropout": 0.5,
+      "hidden": 64,
+      "layers": 4,
+      "learning_rate": 0.003,
+      "validation_mean": 0.7627627627627628,
+      "weight_decay": 0.0
+    },
+    "fixed_er": {
+      "dropout": 0.2,
+      "hidden": 96,
+      "layers": 2,
+      "learning_rate": 0.0003,
+      "validation_mean": 0.7717717717717717,
+      "weight_decay": 0.0
+    },
+    "fixed_feature": {
+      "dropout": 0.2,
+      "hidden": 32,
+      "layers": 4,
+      "learning_rate": 0.003,
+      "validation_mean": 0.7687687687687688,
+      "weight_decay": 0.001
+    },
+    "fosr": {
+      "dropout": 0.5,
+      "hidden": 64,
+      "layers": 4,
+      "learning_rate": 0.003,
+      "validation_mean": 0.7747747747747747,
+      "weight_decay": 0.0
+    },
+    "gat": {
+      "dropout": 0.2,
+      "hidden": 96,
+      "layers": 4,
+      "learning_rate": 0.0003,
+      "validation_mean": 0.7357357357357358,
+      "weight_decay": 0.0
+    },
+    "gcn": {
+      "dropout": 0.2,
+      "hidden": 32,
+      "layers": 4,
+      "learning_rate": 0.003,
+      "validation_mean": 0.7777777777777778,
+      "weight_decay": 0.001
+    },
+    "gin": {
+      "dropout": 0.2,
+      "hidden": 96,
+      "layers": 2,
+      "learning_rate": 0.0003,
+      "validation_mean": 0.7747747747747747,
+      "weight_decay": 0.0
+    },
+    "local_gate": {
+      "dropout": 0.2,
+      "hidden": 96,
+      "layers": 2,
+      "learning_rate": 0.0003,
+      "validation_mean": 0.7387387387387387,
+      "weight_decay": 0.0
+    },
+    "random_er": {
+      "dropout": 0.5,
+      "hidden": 64,
+      "layers": 4,
+      "learning_rate": 0.003,
+      "validation_mean": 0.7807807807807808,
+      "weight_decay": 0.0
+    },
+    "sdrf": {
+      "dropout": 0.2,
+      "hidden": 64,
+      "layers": 4,
+      "learning_rate": 0.001,
+      "validation_mean": 0.7867867867867867,
+      "weight_decay": 0.0
+    },
+    "st_a": {
+      "dropout": 0.5,
+      "hidden": 64,
+      "layers": 4,
+      "learning_rate": 0.003,
+      "validation_mean": 0.7657657657657658,
+      "weight_decay": 0.0
+    },
+    "st_b": {
+      "dropout": 0.2,
+      "hidden": 96,
+      "layers": 2,
+      "learning_rate": 0.0003,
+      "validation_mean": 0.7627627627627627,
+      "weight_decay": 0.0
+    },
+    "st_c": {
+      "dropout": 0.2,
+      "hidden": 64,
+      "layers": 2,
+      "learning_rate": 0.0003,
+      "validation_mean": 0.7837837837837838,
+      "weight_decay": 0.0001
+    },
+    "st_d": {
+      "dropout": 0.2,
+      "hidden": 64,
+      "layers": 4,
+      "learning_rate": 0.001,
+      "validation_mean": 0.7657657657657658,
+      "weight_decay": 0.0
+    },
+    "stopgrad": {
+      "dropout": 0.5,
+      "hidden": 64,
+      "layers": 4,
+      "learning_rate": 0.003,
+      "validation_mean": 0.7657657657657658,
+      "weight_decay": 0.0
+    }
+  },
+  "config": {
+    "batch_size": 32,
+    "data_root": "D:\\SC-GNN\\SC-GNN\\data",
+    "dataset": "PROTEINS",
+    "device": "cuda",
+    "epochs": 120,
+    "models": "gcn,gin,gat,diffwire,fosr,sdrf,degree_gate,local_gate,fixed_er,fixed_feature,random_er,stopgrad,st_a,st_b,st_c,st_d",
+    "output_root": "D:\\SC-GNN\\SC-GNN\\results_v2\\tuning",
+    "rewire_iterations": 20,
+    "trials": 12,
+    "tuning_runs": 3
+  },
+  "trials": {
+    "degree_gate": [
+      {
+        "dropout": 0.5,
+        "hidden": 32,
+        "layers": 3,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7087087087087087,
+        "validation_runs": [
+          0.7207207207207207,
+          0.7207207207207207,
+          0.6846846846846847
+        ],
+        "validation_std": 0.0169875502987759,
+        "weight_decay": 0.0
+      },
+      {
+        "dropout": 0.5,
+        "hidden": 96,
+        "layers": 2,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7567567567567567,
+        "validation_runs": [
+          0.7387387387387387,
+          0.7747747747747747,
+          0.7567567567567568
+        ],
+        "validation_std": 0.014711650106805859,
+        "weight_decay": 0.001
+      },
+      {
+        "dropout": 0.5,
+        "hidden": 64,
+        "layers": 3,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7177177177177176,
+        "validation_runs": [
+          0.6846846846846847,
+          0.7297297297297297,
+          0.7387387387387387
+        ],
+        "validation_std": 0.02364566929132676,
+        "weight_decay": 0.0
+      },
+      {
+        "dropout": 0.2,
+        "hidden": 64,
+        "layers": 4,
+        "learning_rate": 0.001,
+        "validation_mean": 0.7027027027027026,
+        "validation_runs": [
+          0.6576576576576577,
+          0.7747747747747747,
+          0.6756756756756757
+        ],
+        "validation_std": 0.05149077537382053,
+        "weight_decay": 0.0
+      },
+      {
+        "dropout": 0.2,
+        "hidden": 64,
+        "layers": 2,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7687687687687688,
+        "validation_runs": [
+          0.7747747747747747,
+          0.7837837837837838,
+          0.7477477477477478
+        ],
+        "validation_std": 0.015312370911690026,
+        "weight_decay": 0.001
+      },
+      {
+        "dropout": 0.5,
+        "hidden": 64,
+        "layers": 4,
+        "learning_rate": 0.003,
+        "validation_mean": 0.7567567567567567,
+        "validation_runs": [
+          0.7657657657657657,
+          0.7837837837837838,
+          0.7207207207207207
+        ],
+        "validation_std": 0.026521804403386934,
+        "weight_decay": 0.0
+      },
+      {
+        "dropout": 0.2,
+        "hidden": 96,
+        "layers": 4,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7357357357357358,
+        "validation_runs": [
+          0.7117117117117117,
+          0.7657657657657657,
+          0.7297297297297297
+        ],
+        "validation_std": 0.022472416737381026,
+        "weight_decay": 0.0
+      },
+      {
+        "dropout": 0.2,
+        "hidden": 32,
+        "layers": 4,
+        "learning_rate": 0.003,
+        "validation_mean": 0.7417417417417417,
+        "validation_runs": [
+          0.7207207207207207,
+          0.7837837837837838,
+          0.7207207207207207
+        ],
+        "validation_std": 0.02972821302285786,
+        "weight_decay": 0.001
+      },
+      {
+        "dropout": 0.2,
+        "hidden": 96,
+        "layers": 2,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7507507507507508,
+        "validation_runs": [
+          0.7387387387387387,
+          0.7657657657657657,
+          0.7477477477477478
+        ],
+        "validation_std": 0.011236208368690487,
+        "weight_decay": 0.0
+      },
+      {
+        "dropout": 0.0,
+        "hidden": 96,
+        "layers": 3,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7327327327327327,
+        "validation_runs": [
+          0.6846846846846847,
+          0.7657657657657657,
+          0.7477477477477478
+        ],
+        "validation_std": 0.03476227298135202,
+        "weight_decay": 0.0
+      },
+      {
+        "dropout": 0.2,
+        "hidden": 96,
+        "layers": 3,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7417417417417417,
+        "validation_runs": [
+          0.7297297297297297,
+          0.7657657657657657,
+          0.7297297297297297
+        ],
+        "validation_std": 0.0169875502987759,
+        "weight_decay": 0.0001
+      },
+      {
+        "dropout": 0.2,
+        "hidden": 64,
+        "layers": 2,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7627627627627627,
+        "validation_runs": [
+          0.7657657657657657,
+          0.7837837837837838,
+          0.7387387387387387
+        ],
+        "validation_std": 0.01851175376266959,
+        "weight_decay": 0.0001
+      }
+    ],
+    "diffwire": [
+      {
+        "dropout": 0.5,
+        "hidden": 32,
+        "layers": 3,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7177177177177178,
+        "validation_runs": [
+          0.7387387387387387,
+          0.7297297297297297,
+          0.6846846846846847
+        ],
+        "validation_std": 0.02364566929132676,
+        "weight_decay": 0.0
+      },
+      {
+        "dropout": 0.5,
+        "hidden": 96,
+        "layers": 2,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7057057057057058,
+        "validation_runs": [
+          0.7207207207207207,
+          0.7207207207207207,
+          0.6756756756756757
+        ],
+        "validation_std": 0.02123443787346989,
+        "weight_decay": 0.001
+      },
+      {
+        "dropout": 0.5,
+        "hidden": 64,
+        "layers": 3,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7117117117117117,
+        "validation_runs": [
+          0.7477477477477478,
+          0.7207207207207207,
+          0.6666666666666666
+        ],
+        "validation_std": 0.03370862510607157,
+        "weight_decay": 0.0
+      },
+      {
+        "dropout": 0.2,
+        "hidden": 64,
+        "layers": 4,
+        "learning_rate": 0.001,
+        "validation_mean": 0.7357357357357358,
+        "validation_runs": [
+          0.7477477477477478,
+          0.7477477477477478,
+          0.7117117117117117
+        ],
+        "validation_std": 0.016987550298775952,
+        "weight_decay": 0.0
+      },
+      {
+        "dropout": 0.2,
+        "hidden": 64,
+        "layers": 2,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7297297297297297,
+        "validation_runs": [
+          0.7477477477477478,
+          0.7387387387387387,
+          0.7027027027027027
+        ],
+        "validation_std": 0.019461683779002575,
+        "weight_decay": 0.001
+      },
+      {
+        "dropout": 0.5,
+        "hidden": 64,
+        "layers": 4,
+        "learning_rate": 0.003,
+        "validation_mean": 0.7627627627627628,
+        "validation_runs": [
+          0.7837837837837838,
+          0.8198198198198198,
+          0.6846846846846847
+        ],
+        "validation_std": 0.05713602880012145,
+        "weight_decay": 0.0
+      },
+      {
+        "dropout": 0.2,
+        "hidden": 96,
+        "layers": 4,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7207207207207208,
+        "validation_runs": [
+          0.7027027027027027,
+          0.7927927927927928,
+          0.6666666666666666
+        ],
+        "validation_std": 0.05304360880677387,
+        "weight_decay": 0.0
+      },
+      {
+        "dropout": 0.2,
+        "hidden": 32,
+        "layers": 4,
+        "learning_rate": 0.003,
+        "validation_mean": 0.6966966966966966,
+        "validation_runs": [
+          0.6846846846846847,
+          0.7657657657657657,
+          0.6396396396396397
+        ],
+        "validation_std": 0.05218662821916744,
+        "weight_decay": 0.001
+      },
+      {
+        "dropout": 0.2,
+        "hidden": 96,
+        "layers": 2,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7057057057057058,
+        "validation_runs": [
+          0.7387387387387387,
+          0.7207207207207207,
+          0.6576576576576577
+        ],
+        "validation_std": 0.034762272981351997,
+        "weight_decay": 0.0
+      },
+      {
+        "dropout": 0.0,
+        "hidden": 96,
+        "layers": 3,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7177177177177178,
+        "validation_runs": [
+          0.7387387387387387,
+          0.7297297297297297,
+          0.6846846846846847
+        ],
+        "validation_std": 0.02364566929132676,
+        "weight_decay": 0.0
+      },
+      {
+        "dropout": 0.2,
+        "hidden": 96,
+        "layers": 3,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.6876876876876876,
+        "validation_runs": [
+          0.6756756756756757,
+          0.7297297297297297,
+          0.6576576576576577
+        ],
+        "validation_std": 0.030624741823380066,
+        "weight_decay": 0.0001
+      },
+      {
+        "dropout": 0.2,
+        "hidden": 64,
+        "layers": 2,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7207207207207208,
+        "validation_runs": [
+          0.7297297297297297,
+          0.7387387387387387,
+          0.6936936936936937
+        ],
+        "validation_std": 0.019461683779002575,
+        "weight_decay": 0.0001
+      }
+    ],
+    "fixed_er": [
+      {
+        "dropout": 0.5,
+        "hidden": 32,
+        "layers": 3,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7087087087087087,
+        "validation_runs": [
+          0.7117117117117117,
+          0.7477477477477478,
+          0.6666666666666666
+        ],
+        "validation_std": 0.03316925230386567,
+        "weight_decay": 0.0
+      },
+      {
+        "dropout": 0.5,
+        "hidden": 96,
+        "layers": 2,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7627627627627627,
+        "validation_runs": [
+          0.7747747747747747,
+          0.7657657657657657,
+          0.7477477477477478
+        ],
+        "validation_std": 0.011236208368690489,
+        "weight_decay": 0.001
+      },
+      {
+        "dropout": 0.5,
+        "hidden": 64,
+        "layers": 3,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7597597597597598,
+        "validation_runs": [
+          0.7747747747747747,
+          0.7477477477477478,
+          0.7567567567567568
+        ],
+        "validation_std": 0.011236208368690487,
+        "weight_decay": 0.0
+      },
+      {
+        "dropout": 0.2,
+        "hidden": 64,
+        "layers": 4,
+        "learning_rate": 0.001,
+        "validation_mean": 0.7477477477477478,
+        "validation_runs": [
+          0.7477477477477478,
+          0.7567567567567568,
+          0.7387387387387387
+        ],
+        "validation_std": 0.007355825053402953,
+        "weight_decay": 0.0
+      },
+      {
+        "dropout": 0.2,
+        "hidden": 64,
+        "layers": 2,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7567567567567567,
+        "validation_runs": [
+          0.7657657657657657,
+          0.7567567567567568,
+          0.7477477477477478
+        ],
+        "validation_std": 0.007355825053402908,
+        "weight_decay": 0.001
+      },
+      {
+        "dropout": 0.5,
+        "hidden": 64,
+        "layers": 4,
+        "learning_rate": 0.003,
+        "validation_mean": 0.7597597597597598,
+        "validation_runs": [
+          0.8018018018018018,
+          0.7567567567567568,
+          0.7207207207207207
+        ],
+        "validation_std": 0.03316925230386567,
+        "weight_decay": 0.0
+      },
+      {
+        "dropout": 0.2,
+        "hidden": 96,
+        "layers": 4,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7447447447447448,
+        "validation_runs": [
+          0.7477477477477478,
+          0.7567567567567568,
+          0.7297297297297297
+        ],
+        "validation_std": 0.01123620836869054,
+        "weight_decay": 0.0
+      },
+      {
+        "dropout": 0.2,
+        "hidden": 32,
+        "layers": 4,
+        "learning_rate": 0.003,
+        "validation_mean": 0.7507507507507508,
+        "validation_runs": [
+          0.7657657657657657,
+          0.7477477477477478,
+          0.7387387387387387
+        ],
+        "validation_std": 0.011236208368690489,
+        "weight_decay": 0.001
+      },
+      {
+        "dropout": 0.2,
+        "hidden": 96,
+        "layers": 2,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7717717717717717,
+        "validation_runs": [
+          0.7747747747747747,
+          0.7747747747747747,
+          0.7657657657657657
+        ],
+        "validation_std": 0.004246887574693988,
+        "weight_decay": 0.0
+      },
+      {
+        "dropout": 0.0,
+        "hidden": 96,
+        "layers": 3,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7537537537537538,
+        "validation_runs": [
+          0.7657657657657657,
+          0.7567567567567568,
+          0.7387387387387387
+        ],
+        "validation_std": 0.0112362083686905,
+        "weight_decay": 0.0
+      },
+      {
+        "dropout": 0.2,
+        "hidden": 96,
+        "layers": 3,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7477477477477478,
+        "validation_runs": [
+          0.7657657657657657,
+          0.7477477477477478,
+          0.7297297297297297
+        ],
+        "validation_std": 0.014711650106805859,
+        "weight_decay": 0.0001
+      },
+      {
+        "dropout": 0.2,
+        "hidden": 64,
+        "layers": 2,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7597597597597598,
+        "validation_runs": [
+          0.7657657657657657,
+          0.7567567567567568,
+          0.7567567567567568
+        ],
+        "validation_std": 0.004246887574693936,
+        "weight_decay": 0.0001
+      }
+    ],
+    "fixed_feature": [
+      {
+        "dropout": 0.5,
+        "hidden": 32,
+        "layers": 3,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7117117117117117,
+        "validation_runs": [
+          0.7297297297297297,
+          0.7387387387387387,
+          0.6666666666666666
+        ],
+        "validation_std": 0.0320632980541481,
+        "weight_decay": 0.0
+      },
+      {
+        "dropout": 0.5,
+        "hidden": 96,
+        "layers": 2,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7267267267267267,
+        "validation_runs": [
+          0.7387387387387387,
+          0.7207207207207207,
+          0.7207207207207207
+        ],
+        "validation_std": 0.008493775149387976,
+        "weight_decay": 0.001
+      },
+      {
+        "dropout": 0.5,
+        "hidden": 64,
+        "layers": 3,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7027027027027026,
+        "validation_runs": [
+          0.7117117117117117,
+          0.7117117117117117,
+          0.6846846846846847
+        ],
+        "validation_std": 0.012740662724081912,
+        "weight_decay": 0.0
+      },
+      {
+        "dropout": 0.2,
+        "hidden": 64,
+        "layers": 4,
+        "learning_rate": 0.001,
+        "validation_mean": 0.7147147147147148,
+        "validation_runs": [
+          0.7027027027027027,
+          0.7657657657657657,
+          0.6756756756756757
+        ],
+        "validation_std": 0.037747162432361946,
+        "weight_decay": 0.0
+      },
+      {
+        "dropout": 0.2,
+        "hidden": 64,
+        "layers": 2,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7327327327327328,
+        "validation_runs": [
+          0.7477477477477478,
+          0.7207207207207207,
+          0.7297297297297297
+        ],
+        "validation_std": 0.01123620836869054,
+        "weight_decay": 0.001
+      },
+      {
+        "dropout": 0.5,
+        "hidden": 64,
+        "layers": 4,
+        "learning_rate": 0.003,
+        "validation_mean": 0.7327327327327328,
+        "validation_runs": [
+          0.7837837837837838,
+          0.7567567567567568,
+          0.6576576576576577
+        ],
+        "validation_std": 0.05422063088669003,
+        "weight_decay": 0.0
+      },
+      {
+        "dropout": 0.2,
+        "hidden": 96,
+        "layers": 4,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7147147147147148,
+        "validation_runs": [
+          0.7027027027027027,
+          0.7657657657657657,
+          0.6756756756756757
+        ],
+        "validation_std": 0.037747162432361946,
+        "weight_decay": 0.0
+      },
+      {
+        "dropout": 0.2,
+        "hidden": 32,
+        "layers": 4,
+        "learning_rate": 0.003,
+        "validation_mean": 0.7687687687687688,
+        "validation_runs": [
+          0.7747747747747747,
+          0.7567567567567568,
+          0.7747747747747747
+        ],
+        "validation_std": 0.008493775149387924,
+        "weight_decay": 0.001
+      },
+      {
+        "dropout": 0.2,
+        "hidden": 96,
+        "layers": 2,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7267267267267267,
+        "validation_runs": [
+          0.7387387387387387,
+          0.7207207207207207,
+          0.7207207207207207
+        ],
+        "validation_std": 0.008493775149387976,
+        "weight_decay": 0.0
+      },
+      {
+        "dropout": 0.0,
+        "hidden": 96,
+        "layers": 3,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7387387387387387,
+        "validation_runs": [
+          0.7387387387387387,
+          0.7477477477477478,
+          0.7297297297297297
+        ],
+        "validation_std": 0.007355825053402953,
+        "weight_decay": 0.0
+      },
+      {
+        "dropout": 0.2,
+        "hidden": 96,
+        "layers": 3,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7117117117117117,
+        "validation_runs": [
+          0.7207207207207207,
+          0.7297297297297297,
+          0.6846846846846847
+        ],
+        "validation_std": 0.019461683779002575,
+        "weight_decay": 0.0001
+      },
+      {
+        "dropout": 0.2,
+        "hidden": 64,
+        "layers": 2,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7357357357357358,
+        "validation_runs": [
+          0.7567567567567568,
+          0.7207207207207207,
+          0.7297297297297297
+        ],
+        "validation_std": 0.015312370911690076,
+        "weight_decay": 0.0001
+      }
+    ],
+    "fosr": [
+      {
+        "dropout": 0.5,
+        "hidden": 32,
+        "layers": 3,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7237237237237237,
+        "validation_runs": [
+          0.7207207207207207,
+          0.7837837837837838,
+          0.6666666666666666
+        ],
+        "validation_std": 0.04785999234387157,
+        "weight_decay": 0.0
+      },
+      {
+        "dropout": 0.5,
+        "hidden": 96,
+        "layers": 2,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7417417417417417,
+        "validation_runs": [
+          0.7477477477477478,
+          0.7477477477477478,
+          0.7297297297297297
+        ],
+        "validation_std": 0.008493775149387976,
+        "weight_decay": 0.001
+      },
+      {
+        "dropout": 0.5,
+        "hidden": 64,
+        "layers": 3,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7537537537537538,
+        "validation_runs": [
+          0.7747747747747747,
+          0.7747747747747747,
+          0.7117117117117117
+        ],
+        "validation_std": 0.029728213022857865,
+        "weight_decay": 0.0
+      },
+      {
+        "dropout": 0.2,
+        "hidden": 64,
+        "layers": 4,
+        "learning_rate": 0.001,
+        "validation_mean": 0.7687687687687688,
+        "validation_runs": [
+          0.7657657657657657,
+          0.7837837837837838,
+          0.7567567567567568
+        ],
+        "validation_std": 0.0112362083686905,
+        "weight_decay": 0.0
+      },
+      {
+        "dropout": 0.2,
+        "hidden": 64,
+        "layers": 2,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7717717717717717,
+        "validation_runs": [
+          0.7927927927927928,
+          0.7927927927927928,
+          0.7297297297297297
+        ],
+        "validation_std": 0.029728213022857865,
+        "weight_decay": 0.001
+      },
+      {
+        "dropout": 0.5,
+        "hidden": 64,
+        "layers": 4,
+        "learning_rate": 0.003,
+        "validation_mean": 0.7747747747747747,
+        "validation_runs": [
+          0.7837837837837838,
+          0.7927927927927928,
+          0.7477477477477478
+        ],
+        "validation_std": 0.019461683779002575,
+        "weight_decay": 0.0
+      },
+      {
+        "dropout": 0.2,
+        "hidden": 96,
+        "layers": 4,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7687687687687688,
+        "validation_runs": [
+          0.7657657657657657,
+          0.7837837837837838,
+          0.7567567567567568
+        ],
+        "validation_std": 0.0112362083686905,
+        "weight_decay": 0.0
+      },
+      {
+        "dropout": 0.2,
+        "hidden": 32,
+        "layers": 4,
+        "learning_rate": 0.003,
+        "validation_mean": 0.7627627627627627,
+        "validation_runs": [
+          0.7657657657657657,
+          0.7837837837837838,
+          0.7387387387387387
+        ],
+        "validation_std": 0.01851175376266959,
+        "weight_decay": 0.001
+      },
+      {
+        "dropout": 0.2,
+        "hidden": 96,
+        "layers": 2,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7747747747747747,
+        "validation_runs": [
+          0.7927927927927928,
+          0.7837837837837838,
+          0.7477477477477478
+        ],
+        "validation_std": 0.019461683779002575,
+        "weight_decay": 0.0
+      },
+      {
+        "dropout": 0.0,
+        "hidden": 96,
+        "layers": 3,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7627627627627628,
+        "validation_runs": [
+          0.7657657657657657,
+          0.7927927927927928,
+          0.7297297297297297
+        ],
+        "validation_std": 0.025832808609737627,
+        "weight_decay": 0.0
+      },
+      {
+        "dropout": 0.2,
+        "hidden": 96,
+        "layers": 3,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7627627627627628,
+        "validation_runs": [
+          0.7477477477477478,
+          0.8018018018018018,
+          0.7387387387387387
+        ],
+        "validation_std": 0.0278487041906778,
+        "weight_decay": 0.0001
+      },
+      {
+        "dropout": 0.2,
+        "hidden": 64,
+        "layers": 2,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7717717717717717,
+        "validation_runs": [
+          0.7837837837837838,
+          0.7927927927927928,
+          0.7387387387387387
+        ],
+        "validation_std": 0.02364566929132676,
+        "weight_decay": 0.0001
+      }
+    ],
+    "gat": [
+      {
+        "dropout": 0.5,
+        "hidden": 32,
+        "layers": 3,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.6996996996996997,
+        "validation_runs": [
+          0.6666666666666666,
+          0.7477477477477478,
+          0.6846846846846847
+        ],
+        "validation_std": 0.03476227298135205,
+        "weight_decay": 0.0
+      },
+      {
+        "dropout": 0.5,
+        "hidden": 96,
+        "layers": 2,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7117117117117117,
+        "validation_runs": [
+          0.7387387387387387,
+          0.7117117117117117,
+          0.6846846846846847
+        ],
+        "validation_std": 0.022067475160208815,
+        "weight_decay": 0.001
+      },
+      {
+        "dropout": 0.5,
+        "hidden": 64,
+        "layers": 3,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7027027027027026,
+        "validation_runs": [
+          0.7387387387387387,
+          0.7117117117117117,
+          0.6576576576576577
+        ],
+        "validation_std": 0.03370862510607151,
+        "weight_decay": 0.0
+      },
+      {
+        "dropout": 0.2,
+        "hidden": 64,
+        "layers": 4,
+        "learning_rate": 0.001,
+        "validation_mean": 0.7087087087087087,
+        "validation_runs": [
+          0.6756756756756757,
+          0.7477477477477478,
+          0.7027027027027027
+        ],
+        "validation_std": 0.02972821302285787,
+        "weight_decay": 0.0
+      },
+      {
+        "dropout": 0.2,
+        "hidden": 64,
+        "layers": 2,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7117117117117117,
+        "validation_runs": [
+          0.6936936936936937,
+          0.7567567567567568,
+          0.6846846846846847
+        ],
+        "validation_std": 0.0320632980541481,
+        "weight_decay": 0.001
+      },
+      {
+        "dropout": 0.5,
+        "hidden": 64,
+        "layers": 4,
+        "learning_rate": 0.003,
+        "validation_mean": 0.6546546546546547,
+        "validation_runs": [
+          0.6306306306306306,
+          0.5945945945945946,
+          0.7387387387387387
+        ],
+        "validation_std": 0.06124948364676017,
+        "weight_decay": 0.0
+      },
+      {
+        "dropout": 0.2,
+        "hidden": 96,
+        "layers": 4,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7357357357357358,
+        "validation_runs": [
+          0.7477477477477478,
+          0.7747747747747747,
+          0.6846846846846847
+        ],
+        "validation_std": 0.03774716243236196,
+        "weight_decay": 0.0
+      },
+      {
+        "dropout": 0.2,
+        "hidden": 32,
+        "layers": 4,
+        "learning_rate": 0.003,
+        "validation_mean": 0.6786786786786787,
+        "validation_runs": [
+          0.5945945945945946,
+          0.7297297297297297,
+          0.7117117117117117
+        ],
+        "validation_std": 0.05990972175153151,
+        "weight_decay": 0.001
+      },
+      {
+        "dropout": 0.2,
+        "hidden": 96,
+        "layers": 2,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7327327327327327,
+        "validation_runs": [
+          0.7657657657657657,
+          0.7387387387387387,
+          0.6936936936936937
+        ],
+        "validation_std": 0.029728213022857827,
+        "weight_decay": 0.0
+      },
+      {
+        "dropout": 0.0,
+        "hidden": 96,
+        "layers": 3,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7117117117117117,
+        "validation_runs": [
+          0.6936936936936937,
+          0.7837837837837838,
+          0.6576576576576577
+        ],
+        "validation_std": 0.05304360880677383,
+        "weight_decay": 0.0
+      },
+      {
+        "dropout": 0.2,
+        "hidden": 96,
+        "layers": 3,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7147147147147148,
+        "validation_runs": [
+          0.7117117117117117,
+          0.7567567567567568,
+          0.6756756756756757
+        ],
+        "validation_std": 0.03316925230386567,
+        "weight_decay": 0.0001
+      },
+      {
+        "dropout": 0.2,
+        "hidden": 64,
+        "layers": 2,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7087087087087087,
+        "validation_runs": [
+          0.6936936936936937,
+          0.7567567567567568,
+          0.6756756756756757
+        ],
+        "validation_std": 0.03476227298135205,
+        "weight_decay": 0.0001
+      }
+    ],
+    "gcn": [
+      {
+        "dropout": 0.5,
+        "hidden": 32,
+        "layers": 3,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7147147147147148,
+        "validation_runs": [
+          0.7477477477477478,
+          0.7477477477477478,
+          0.6486486486486487
+        ],
+        "validation_std": 0.04671576332163377,
+        "weight_decay": 0.0
+      },
+      {
+        "dropout": 0.5,
+        "hidden": 96,
+        "layers": 2,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7537537537537538,
+        "validation_runs": [
+          0.7747747747747747,
+          0.7837837837837838,
+          0.7027027027027027
+        ],
+        "validation_std": 0.036285423344127814,
+        "weight_decay": 0.001
+      },
+      {
+        "dropout": 0.5,
+        "hidden": 64,
+        "layers": 3,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7567567567567567,
+        "validation_runs": [
+          0.7657657657657657,
+          0.7837837837837838,
+          0.7207207207207207
+        ],
+        "validation_std": 0.026521804403386934,
+        "weight_decay": 0.0
+      },
+      {
+        "dropout": 0.2,
+        "hidden": 64,
+        "layers": 4,
+        "learning_rate": 0.001,
+        "validation_mean": 0.7687687687687688,
+        "validation_runs": [
+          0.7657657657657657,
+          0.8018018018018018,
+          0.7387387387387387
+        ],
+        "validation_std": 0.02583280860973763,
+        "weight_decay": 0.0
+      },
+      {
+        "dropout": 0.2,
+        "hidden": 64,
+        "layers": 2,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7417417417417417,
+        "validation_runs": [
+          0.7567567567567568,
+          0.7567567567567568,
+          0.7117117117117117
+        ],
+        "validation_std": 0.02123443787346994,
+        "weight_decay": 0.001
+      },
+      {
+        "dropout": 0.5,
+        "hidden": 64,
+        "layers": 4,
+        "learning_rate": 0.003,
+        "validation_mean": 0.7747747747747749,
+        "validation_runs": [
+          0.7927927927927928,
+          0.8018018018018018,
+          0.7297297297297297
+        ],
+        "validation_std": 0.0320632980541481,
+        "weight_decay": 0.0
+      },
+      {
+        "dropout": 0.2,
+        "hidden": 96,
+        "layers": 4,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7687687687687688,
+        "validation_runs": [
+          0.7747747747747747,
+          0.8198198198198198,
+          0.7117117117117117
+        ],
+        "validation_std": 0.044338807988688896,
+        "weight_decay": 0.0
+      },
+      {
+        "dropout": 0.2,
+        "hidden": 32,
+        "layers": 4,
+        "learning_rate": 0.003,
+        "validation_mean": 0.7777777777777778,
+        "validation_runs": [
+          0.8108108108108109,
+          0.7837837837837838,
+          0.7387387387387387
+        ],
+        "validation_std": 0.02972821302285787,
+        "weight_decay": 0.001
+      },
+      {
+        "dropout": 0.2,
+        "hidden": 96,
+        "layers": 2,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7657657657657658,
+        "validation_runs": [
+          0.7747747747747747,
+          0.8018018018018018,
+          0.7207207207207207
+        ],
+        "validation_std": 0.03370862510607157,
+        "weight_decay": 0.0
+      },
+      {
+        "dropout": 0.0,
+        "hidden": 96,
+        "layers": 3,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7597597597597598,
+        "validation_runs": [
+          0.7657657657657657,
+          0.7927927927927928,
+          0.7207207207207207
+        ],
+        "validation_std": 0.02972821302285787,
+        "weight_decay": 0.0
+      },
+      {
+        "dropout": 0.2,
+        "hidden": 96,
+        "layers": 3,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7627627627627627,
+        "validation_runs": [
+          0.7567567567567568,
+          0.8108108108108109,
+          0.7207207207207207
+        ],
+        "validation_std": 0.03702350752533923,
+        "weight_decay": 0.0001
+      },
+      {
+        "dropout": 0.2,
+        "hidden": 64,
+        "layers": 2,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7537537537537538,
+        "validation_runs": [
+          0.7657657657657657,
+          0.7567567567567568,
+          0.7387387387387387
+        ],
+        "validation_std": 0.0112362083686905,
+        "weight_decay": 0.0001
+      }
+    ],
+    "gin": [
+      {
+        "dropout": 0.5,
+        "hidden": 32,
+        "layers": 3,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7477477477477477,
+        "validation_runs": [
+          0.7567567567567568,
+          0.7747747747747747,
+          0.7117117117117117
+        ],
+        "validation_std": 0.026521804403386945,
+        "weight_decay": 0.0
+      },
+      {
+        "dropout": 0.5,
+        "hidden": 96,
+        "layers": 2,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7657657657657658,
+        "validation_runs": [
+          0.7657657657657657,
+          0.8018018018018018,
+          0.7297297297297297
+        ],
+        "validation_std": 0.029423300213611763,
+        "weight_decay": 0.001
+      },
+      {
+        "dropout": 0.5,
+        "hidden": 64,
+        "layers": 3,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7357357357357358,
+        "validation_runs": [
+          0.7387387387387387,
+          0.7927927927927928,
+          0.6756756756756757
+        ],
+        "validation_std": 0.04785999234387157,
+        "weight_decay": 0.0
+      },
+      {
+        "dropout": 0.2,
+        "hidden": 64,
+        "layers": 4,
+        "learning_rate": 0.001,
+        "validation_mean": 0.7447447447447448,
+        "validation_runs": [
+          0.7567567567567568,
+          0.7567567567567568,
+          0.7207207207207207
+        ],
+        "validation_std": 0.016987550298775952,
+        "weight_decay": 0.0
+      },
+      {
+        "dropout": 0.2,
+        "hidden": 64,
+        "layers": 2,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7687687687687688,
+        "validation_runs": [
+          0.7747747747747747,
+          0.8198198198198198,
+          0.7117117117117117
+        ],
+        "validation_std": 0.044338807988688896,
+        "weight_decay": 0.001
+      },
+      {
+        "dropout": 0.5,
+        "hidden": 64,
+        "layers": 4,
+        "learning_rate": 0.003,
+        "validation_mean": 0.7567567567567567,
+        "validation_runs": [
+          0.7747747747747747,
+          0.7927927927927928,
+          0.7027027027027027
+        ],
+        "validation_std": 0.03892336755800515,
+        "weight_decay": 0.0
+      },
+      {
+        "dropout": 0.2,
+        "hidden": 96,
+        "layers": 4,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7537537537537538,
+        "validation_runs": [
+          0.7477477477477478,
+          0.7747747747747747,
+          0.7387387387387387
+        ],
+        "validation_std": 0.015312370911690026,
+        "weight_decay": 0.0
+      },
+      {
+        "dropout": 0.2,
+        "hidden": 32,
+        "layers": 4,
+        "learning_rate": 0.003,
+        "validation_mean": 0.7597597597597598,
+        "validation_runs": [
+          0.7657657657657657,
+          0.7477477477477478,
+          0.7657657657657657
+        ],
+        "validation_std": 0.008493775149387924,
+        "weight_decay": 0.001
+      },
+      {
+        "dropout": 0.2,
+        "hidden": 96,
+        "layers": 2,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7747747747747747,
+        "validation_runs": [
+          0.7747747747747747,
+          0.8018018018018018,
+          0.7477477477477478
+        ],
+        "validation_std": 0.022067475160208815,
+        "weight_decay": 0.0
+      },
+      {
+        "dropout": 0.0,
+        "hidden": 96,
+        "layers": 3,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7657657657657658,
+        "validation_runs": [
+          0.7927927927927928,
+          0.7837837837837838,
+          0.7207207207207207
+        ],
+        "validation_std": 0.0320632980541481,
+        "weight_decay": 0.0
+      },
+      {
+        "dropout": 0.2,
+        "hidden": 96,
+        "layers": 3,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7477477477477478,
+        "validation_runs": [
+          0.7567567567567568,
+          0.7837837837837838,
+          0.7027027027027027
+        ],
+        "validation_std": 0.033708625106071526,
+        "weight_decay": 0.0001
+      },
+      {
+        "dropout": 0.2,
+        "hidden": 64,
+        "layers": 2,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7477477477477477,
+        "validation_runs": [
+          0.7657657657657657,
+          0.7837837837837838,
+          0.6936936936936937
+        ],
+        "validation_std": 0.03892336755800515,
+        "weight_decay": 0.0001
+      }
+    ],
+    "local_gate": [
+      {
+        "dropout": 0.5,
+        "hidden": 32,
+        "layers": 3,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7207207207207208,
+        "validation_runs": [
+          0.7657657657657657,
+          0.7207207207207207,
+          0.6756756756756757
+        ],
+        "validation_std": 0.03677912526701467,
+        "weight_decay": 0.0
+      },
+      {
+        "dropout": 0.5,
+        "hidden": 96,
+        "layers": 2,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7327327327327328,
+        "validation_runs": [
+          0.7657657657657657,
+          0.7477477477477478,
+          0.6846846846846847
+        ],
+        "validation_std": 0.03476227298135202,
+        "weight_decay": 0.001
+      },
+      {
+        "dropout": 0.5,
+        "hidden": 64,
+        "layers": 3,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7177177177177176,
+        "validation_runs": [
+          0.7567567567567568,
+          0.7207207207207207,
+          0.6756756756756757
+        ],
+        "validation_std": 0.03316925230386567,
+        "weight_decay": 0.0
+      },
+      {
+        "dropout": 0.2,
+        "hidden": 64,
+        "layers": 4,
+        "learning_rate": 0.001,
+        "validation_mean": 0.7237237237237237,
+        "validation_runs": [
+          0.7387387387387387,
+          0.7477477477477478,
+          0.6846846846846847
+        ],
+        "validation_std": 0.0278487041906778,
+        "weight_decay": 0.0
+      },
+      {
+        "dropout": 0.2,
+        "hidden": 64,
+        "layers": 2,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7327327327327327,
+        "validation_runs": [
+          0.7747747747747747,
+          0.7477477477477478,
+          0.6756756756756757
+        ],
+        "validation_std": 0.041826991823375737,
+        "weight_decay": 0.001
+      },
+      {
+        "dropout": 0.5,
+        "hidden": 64,
+        "layers": 4,
+        "learning_rate": 0.003,
+        "validation_mean": 0.7387387387387387,
+        "validation_runs": [
+          0.7837837837837838,
+          0.7387387387387387,
+          0.6936936936936937
+        ],
+        "validation_std": 0.03677912526701467,
+        "weight_decay": 0.0
+      },
+      {
+        "dropout": 0.2,
+        "hidden": 96,
+        "layers": 4,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.6636636636636637,
+        "validation_runs": [
+          0.6936936936936937,
+          0.7027027027027027,
+          0.5945945945945946
+        ],
+        "validation_std": 0.04897749678768796,
+        "weight_decay": 0.0
+      },
+      {
+        "dropout": 0.2,
+        "hidden": 32,
+        "layers": 4,
+        "learning_rate": 0.003,
+        "validation_mean": 0.7357357357357358,
+        "validation_runs": [
+          0.7747747747747747,
+          0.7567567567567568,
+          0.6756756756756757
+        ],
+        "validation_std": 0.04310120148470668,
+        "weight_decay": 0.001
+      },
+      {
+        "dropout": 0.2,
+        "hidden": 96,
+        "layers": 2,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7387387387387387,
+        "validation_runs": [
+          0.7567567567567568,
+          0.7387387387387387,
+          0.7207207207207207
+        ],
+        "validation_std": 0.014711650106805906,
+        "weight_decay": 0.0
+      },
+      {
+        "dropout": 0.0,
+        "hidden": 96,
+        "layers": 3,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.6936936936936936,
+        "validation_runs": [
+          0.6846846846846847,
+          0.7207207207207207,
+          0.6756756756756757
+        ],
+        "validation_std": 0.019461683779002575,
+        "weight_decay": 0.0
+      },
+      {
+        "dropout": 0.2,
+        "hidden": 96,
+        "layers": 3,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.6936936936936937,
+        "validation_runs": [
+          0.7027027027027027,
+          0.7207207207207207,
+          0.6576576576576577
+        ],
+        "validation_std": 0.026521804403386896,
+        "weight_decay": 0.0001
+      },
+      {
+        "dropout": 0.2,
+        "hidden": 64,
+        "layers": 2,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7297297297297298,
+        "validation_runs": [
+          0.7747747747747747,
+          0.7387387387387387,
+          0.6756756756756757
+        ],
+        "validation_std": 0.040955500591549114,
+        "weight_decay": 0.0001
+      }
+    ],
+    "random_er": [
+      {
+        "dropout": 0.5,
+        "hidden": 32,
+        "layers": 3,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7177177177177176,
+        "validation_runs": [
+          0.7117117117117117,
+          0.7297297297297297,
+          0.7117117117117117
+        ],
+        "validation_std": 0.008493775149387976,
+        "weight_decay": 0.0
+      },
+      {
+        "dropout": 0.5,
+        "hidden": 96,
+        "layers": 2,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7597597597597598,
+        "validation_runs": [
+          0.7477477477477478,
+          0.7657657657657657,
+          0.7657657657657657
+        ],
+        "validation_std": 0.008493775149387924,
+        "weight_decay": 0.001
+      },
+      {
+        "dropout": 0.5,
+        "hidden": 64,
+        "layers": 3,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7477477477477478,
+        "validation_runs": [
+          0.7567567567567568,
+          0.7477477477477478,
+          0.7387387387387387
+        ],
+        "validation_std": 0.007355825053402953,
+        "weight_decay": 0.0
+      },
+      {
+        "dropout": 0.2,
+        "hidden": 64,
+        "layers": 4,
+        "learning_rate": 0.001,
+        "validation_mean": 0.7417417417417417,
+        "validation_runs": [
+          0.7477477477477478,
+          0.7477477477477478,
+          0.7297297297297297
+        ],
+        "validation_std": 0.008493775149387976,
+        "weight_decay": 0.0
+      },
+      {
+        "dropout": 0.2,
+        "hidden": 64,
+        "layers": 2,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7657657657657658,
+        "validation_runs": [
+          0.7837837837837838,
+          0.7567567567567568,
+          0.7567567567567568
+        ],
+        "validation_std": 0.012740662724081912,
+        "weight_decay": 0.001
+      },
+      {
+        "dropout": 0.5,
+        "hidden": 64,
+        "layers": 4,
+        "learning_rate": 0.003,
+        "validation_mean": 0.7807807807807808,
+        "validation_runs": [
+          0.8198198198198198,
+          0.7567567567567568,
+          0.7657657657657657
+        ],
+        "validation_std": 0.027848704190677767,
+        "weight_decay": 0.0
+      },
+      {
+        "dropout": 0.2,
+        "hidden": 96,
+        "layers": 4,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7627627627627627,
+        "validation_runs": [
+          0.7477477477477478,
+          0.7747747747747747,
+          0.7657657657657657
+        ],
+        "validation_std": 0.011236208368690487,
+        "weight_decay": 0.0
+      },
+      {
+        "dropout": 0.2,
+        "hidden": 32,
+        "layers": 4,
+        "learning_rate": 0.003,
+        "validation_mean": 0.7417417417417417,
+        "validation_runs": [
+          0.7297297297297297,
+          0.7567567567567568,
+          0.7387387387387387
+        ],
+        "validation_std": 0.01123620836869054,
+        "weight_decay": 0.001
+      },
+      {
+        "dropout": 0.2,
+        "hidden": 96,
+        "layers": 2,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7717717717717717,
+        "validation_runs": [
+          0.7657657657657657,
+          0.7837837837837838,
+          0.7657657657657657
+        ],
+        "validation_std": 0.008493775149387976,
+        "weight_decay": 0.0
+      },
+      {
+        "dropout": 0.0,
+        "hidden": 96,
+        "layers": 3,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7537537537537538,
+        "validation_runs": [
+          0.7567567567567568,
+          0.7747747747747747,
+          0.7297297297297297
+        ],
+        "validation_std": 0.018511753762669596,
+        "weight_decay": 0.0
+      },
+      {
+        "dropout": 0.2,
+        "hidden": 96,
+        "layers": 3,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7477477477477477,
+        "validation_runs": [
+          0.7297297297297297,
+          0.7567567567567568,
+          0.7567567567567568
+        ],
+        "validation_std": 0.012740662724081964,
+        "weight_decay": 0.0001
+      },
+      {
+        "dropout": 0.2,
+        "hidden": 64,
+        "layers": 2,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7627627627627628,
+        "validation_runs": [
+          0.7837837837837838,
+          0.7567567567567568,
+          0.7477477477477478
+        ],
+        "validation_std": 0.015312370911690026,
+        "weight_decay": 0.0001
+      }
+    ],
+    "sdrf": [
+      {
+        "dropout": 0.5,
+        "hidden": 32,
+        "layers": 3,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7207207207207206,
+        "validation_runs": [
+          0.7207207207207207,
+          0.7747747747747747,
+          0.6666666666666666
+        ],
+        "validation_std": 0.04413495032041763,
+        "weight_decay": 0.0
+      },
+      {
+        "dropout": 0.5,
+        "hidden": 96,
+        "layers": 2,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7507507507507508,
+        "validation_runs": [
+          0.7657657657657657,
+          0.7567567567567568,
+          0.7297297297297297
+        ],
+        "validation_std": 0.01531237091169004,
+        "weight_decay": 0.001
+      },
+      {
+        "dropout": 0.5,
+        "hidden": 64,
+        "layers": 3,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7597597597597597,
+        "validation_runs": [
+          0.7477477477477478,
+          0.7837837837837838,
+          0.7477477477477478
+        ],
+        "validation_std": 0.0169875502987759,
+        "weight_decay": 0.0
+      },
+      {
+        "dropout": 0.2,
+        "hidden": 64,
+        "layers": 4,
+        "learning_rate": 0.001,
+        "validation_mean": 0.7867867867867867,
+        "validation_runs": [
+          0.8018018018018018,
+          0.7837837837837838,
+          0.7747747747747747
+        ],
+        "validation_std": 0.01123620836869054,
+        "weight_decay": 0.0
+      },
+      {
+        "dropout": 0.2,
+        "hidden": 64,
+        "layers": 2,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7717717717717717,
+        "validation_runs": [
+          0.7567567567567568,
+          0.8018018018018018,
+          0.7567567567567568
+        ],
+        "validation_std": 0.02123443787346989,
+        "weight_decay": 0.001
+      },
+      {
+        "dropout": 0.5,
+        "hidden": 64,
+        "layers": 4,
+        "learning_rate": 0.003,
+        "validation_mean": 0.7807807807807808,
+        "validation_runs": [
+          0.7927927927927928,
+          0.7927927927927928,
+          0.7567567567567568
+        ],
+        "validation_std": 0.0169875502987759,
+        "weight_decay": 0.0
+      },
+      {
+        "dropout": 0.2,
+        "hidden": 96,
+        "layers": 4,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7867867867867867,
+        "validation_runs": [
+          0.8108108108108109,
+          0.7927927927927928,
+          0.7567567567567568
+        ],
+        "validation_std": 0.022472416737381026,
+        "weight_decay": 0.0
+      },
+      {
+        "dropout": 0.2,
+        "hidden": 32,
+        "layers": 4,
+        "learning_rate": 0.003,
+        "validation_mean": 0.7747747747747747,
+        "validation_runs": [
+          0.7747747747747747,
+          0.8018018018018018,
+          0.7477477477477478
+        ],
+        "validation_std": 0.022067475160208815,
+        "weight_decay": 0.001
+      },
+      {
+        "dropout": 0.2,
+        "hidden": 96,
+        "layers": 2,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7507507507507506,
+        "validation_runs": [
+          0.7747747747747747,
+          0.7657657657657657,
+          0.7117117117117117
+        ],
+        "validation_std": 0.0278487041906778,
+        "weight_decay": 0.0
+      },
+      {
+        "dropout": 0.0,
+        "hidden": 96,
+        "layers": 3,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7747747747747749,
+        "validation_runs": [
+          0.7657657657657657,
+          0.7927927927927928,
+          0.7657657657657657
+        ],
+        "validation_std": 0.012740662724081964,
+        "weight_decay": 0.0
+      },
+      {
+        "dropout": 0.2,
+        "hidden": 96,
+        "layers": 3,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7747747747747747,
+        "validation_runs": [
+          0.7657657657657657,
+          0.7837837837837838,
+          0.7747747747747747
+        ],
+        "validation_std": 0.007355825053402953,
+        "weight_decay": 0.0001
+      },
+      {
+        "dropout": 0.2,
+        "hidden": 64,
+        "layers": 2,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7627627627627628,
+        "validation_runs": [
+          0.7567567567567568,
+          0.7927927927927928,
+          0.7387387387387387
+        ],
+        "validation_std": 0.02247241673738103,
+        "weight_decay": 0.0001
+      }
+    ],
+    "st_a": [
+      {
+        "dropout": 0.5,
+        "hidden": 32,
+        "layers": 3,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.6936936936936937,
+        "validation_runs": [
+          0.7117117117117117,
+          0.7027027027027027,
+          0.6666666666666666
+        ],
+        "validation_std": 0.019461683779002592,
+        "weight_decay": 0.0
+      },
+      {
+        "dropout": 0.5,
+        "hidden": 96,
+        "layers": 2,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7447447447447447,
+        "validation_runs": [
+          0.7567567567567568,
+          0.7657657657657657,
+          0.7117117117117117
+        ],
+        "validation_std": 0.02364566929132678,
+        "weight_decay": 0.001
+      },
+      {
+        "dropout": 0.5,
+        "hidden": 64,
+        "layers": 3,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7117117117117117,
+        "validation_runs": [
+          0.6936936936936937,
+          0.7477477477477478,
+          0.6936936936936937
+        ],
+        "validation_std": 0.025481325448163877,
+        "weight_decay": 0.0
+      },
+      {
+        "dropout": 0.2,
+        "hidden": 64,
+        "layers": 4,
+        "learning_rate": 0.001,
+        "validation_mean": 0.7477477477477477,
+        "validation_runs": [
+          0.7747747747747747,
+          0.7567567567567568,
+          0.7117117117117117
+        ],
+        "validation_std": 0.026521804403386945,
+        "weight_decay": 0.0
+      },
+      {
+        "dropout": 0.2,
+        "hidden": 64,
+        "layers": 2,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7537537537537538,
+        "validation_runs": [
+          0.7387387387387387,
+          0.7657657657657657,
+          0.7567567567567568
+        ],
+        "validation_std": 0.0112362083686905,
+        "weight_decay": 0.001
+      },
+      {
+        "dropout": 0.5,
+        "hidden": 64,
+        "layers": 4,
+        "learning_rate": 0.003,
+        "validation_mean": 0.7657657657657658,
+        "validation_runs": [
+          0.8018018018018018,
+          0.7387387387387387,
+          0.7567567567567568
+        ],
+        "validation_std": 0.026521804403386934,
+        "weight_decay": 0.0
+      },
+      {
+        "dropout": 0.2,
+        "hidden": 96,
+        "layers": 4,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7207207207207208,
+        "validation_runs": [
+          0.6756756756756757,
+          0.7567567567567568,
+          0.7297297297297297
+        ],
+        "validation_std": 0.03370862510607157,
+        "weight_decay": 0.0
+      },
+      {
+        "dropout": 0.2,
+        "hidden": 32,
+        "layers": 4,
+        "learning_rate": 0.003,
+        "validation_mean": 0.7327327327327328,
+        "validation_runs": [
+          0.7567567567567568,
+          0.7387387387387387,
+          0.7027027027027027
+        ],
+        "validation_std": 0.02247241673738103,
+        "weight_decay": 0.001
+      },
+      {
+        "dropout": 0.2,
+        "hidden": 96,
+        "layers": 2,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7297297297297297,
+        "validation_runs": [
+          0.7207207207207207,
+          0.7567567567567568,
+          0.7117117117117117
+        ],
+        "validation_std": 0.019461683779002623,
+        "weight_decay": 0.0
+      },
+      {
+        "dropout": 0.0,
+        "hidden": 96,
+        "layers": 3,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7327327327327327,
+        "validation_runs": [
+          0.7297297297297297,
+          0.7567567567567568,
+          0.7117117117117117
+        ],
+        "validation_std": 0.018511753762669638,
+        "weight_decay": 0.0
+      },
+      {
+        "dropout": 0.2,
+        "hidden": 96,
+        "layers": 3,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7267267267267267,
+        "validation_runs": [
+          0.7117117117117117,
+          0.7567567567567568,
+          0.7117117117117117
+        ],
+        "validation_std": 0.02123443787346994,
+        "weight_decay": 0.0001
+      },
+      {
+        "dropout": 0.2,
+        "hidden": 64,
+        "layers": 2,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7537537537537538,
+        "validation_runs": [
+          0.7387387387387387,
+          0.7657657657657657,
+          0.7567567567567568
+        ],
+        "validation_std": 0.0112362083686905,
+        "weight_decay": 0.0001
+      }
+    ],
+    "st_b": [
+      {
+        "dropout": 0.5,
+        "hidden": 32,
+        "layers": 3,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7057057057057058,
+        "validation_runs": [
+          0.7297297297297297,
+          0.7117117117117117,
+          0.6756756756756757
+        ],
+        "validation_std": 0.022472416737381026,
+        "weight_decay": 0.0
+      },
+      {
+        "dropout": 0.5,
+        "hidden": 96,
+        "layers": 2,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7417417417417417,
+        "validation_runs": [
+          0.7297297297297297,
+          0.7927927927927928,
+          0.7027027027027027
+        ],
+        "validation_std": 0.03774716243236196,
+        "weight_decay": 0.001
+      },
+      {
+        "dropout": 0.5,
+        "hidden": 64,
+        "layers": 3,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7117117117117117,
+        "validation_runs": [
+          0.7207207207207207,
+          0.7207207207207207,
+          0.6936936936936937
+        ],
+        "validation_std": 0.012740662724081912,
+        "weight_decay": 0.0
+      },
+      {
+        "dropout": 0.2,
+        "hidden": 64,
+        "layers": 4,
+        "learning_rate": 0.001,
+        "validation_mean": 0.7417417417417417,
+        "validation_runs": [
+          0.7477477477477478,
+          0.7747747747747747,
+          0.7027027027027027
+        ],
+        "validation_std": 0.029728213022857827,
+        "weight_decay": 0.0
+      },
+      {
+        "dropout": 0.2,
+        "hidden": 64,
+        "layers": 2,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7507507507507508,
+        "validation_runs": [
+          0.7027027027027027,
+          0.8108108108108109,
+          0.7387387387387387
+        ],
+        "validation_std": 0.044944833474762066,
+        "weight_decay": 0.001
+      },
+      {
+        "dropout": 0.5,
+        "hidden": 64,
+        "layers": 4,
+        "learning_rate": 0.003,
+        "validation_mean": 0.7507507507507508,
+        "validation_runs": [
+          0.7477477477477478,
+          0.7657657657657657,
+          0.7387387387387387
+        ],
+        "validation_std": 0.011236208368690489,
+        "weight_decay": 0.0
+      },
+      {
+        "dropout": 0.2,
+        "hidden": 96,
+        "layers": 4,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7447447447447447,
+        "validation_runs": [
+          0.7387387387387387,
+          0.7477477477477478,
+          0.7477477477477478
+        ],
+        "validation_std": 0.004246887574693988,
+        "weight_decay": 0.0
+      },
+      {
+        "dropout": 0.2,
+        "hidden": 32,
+        "layers": 4,
+        "learning_rate": 0.003,
+        "validation_mean": 0.7357357357357358,
+        "validation_runs": [
+          0.6756756756756757,
+          0.7927927927927928,
+          0.7387387387387387
+        ],
+        "validation_std": 0.04785999234387157,
+        "weight_decay": 0.001
+      },
+      {
+        "dropout": 0.2,
+        "hidden": 96,
+        "layers": 2,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7627627627627627,
+        "validation_runs": [
+          0.7747747747747747,
+          0.7657657657657657,
+          0.7477477477477478
+        ],
+        "validation_std": 0.011236208368690489,
+        "weight_decay": 0.0
+      },
+      {
+        "dropout": 0.0,
+        "hidden": 96,
+        "layers": 3,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7597597597597598,
+        "validation_runs": [
+          0.7477477477477478,
+          0.8018018018018018,
+          0.7297297297297297
+        ],
+        "validation_std": 0.030624741823380104,
+        "weight_decay": 0.0
+      },
+      {
+        "dropout": 0.2,
+        "hidden": 96,
+        "layers": 3,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7447447447447447,
+        "validation_runs": [
+          0.7117117117117117,
+          0.7927927927927928,
+          0.7297297297297297
+        ],
+        "validation_std": 0.03476227298135205,
+        "weight_decay": 0.0001
+      },
+      {
+        "dropout": 0.2,
+        "hidden": 64,
+        "layers": 2,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7477477477477478,
+        "validation_runs": [
+          0.7027027027027027,
+          0.8108108108108109,
+          0.7297297297297297
+        ],
+        "validation_std": 0.045937112735070146,
+        "weight_decay": 0.0001
+      }
+    ],
+    "st_c": [
+      {
+        "dropout": 0.5,
+        "hidden": 32,
+        "layers": 3,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7267267267267267,
+        "validation_runs": [
+          0.7837837837837838,
+          0.6936936936936937,
+          0.7027027027027027
+        ],
+        "validation_std": 0.040512725415111216,
+        "weight_decay": 0.0
+      },
+      {
+        "dropout": 0.5,
+        "hidden": 96,
+        "layers": 2,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7417417417417417,
+        "validation_runs": [
+          0.7477477477477478,
+          0.7387387387387387,
+          0.7387387387387387
+        ],
+        "validation_std": 0.004246887574693988,
+        "weight_decay": 0.001
+      },
+      {
+        "dropout": 0.5,
+        "hidden": 64,
+        "layers": 3,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7477477477477478,
+        "validation_runs": [
+          0.7747747747747747,
+          0.7387387387387387,
+          0.7297297297297297
+        ],
+        "validation_std": 0.019461683779002575,
+        "weight_decay": 0.0
+      },
+      {
+        "dropout": 0.2,
+        "hidden": 64,
+        "layers": 4,
+        "learning_rate": 0.001,
+        "validation_mean": 0.7537537537537539,
+        "validation_runs": [
+          0.7477477477477478,
+          0.7567567567567568,
+          0.7567567567567568
+        ],
+        "validation_std": 0.004246887574693988,
+        "weight_decay": 0.0
+      },
+      {
+        "dropout": 0.2,
+        "hidden": 64,
+        "layers": 2,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7807807807807808,
+        "validation_runs": [
+          0.8108108108108109,
+          0.7567567567567568,
+          0.7747747747747747
+        ],
+        "validation_std": 0.02247241673738104,
+        "weight_decay": 0.001
+      },
+      {
+        "dropout": 0.5,
+        "hidden": 64,
+        "layers": 4,
+        "learning_rate": 0.003,
+        "validation_mean": 0.7597597597597598,
+        "validation_runs": [
+          0.8018018018018018,
+          0.7387387387387387,
+          0.7387387387387387
+        ],
+        "validation_std": 0.029728213022857865,
+        "weight_decay": 0.0
+      },
+      {
+        "dropout": 0.2,
+        "hidden": 96,
+        "layers": 4,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7207207207207208,
+        "validation_runs": [
+          0.7297297297297297,
+          0.7117117117117117,
+          0.7207207207207207
+        ],
+        "validation_std": 0.007355825053402953,
+        "weight_decay": 0.0
+      },
+      {
+        "dropout": 0.2,
+        "hidden": 32,
+        "layers": 4,
+        "learning_rate": 0.003,
+        "validation_mean": 0.7357357357357356,
+        "validation_runs": [
+          0.7747747747747747,
+          0.7207207207207207,
+          0.7117117117117117
+        ],
+        "validation_std": 0.0278487041906778,
+        "weight_decay": 0.001
+      },
+      {
+        "dropout": 0.2,
+        "hidden": 96,
+        "layers": 2,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7567567567567567,
+        "validation_runs": [
+          0.7567567567567568,
+          0.7387387387387387,
+          0.7747747747747747
+        ],
+        "validation_std": 0.014711650106805859,
+        "weight_decay": 0.0
+      },
+      {
+        "dropout": 0.0,
+        "hidden": 96,
+        "layers": 3,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7717717717717717,
+        "validation_runs": [
+          0.7927927927927928,
+          0.7657657657657657,
+          0.7567567567567568
+        ],
+        "validation_std": 0.01531237091169004,
+        "weight_decay": 0.0
+      },
+      {
+        "dropout": 0.2,
+        "hidden": 96,
+        "layers": 3,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7327327327327327,
+        "validation_runs": [
+          0.7297297297297297,
+          0.7297297297297297,
+          0.7387387387387387
+        ],
+        "validation_std": 0.004246887574693988,
+        "weight_decay": 0.0001
+      },
+      {
+        "dropout": 0.2,
+        "hidden": 64,
+        "layers": 2,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7837837837837838,
+        "validation_runs": [
+          0.8108108108108109,
+          0.7657657657657657,
+          0.7747747747747747
+        ],
+        "validation_std": 0.019461683779002623,
+        "weight_decay": 0.0001
+      }
+    ],
+    "st_d": [
+      {
+        "dropout": 0.5,
+        "hidden": 32,
+        "layers": 3,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7087087087087087,
+        "validation_runs": [
+          0.7117117117117117,
+          0.7477477477477478,
+          0.6666666666666666
+        ],
+        "validation_std": 0.03316925230386567,
+        "weight_decay": 0.0
+      },
+      {
+        "dropout": 0.5,
+        "hidden": 96,
+        "layers": 2,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7507507507507506,
+        "validation_runs": [
+          0.7747747747747747,
+          0.7657657657657657,
+          0.7117117117117117
+        ],
+        "validation_std": 0.0278487041906778,
+        "weight_decay": 0.001
+      },
+      {
+        "dropout": 0.5,
+        "hidden": 64,
+        "layers": 3,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7087087087087087,
+        "validation_runs": [
+          0.6936936936936937,
+          0.7297297297297297,
+          0.7027027027027027
+        ],
+        "validation_std": 0.015312370911690026,
+        "weight_decay": 0.0
+      },
+      {
+        "dropout": 0.2,
+        "hidden": 64,
+        "layers": 4,
+        "learning_rate": 0.001,
+        "validation_mean": 0.7657657657657658,
+        "validation_runs": [
+          0.7657657657657657,
+          0.7747747747747747,
+          0.7567567567567568
+        ],
+        "validation_std": 0.007355825053402908,
+        "weight_decay": 0.0
+      },
+      {
+        "dropout": 0.2,
+        "hidden": 64,
+        "layers": 2,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7657657657657658,
+        "validation_runs": [
+          0.7837837837837838,
+          0.7657657657657657,
+          0.7477477477477478
+        ],
+        "validation_std": 0.014711650106805859,
+        "weight_decay": 0.001
+      },
+      {
+        "dropout": 0.5,
+        "hidden": 64,
+        "layers": 4,
+        "learning_rate": 0.003,
+        "validation_mean": 0.7537537537537538,
+        "validation_runs": [
+          0.7927927927927928,
+          0.7387387387387387,
+          0.7297297297297297
+        ],
+        "validation_std": 0.0278487041906778,
+        "weight_decay": 0.0
+      },
+      {
+        "dropout": 0.2,
+        "hidden": 96,
+        "layers": 4,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7657657657657658,
+        "validation_runs": [
+          0.7477477477477478,
+          0.8018018018018018,
+          0.7477477477477478
+        ],
+        "validation_std": 0.025481325448163877,
+        "weight_decay": 0.0
+      },
+      {
+        "dropout": 0.2,
+        "hidden": 32,
+        "layers": 4,
+        "learning_rate": 0.003,
+        "validation_mean": 0.7657657657657658,
+        "validation_runs": [
+          0.7927927927927928,
+          0.7747747747747747,
+          0.7297297297297297
+        ],
+        "validation_std": 0.026521804403386934,
+        "weight_decay": 0.001
+      },
+      {
+        "dropout": 0.2,
+        "hidden": 96,
+        "layers": 2,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7477477477477478,
+        "validation_runs": [
+          0.7477477477477478,
+          0.7567567567567568,
+          0.7387387387387387
+        ],
+        "validation_std": 0.007355825053402953,
+        "weight_decay": 0.0
+      },
+      {
+        "dropout": 0.0,
+        "hidden": 96,
+        "layers": 3,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7447447447447447,
+        "validation_runs": [
+          0.7387387387387387,
+          0.7657657657657657,
+          0.7297297297297297
+        ],
+        "validation_std": 0.015312370911690026,
+        "weight_decay": 0.0
+      },
+      {
+        "dropout": 0.2,
+        "hidden": 96,
+        "layers": 3,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7477477477477478,
+        "validation_runs": [
+          0.7567567567567568,
+          0.7567567567567568,
+          0.7297297297297297
+        ],
+        "validation_std": 0.012740662724081964,
+        "weight_decay": 0.0001
+      },
+      {
+        "dropout": 0.2,
+        "hidden": 64,
+        "layers": 2,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7537537537537538,
+        "validation_runs": [
+          0.7387387387387387,
+          0.7657657657657657,
+          0.7567567567567568
+        ],
+        "validation_std": 0.0112362083686905,
+        "weight_decay": 0.0001
+      }
+    ],
+    "stopgrad": [
+      {
+        "dropout": 0.5,
+        "hidden": 32,
+        "layers": 3,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7237237237237237,
+        "validation_runs": [
+          0.7207207207207207,
+          0.7387387387387387,
+          0.7117117117117117
+        ],
+        "validation_std": 0.01123620836869054,
+        "weight_decay": 0.0
+      },
+      {
+        "dropout": 0.5,
+        "hidden": 96,
+        "layers": 2,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7507507507507508,
+        "validation_runs": [
+          0.7477477477477478,
+          0.7927927927927928,
+          0.7117117117117117
+        ],
+        "validation_std": 0.03316925230386567,
+        "weight_decay": 0.001
+      },
+      {
+        "dropout": 0.5,
+        "hidden": 64,
+        "layers": 3,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7297297297297297,
+        "validation_runs": [
+          0.6936936936936937,
+          0.7657657657657657,
+          0.7297297297297297
+        ],
+        "validation_std": 0.029423300213611718,
+        "weight_decay": 0.0
+      },
+      {
+        "dropout": 0.2,
+        "hidden": 64,
+        "layers": 4,
+        "learning_rate": 0.001,
+        "validation_mean": 0.7597597597597597,
+        "validation_runs": [
+          0.7657657657657657,
+          0.7837837837837838,
+          0.7297297297297297
+        ],
+        "validation_std": 0.02247241673738103,
+        "weight_decay": 0.0
+      },
+      {
+        "dropout": 0.2,
+        "hidden": 64,
+        "layers": 2,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7537537537537539,
+        "validation_runs": [
+          0.7477477477477478,
+          0.7567567567567568,
+          0.7567567567567568
+        ],
+        "validation_std": 0.004246887574693988,
+        "weight_decay": 0.001
+      },
+      {
+        "dropout": 0.5,
+        "hidden": 64,
+        "layers": 4,
+        "learning_rate": 0.003,
+        "validation_mean": 0.7657657657657658,
+        "validation_runs": [
+          0.8018018018018018,
+          0.7657657657657657,
+          0.7297297297297297
+        ],
+        "validation_std": 0.029423300213611763,
+        "weight_decay": 0.0
+      },
+      {
+        "dropout": 0.2,
+        "hidden": 96,
+        "layers": 4,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7417417417417417,
+        "validation_runs": [
+          0.6756756756756757,
+          0.7747747747747747,
+          0.7747747747747747
+        ],
+        "validation_std": 0.04671576332163377,
+        "weight_decay": 0.0
+      },
+      {
+        "dropout": 0.2,
+        "hidden": 32,
+        "layers": 4,
+        "learning_rate": 0.003,
+        "validation_mean": 0.7477477477477478,
+        "validation_runs": [
+          0.7567567567567568,
+          0.7567567567567568,
+          0.7297297297297297
+        ],
+        "validation_std": 0.012740662724081964,
+        "weight_decay": 0.001
+      },
+      {
+        "dropout": 0.2,
+        "hidden": 96,
+        "layers": 2,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7447447447447448,
+        "validation_runs": [
+          0.7387387387387387,
+          0.7747747747747747,
+          0.7207207207207207
+        ],
+        "validation_std": 0.022472416737381026,
+        "weight_decay": 0.0
+      },
+      {
+        "dropout": 0.0,
+        "hidden": 96,
+        "layers": 3,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7357357357357358,
+        "validation_runs": [
+          0.7207207207207207,
+          0.7657657657657657,
+          0.7207207207207207
+        ],
+        "validation_std": 0.02123443787346989,
+        "weight_decay": 0.0
+      },
+      {
+        "dropout": 0.2,
+        "hidden": 96,
+        "layers": 3,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7447447447447447,
+        "validation_runs": [
+          0.7387387387387387,
+          0.7927927927927928,
+          0.7027027027027027
+        ],
+        "validation_std": 0.037023507525339186,
+        "weight_decay": 0.0001
+      },
+      {
+        "dropout": 0.2,
+        "hidden": 64,
+        "layers": 2,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.7597597597597598,
+        "validation_runs": [
+          0.7477477477477478,
+          0.7657657657657657,
+          0.7657657657657657
+        ],
+        "validation_std": 0.008493775149387924,
+        "weight_decay": 0.0001
+      }
+    ]
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "config": {
+    "batch_size": 128,
+    "case": "pglib_opf_case14_ieee",
+    "data_root": "data\\OPFData",
+    "device": "cuda",
+    "dropout": 0.1,
+    "epochs": 1,
+    "heads": 4,
+    "hidden": 64,
+    "layers": 3,
+    "learning_rate": 0.001,
+    "models": "gcn,local_gate,st_c",
+    "num_groups": 1,
+    "output": "results_v2\\power_smoke\\opfdata.json",
+    "patience": 1,
+    "resolved_device": "cuda",
+    "seeds": "42",
+    "task": "bus-state regression",
+    "test_samples": 750,
+    "topology": true,
+    "train_samples": 13500,
+    "val_samples": 750,
+    "weight_decay": 1e-05
+  },
+  "runs": {
+    "gcn": [
+      {
+        "best_epoch": 1,
+        "parameters": 13314,
+        "peak_memory_mb": 72.0595703125,
+        "seconds": 10.21790599997621,
+        "seed": 42,
+        "test": {
+          "mae_mean": 0.03228515386581421,
+          "mae_per_target": [
+            0.04381784796714783,
+            0.02075246162712574
+          ],
+          "rmse_mean": 0.0408170148730278,
+          "rmse_per_target": [
+            0.057203054428100586,
+            0.024430979043245316
+          ]
+        }
+      }
+    ],
+    "local_gate": [
+      {
+        "best_epoch": 1,
+        "parameters": 38565,
+        "peak_memory_mb": 83.40478515625,
+        "seconds": 5.052705000038259,
+        "seed": 42,
+        "test": {
+          "mae_mean": 0.013194031082093716,
+          "mae_per_target": [
+            0.016740234568715096,
+            0.009647827595472336
+          ],
+          "rmse_mean": 0.018543735146522522,
+          "rmse_per_target": [
+            0.024713929742574692,
+            0.012373538687825203
+          ]
+        }
+      }
+    ]
+  },
+  "source": "PyG 2.7 OPFDataset; aigrids/OPFData_raw mirror"
+}

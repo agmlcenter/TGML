@@ -1,0 +1,419 @@
+{
+  "config": {
+    "batch_size": 10,
+    "data_root": "data\\same_color_v3_smoke",
+    "device": "cpu",
+    "device_obj": "cpu",
+    "dropout": 0.2,
+    "edge_learning_rate": 0.05,
+    "epochs": 1,
+    "graphs": 40,
+    "hidden": 8,
+    "layers": 2,
+    "learning_rate": 0.01,
+    "models": "gcn,gat,local_gate,degree_gate,fixed_er,stopgrad,st_a,st_d,oracle_local,oracle_st",
+    "output": "results_v3\\smoke_selection.json",
+    "patience": 1,
+    "phase": "select",
+    "restarts": 1,
+    "seeds": "0,1,2,3,4,5,6,7,8,9",
+    "selection": "results_v3\\same_color_selection.json",
+    "train_graphs": 20,
+    "val_graphs": 10,
+    "warmup_epochs": 10,
+    "weight_decay": 0.0
+  },
+  "runs": {
+    "curriculum/st_a": [
+      {
+        "parameters": 844,
+        "restarts": [
+          {
+            "best_epoch": 1,
+            "restart": 0,
+            "seconds": 0.07456060000004072,
+            "val_accuracy": 0.5,
+            "val_loss": 0.7118022918701172
+          }
+        ],
+        "seed": 0,
+        "selected_restart": 0,
+        "validation": {
+          "best_epoch": 1,
+          "restart": 0,
+          "seconds": 0.07456060000004072,
+          "val_accuracy": 0.5,
+          "val_loss": 0.7118022918701172
+        }
+      },
+      {
+        "parameters": 844,
+        "restarts": [
+          {
+            "best_epoch": 1,
+            "restart": 0,
+            "seconds": 0.06163520000018252,
+            "val_accuracy": 0.5,
+            "val_loss": 0.7136399745941162
+          }
+        ],
+        "seed": 1,
+        "selected_restart": 0,
+        "validation": {
+          "best_epoch": 1,
+          "restart": 0,
+          "seconds": 0.06163520000018252,
+          "val_accuracy": 0.5,
+          "val_loss": 0.7136399745941162
+        }
+      },
+      {
+        "parameters": 844,
+        "restarts": [
+          {
+            "best_epoch": 1,
+            "restart": 0,
+            "seconds": 0.06007199999976365,
+            "val_accuracy": 0.5,
+            "val_loss": 0.6993931770324707
+          }
+        ],
+        "seed": 2,
+        "selected_restart": 0,
+        "validation": {
+          "best_epoch": 1,
+          "restart": 0,
+          "seconds": 0.06007199999976365,
+          "val_accuracy": 0.5,
+          "val_loss": 0.6993931770324707
+        }
+      }
+    ],
+    "curriculum/st_d": [
+      {
+        "parameters": 555,
+        "restarts": [
+          {
+            "best_epoch": 1,
+            "restart": 0,
+            "seconds": 0.037018499999703636,
+            "val_accuracy": 0.5,
+            "val_loss": 0.6979280471801758
+          }
+        ],
+        "seed": 0,
+        "selected_restart": 0,
+        "validation": {
+          "best_epoch": 1,
+          "restart": 0,
+          "seconds": 0.037018499999703636,
+          "val_accuracy": 0.5,
+          "val_loss": 0.6979280471801758
+        }
+      },
+      {
+        "parameters": 555,
+        "restarts": [
+          {
+            "best_epoch": 1,
+            "restart": 0,
+            "seconds": 0.0617128000003504,
+            "val_accuracy": 0.5,
+            "val_loss": 0.7058693408966065
+          }
+        ],
+        "seed": 1,
+        "selected_restart": 0,
+        "validation": {
+          "best_epoch": 1,
+          "restart": 0,
+          "seconds": 0.0617128000003504,
+          "val_accuracy": 0.5,
+          "val_loss": 0.7058693408966065
+        }
+      },
+      {
+        "parameters": 555,
+        "restarts": [
+          {
+            "best_epoch": 1,
+            "restart": 0,
+            "seconds": 0.06701590000011493,
+            "val_accuracy": 0.5,
+            "val_loss": 0.6918163776397706
+          }
+        ],
+        "seed": 2,
+        "selected_restart": 0,
+        "validation": {
+          "best_epoch": 1,
+          "restart": 0,
+          "seconds": 0.06701590000011493,
+          "val_accuracy": 0.5,
+          "val_loss": 0.6918163776397706
+        }
+      }
+    ],
+    "curriculum_warmup/st_a": [
+      {
+        "parameters": 844,
+        "restarts": [
+          {
+            "best_epoch": 1,
+            "restart": 0,
+            "seconds": 0.05938749999995707,
+            "val_accuracy": 0.6,
+            "val_loss": 0.712092924118042
+          }
+        ],
+        "seed": 0,
+        "selected_restart": 0,
+        "validation": {
+          "best_epoch": 1,
+          "restart": 0,
+          "seconds": 0.05938749999995707,
+          "val_accuracy": 0.6,
+          "val_loss": 0.712092924118042
+        }
+      },
+      {
+        "parameters": 844,
+        "restarts": [
+          {
+            "best_epoch": 1,
+            "restart": 0,
+            "seconds": 0.06074369999987539,
+            "val_accuracy": 0.5,
+            "val_loss": 0.7131967544555664
+          }
+        ],
+        "seed": 1,
+        "selected_restart": 0,
+        "validation": {
+          "best_epoch": 1,
+          "restart": 0,
+          "seconds": 0.06074369999987539,
+          "val_accuracy": 0.5,
+          "val_loss": 0.7131967544555664
+        }
+      },
+      {
+        "parameters": 844,
+        "restarts": [
+          {
+            "best_epoch": 1,
+            "restart": 0,
+            "seconds": 0.0606167999999343,
+            "val_accuracy": 0.5,
+            "val_loss": 0.6970223426818848
+          }
+        ],
+        "seed": 2,
+        "selected_restart": 0,
+        "validation": {
+          "best_epoch": 1,
+          "restart": 0,
+          "seconds": 0.0606167999999343,
+          "val_accuracy": 0.5,
+          "val_loss": 0.6970223426818848
+        }
+      }
+    ],
+    "curriculum_warmup/st_d": [
+      {
+        "parameters": 555,
+        "restarts": [
+          {
+            "best_epoch": 1,
+            "restart": 0,
+            "seconds": 0.037521100000049046,
+            "val_accuracy": 0.5,
+            "val_loss": 0.6981331825256347
+          }
+        ],
+        "seed": 0,
+        "selected_restart": 0,
+        "validation": {
+          "best_epoch": 1,
+          "restart": 0,
+          "seconds": 0.037521100000049046,
+          "val_accuracy": 0.5,
+          "val_loss": 0.6981331825256347
+        }
+      },
+      {
+        "parameters": 555,
+        "restarts": [
+          {
+            "best_epoch": 1,
+            "restart": 0,
+            "seconds": 0.04147800000009738,
+            "val_accuracy": 0.5,
+            "val_loss": 0.7052973747253418
+          }
+        ],
+        "seed": 1,
+        "selected_restart": 0,
+        "validation": {
+          "best_epoch": 1,
+          "restart": 0,
+          "seconds": 0.04147800000009738,
+          "val_accuracy": 0.5,
+          "val_loss": 0.7052973747253418
+        }
+      },
+      {
+        "parameters": 555,
+        "restarts": [
+          {
+            "best_epoch": 1,
+            "restart": 0,
+            "seconds": 0.04015010000011898,
+            "val_accuracy": 0.5,
+            "val_loss": 0.692263412475586
+          }
+        ],
+        "seed": 2,
+        "selected_restart": 0,
+        "validation": {
+          "best_epoch": 1,
+          "restart": 0,
+          "seconds": 0.04015010000011898,
+          "val_accuracy": 0.5,
+          "val_loss": 0.692263412475586
+        }
+      }
+    ],
+    "fixed/st_a": [
+      {
+        "parameters": 844,
+        "restarts": [
+          {
+            "best_epoch": 1,
+            "restart": 0,
+            "seconds": 0.1988573000003271,
+            "val_accuracy": 0.5,
+            "val_loss": 0.7118022918701172
+          }
+        ],
+        "seed": 0,
+        "selected_restart": 0,
+        "validation": {
+          "best_epoch": 1,
+          "restart": 0,
+          "seconds": 0.1988573000003271,
+          "val_accuracy": 0.5,
+          "val_loss": 0.7118022918701172
+        }
+      },
+      {
+        "parameters": 844,
+        "restarts": [
+          {
+            "best_epoch": 1,
+            "restart": 0,
+            "seconds": 0.08257129999992685,
+            "val_accuracy": 0.5,
+            "val_loss": 0.7136399745941162
+          }
+        ],
+        "seed": 1,
+        "selected_restart": 0,
+        "validation": {
+          "best_epoch": 1,
+          "restart": 0,
+          "seconds": 0.08257129999992685,
+          "val_accuracy": 0.5,
+          "val_loss": 0.7136399745941162
+        }
+      },
+      {
+        "parameters": 844,
+        "restarts": [
+          {
+            "best_epoch": 1,
+            "restart": 0,
+            "seconds": 0.06985970000005182,
+            "val_accuracy": 0.5,
+            "val_loss": 0.6993931770324707
+          }
+        ],
+        "seed": 2,
+        "selected_restart": 0,
+        "validation": {
+          "best_epoch": 1,
+          "restart": 0,
+          "seconds": 0.06985970000005182,
+          "val_accuracy": 0.5,
+          "val_loss": 0.6993931770324707
+        }
+      }
+    ],
+    "fixed/st_d": [
+      {
+        "parameters": 555,
+        "restarts": [
+          {
+            "best_epoch": 1,
+            "restart": 0,
+            "seconds": 0.03748180000002321,
+            "val_accuracy": 0.5,
+            "val_loss": 0.6979280471801758
+          }
+        ],
+        "seed": 0,
+        "selected_restart": 0,
+        "validation": {
+          "best_epoch": 1,
+          "restart": 0,
+          "seconds": 0.03748180000002321,
+          "val_accuracy": 0.5,
+          "val_loss": 0.6979280471801758
+        }
+      },
+      {
+        "parameters": 555,
+        "restarts": [
+          {
+            "best_epoch": 1,
+            "restart": 0,
+            "seconds": 0.0765480000000025,
+            "val_accuracy": 0.5,
+            "val_loss": 0.7058693408966065
+          }
+        ],
+        "seed": 1,
+        "selected_restart": 0,
+        "validation": {
+          "best_epoch": 1,
+          "restart": 0,
+          "seconds": 0.0765480000000025,
+          "val_accuracy": 0.5,
+          "val_loss": 0.7058693408966065
+        }
+      },
+      {
+        "parameters": 555,
+        "restarts": [
+          {
+            "best_epoch": 1,
+            "restart": 0,
+            "seconds": 0.047029899999870395,
+            "val_accuracy": 0.5,
+            "val_loss": 0.6918163776397706
+          }
+        ],
+        "seed": 2,
+        "selected_restart": 0,
+        "validation": {
+          "best_epoch": 1,
+          "restart": 0,
+          "seconds": 0.047029899999870395,
+          "val_accuracy": 0.5,
+          "val_loss": 0.6918163776397706
+        }
+      }
+    ]
+  },
+  "selected_recipe": "curriculum_warmup"
+}

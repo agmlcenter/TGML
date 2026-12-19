@@ -1,0 +1,47 @@
+{
+  "selected": [
+    "nci1"
+  ],
+  "table": {
+    "zinc": {
+      "status": "ok",
+      "mean_val": {
+        "rdgps_none": 0.5251230494976044,
+        "rdgps_fixed": 0.5217741647561391,
+        "rdgps_learned": 0.5310192002455394
+      },
+      "gain_fixed": -0.017718461575653318,
+      "beat_fixed": 1,
+      "gain_none": -0.011228131679948157,
+      "beat_none": 1,
+      "qualifies": false
+    },
+    "peptides_struct": {
+      "status": "ok",
+      "mean_val": {
+        "rdgps_none": 0.3069337868690491,
+        "rdgps_fixed": 0.30771936019261675,
+        "rdgps_learned": 0.3052398728529612
+      },
+      "gain_fixed": 0.00805762542240922,
+      "beat_fixed": 1,
+      "gain_none": 0.005518825520536672,
+      "beat_none": 2,
+      "qualifies": false
+    },
+    "nci1": {
+      "status": "ok",
+      "mean_val": {
+        "rdgps_none": 0.286293593201324,
+        "rdgps_fixed": 0.2530413623733048,
+        "rdgps_learned": 0.23114355194887684
+      },
+      "gain_fixed": 0.08653846240411382,
+      "beat_fixed": 2,
+      "gain_none": 0.1926345631271784,
+      "beat_none": 2,
+      "qualifies": true
+    }
+  },
+  "rule": "learned beats fixed and none by >= 2% on mean val and in >= 2/3 seeds each; top 2 by gain over fixed"
+}

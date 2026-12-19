@@ -1,0 +1,50 @@
+{
+  "primary": [
+    {
+      "complete": false,
+      "holm": null,
+      "mean_diff": 3.737661838531494,
+      "p": null,
+      "reference": "spd_local",
+      "seeds": [
+        62
+      ],
+      "win": false
+    },
+    {
+      "complete": false,
+      "holm": null,
+      "mean_diff": -110.89645767211914,
+      "p": null,
+      "reference": "rd",
+      "seeds": [
+        62
+      ],
+      "win": false
+    }
+  ],
+  "secondary": [
+    {
+      "complete": false,
+      "holm": null,
+      "mean_diff": 5.970416307449341,
+      "p": null,
+      "reference": "gine_rwse",
+      "seeds": [
+        62
+      ],
+      "win": false
+    },
+    {
+      "complete": false,
+      "holm": null,
+      "mean_diff": -27.362796783447266,
+      "p": null,
+      "reference": "gps_rwse",
+      "seeds": [
+        62
+      ],
+      "win": false
+    }
+  ]
+}

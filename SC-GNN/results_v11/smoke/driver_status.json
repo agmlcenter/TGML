@@ -1,0 +1,19 @@
+{
+  "deadline": 1795929448.2160606,
+  "finished": 1795928864.5027158,
+  "gpu": "NVIDIA GeForce RTX 5060 Ti",
+  "pid": 25640,
+  "stages": {
+    "cycle3": {
+      "completed": 6,
+      "deadline": 1795929348.2180612,
+      "exit_code": 0,
+      "expected": 6,
+      "finished": 1795928857.4028695,
+      "started": 1795928848.2180612,
+      "state": "done"
+    }
+  },
+  "started": 1795928848.2160606,
+  "state": "finished"
+}

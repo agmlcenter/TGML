@@ -1,0 +1,24 @@
+{
+  "atom_categories": 28,
+  "bond_categories": [
+    1,
+    2,
+    3
+  ],
+  "hops": 2,
+  "nonedge_category": 0,
+  "preprocessing_seconds": 0.23242807388305664,
+  "resistance": "exact unit-conductance resistance, node L+ diagonal",
+  "rwse_steps": 20,
+  "split_fingerprints": [
+    "357de5a51e1a9908f26bab527779b56c681c378c642bdadcaab76dd18de12ffb",
+    "c711ef57c1e336e78ab45f29fd8a6a4a944be3717d6aec8f4401a1f95bf62b0d",
+    "f0304316c6acadcbccdf0532a2dd2bf2f25ad5b4e999fc4f6beee9a09a5d3014"
+  ],
+  "split_sizes": [
+    64,
+    32,
+    32
+  ],
+  "target": "unscaled ZINC benchmark y; L1 loss and MAE"
+}

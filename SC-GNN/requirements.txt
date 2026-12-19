@@ -1,0 +1,12 @@
+# Install PyTorch from the CUDA-specific index first; setup.ps1 does this.
+numpy>=2.0
+scipy>=1.13
+scikit-learn>=1.5
+networkx>=3.3
+pandas>=2.2
+mat73>=0.65
+PyYAML>=6.0
+tqdm>=4.66
+torch-geometric>=2.6
+pytest>=8.0
+

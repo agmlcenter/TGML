@@ -1,0 +1,4552 @@
+{
+  "config": {
+    "batch_size": 50,
+    "data_root": "D:\\SC-GNN\\SC-GNN\\data\\same_color_v3_exact",
+    "device": "cuda",
+    "device_obj": "cuda",
+    "dropout": 0.2,
+    "edge_learning_rate": 0.05,
+    "epochs": 120,
+    "graphs": 3000,
+    "hidden": 64,
+    "layers": 4,
+    "learning_rate": 0.01,
+    "models": "gcn,gat,local_gate,degree_gate,fixed_er,stopgrad,st_a,st_d,oracle_local,oracle_st",
+    "output": "D:\\SC-GNN\\SC-GNN\\results_v3\\same_color_full.json",
+    "patience": 20,
+    "phase": "full",
+    "restart_checkpointing": "atomic checkpoint after every completed restart",
+    "restarts": 3,
+    "rho_definition": "mean first-layer decoy conductance / mean first-layer real conductance; null for ungated GCN/GAT",
+    "seeds": "0,1,2,3,4,5,6,7,8,9",
+    "selection": "D:\\SC-GNN\\SC-GNN\\results_v3\\same_color_selection.json",
+    "split_rule": "exact uncoloured adjacency twins remain together; train/validation/test topologies are disjoint",
+    "train_graphs": 2000,
+    "val_graphs": 500,
+    "warmup_epochs": 10,
+    "weight_decay": 0.0
+  },
+  "runs": {
+    "degree_gate": [
+      {
+        "parameters": 59366,
+        "peak_memory_mb": 83.0205078125,
+        "restarts": [
+          {
+            "best_epoch": 2,
+            "peak_memory_mb": 81.693359375,
+            "restart": 0,
+            "seconds": 28.22198390000267,
+            "val_accuracy": 0.504,
+            "val_loss": 0.6930893478393555
+          },
+          {
+            "best_epoch": 13,
+            "peak_memory_mb": 82.35693359375,
+            "restart": 1,
+            "seconds": 42.03064359999553,
+            "val_accuracy": 0.5,
+            "val_loss": 0.6931474304199219
+          },
+          {
+            "best_epoch": 17,
+            "peak_memory_mb": 83.0205078125,
+            "restart": 2,
+            "seconds": 47.153644899997744,
+            "val_accuracy": 0.514,
+            "val_loss": 0.6929852523803711
+          }
+        ],
+        "rho": 0.8631740212440491,
+        "seconds": 117.40627239999594,
+        "seed": 0,
+        "selected_restart": 2,
+        "success": false,
+        "test_accuracy": 0.508,
+        "test_loss": 0.6931401519775391,
+        "validation": {
+          "best_epoch": 17,
+          "peak_memory_mb": 83.0205078125,
+          "restart": 2,
+          "seconds": 47.153644899997744,
+          "val_accuracy": 0.514,
+          "val_loss": 0.6929852523803711
+        }
+      },
+      {
+        "parameters": 59366,
+        "peak_memory_mb": 82.35693359375,
+        "restarts": [
+          {
+            "best_epoch": 33,
+            "peak_memory_mb": 81.693359375,
+            "restart": 0,
+            "seconds": 67.40394569998898,
+            "val_accuracy": 0.5,
+            "val_loss": 0.6931471252441406
+          },
+          {
+            "best_epoch": 6,
+            "peak_memory_mb": 82.35693359375,
+            "restart": 1,
+            "seconds": 33.181691400008276,
+            "val_accuracy": 0.504,
+            "val_loss": 0.6931354598999023
+          },
+          {
+            "best_epoch": 35,
+            "peak_memory_mb": 82.35693359375,
+            "restart": 2,
+            "seconds": 70.80296369999996,
+            "val_accuracy": 0.93,
+            "val_loss": 0.1487514705657959
+          }
+        ],
+        "rho": 0.8631740212440491,
+        "seconds": 171.38860079999722,
+        "seed": 1,
+        "selected_restart": 2,
+        "success": false,
+        "test_accuracy": 0.928,
+        "test_loss": 0.17255054569244385,
+        "validation": {
+          "best_epoch": 35,
+          "peak_memory_mb": 82.35693359375,
+          "restart": 2,
+          "seconds": 70.80296369999996,
+          "val_accuracy": 0.93,
+          "val_loss": 0.1487514705657959
+        }
+      },
+      {
+        "parameters": 59366,
+        "peak_memory_mb": 82.35693359375,
+        "restarts": [
+          {
+            "best_epoch": 2,
+            "peak_memory_mb": 81.693359375,
+            "restart": 0,
+            "seconds": 28.12982770000235,
+            "val_accuracy": 0.5,
+            "val_loss": 0.6931433181762695
+          },
+          {
+            "best_epoch": 18,
+            "peak_memory_mb": 82.35693359375,
+            "restart": 1,
+            "seconds": 48.53902530000778,
+            "val_accuracy": 0.498,
+            "val_loss": 0.6931093215942383
+          },
+          {
+            "best_epoch": 55,
+            "peak_memory_mb": 82.35693359375,
+            "restart": 2,
+            "seconds": 96.17643870000029,
+            "val_accuracy": 0.944,
+            "val_loss": 0.1282560739517212
+          }
+        ],
+        "rho": 0.8631740212440491,
+        "seconds": 172.84529170001042,
+        "seed": 2,
+        "selected_restart": 2,
+        "success": false,
+        "test_accuracy": 0.932,
+        "test_loss": 0.16277330875396728,
+        "validation": {
+          "best_epoch": 55,
+          "peak_memory_mb": 82.35693359375,
+          "restart": 2,
+          "seconds": 96.17643870000029,
+          "val_accuracy": 0.944,
+          "val_loss": 0.1282560739517212
+        }
+      },
+      {
+        "parameters": 59366,
+        "peak_memory_mb": 82.35693359375,
+        "restarts": [
+          {
+            "best_epoch": 30,
+            "peak_memory_mb": 81.693359375,
+            "restart": 0,
+            "seconds": 64.18333390000043,
+            "val_accuracy": 0.936,
+            "val_loss": 0.16003001117706298
+          },
+          {
+            "best_epoch": 32,
+            "peak_memory_mb": 82.35693359375,
+            "restart": 1,
+            "seconds": 66.32351810000546,
+            "val_accuracy": 0.93,
+            "val_loss": 0.15681805515289307
+          },
+          {
+            "best_epoch": 1,
+            "peak_memory_mb": 82.35693359375,
+            "restart": 2,
+            "seconds": 26.7422407999984,
+            "val_accuracy": 0.52,
+            "val_loss": 0.6930326690673828
+          }
+        ],
+        "rho": 0.8631740212440491,
+        "seconds": 157.2490928000043,
+        "seed": 3,
+        "selected_restart": 1,
+        "success": false,
+        "test_accuracy": 0.932,
+        "test_loss": 0.17210484099388124,
+        "validation": {
+          "best_epoch": 32,
+          "peak_memory_mb": 82.35693359375,
+          "restart": 1,
+          "seconds": 66.32351810000546,
+          "val_accuracy": 0.93,
+          "val_loss": 0.15681805515289307
+        }
+      },
+      {
+        "parameters": 59366,
+        "peak_memory_mb": 82.35693359375,
+        "restarts": [
+          {
+            "best_epoch": 53,
+            "peak_memory_mb": 81.693359375,
+            "restart": 0,
+            "seconds": 93.65004700000281,
+            "val_accuracy": 0.936,
+            "val_loss": 0.14885183811187744
+          },
+          {
+            "best_epoch": 60,
+            "peak_memory_mb": 82.35693359375,
+            "restart": 1,
+            "seconds": 102.24533370000427,
+            "val_accuracy": 0.94,
+            "val_loss": 0.13641391944885253
+          },
+          {
+            "best_epoch": 1,
+            "peak_memory_mb": 82.35693359375,
+            "restart": 2,
+            "seconds": 26.954023500002222,
+            "val_accuracy": 0.5,
+            "val_loss": 0.6931462097167969
+          }
+        ],
+        "rho": 0.8631740212440491,
+        "seconds": 222.8494042000093,
+        "seed": 4,
+        "selected_restart": 1,
+        "success": false,
+        "test_accuracy": 0.934,
+        "test_loss": 0.17058990097045898,
+        "validation": {
+          "best_epoch": 60,
+          "peak_memory_mb": 82.35693359375,
+          "restart": 1,
+          "seconds": 102.24533370000427,
+          "val_accuracy": 0.94,
+          "val_loss": 0.13641391944885253
+        }
+      },
+      {
+        "parameters": 59366,
+        "peak_memory_mb": 82.35693359375,
+        "restarts": [
+          {
+            "best_epoch": 17,
+            "peak_memory_mb": 81.693359375,
+            "restart": 0,
+            "seconds": 47.247331299993675,
+            "val_accuracy": 0.5,
+            "val_loss": 0.693147201538086
+          },
+          {
+            "best_epoch": 50,
+            "peak_memory_mb": 82.35693359375,
+            "restart": 1,
+            "seconds": 89.50707819999661,
+            "val_accuracy": 0.936,
+            "val_loss": 0.15681864261627199
+          },
+          {
+            "best_epoch": 4,
+            "peak_memory_mb": 82.35693359375,
+            "restart": 2,
+            "seconds": 30.872449900009087,
+            "val_accuracy": 0.5,
+            "val_loss": 0.6930019302368164
+          }
+        ],
+        "rho": 0.8631740212440491,
+        "seconds": 167.62685939999938,
+        "seed": 5,
+        "selected_restart": 1,
+        "success": false,
+        "test_accuracy": 0.946,
+        "test_loss": 0.1600451068878174,
+        "validation": {
+          "best_epoch": 50,
+          "peak_memory_mb": 82.35693359375,
+          "restart": 1,
+          "seconds": 89.50707819999661,
+          "val_accuracy": 0.936,
+          "val_loss": 0.15681864261627199
+        }
+      },
+      {
+        "parameters": 59366,
+        "peak_memory_mb": 83.0205078125,
+        "restarts": [
+          {
+            "best_epoch": 24,
+            "peak_memory_mb": 81.693359375,
+            "restart": 0,
+            "seconds": 56.11817980000342,
+            "val_accuracy": 0.94,
+            "val_loss": 0.19181062412261962
+          },
+          {
+            "best_epoch": 24,
+            "peak_memory_mb": 82.35693359375,
+            "restart": 1,
+            "seconds": 56.06149809999624,
+            "val_accuracy": 0.5,
+            "val_loss": 0.6931472778320312
+          },
+          {
+            "best_epoch": 3,
+            "peak_memory_mb": 83.0205078125,
+            "restart": 2,
+            "seconds": 29.29377600000589,
+            "val_accuracy": 0.5,
+            "val_loss": 0.6931451950073242
+          }
+        ],
+        "rho": 0.8631740212440491,
+        "seconds": 141.47345390000555,
+        "seed": 6,
+        "selected_restart": 0,
+        "success": false,
+        "test_accuracy": 0.924,
+        "test_loss": 0.21137535762786866,
+        "validation": {
+          "best_epoch": 24,
+          "peak_memory_mb": 81.693359375,
+          "restart": 0,
+          "seconds": 56.11817980000342,
+          "val_accuracy": 0.94,
+          "val_loss": 0.19181062412261962
+        }
+      },
+      {
+        "parameters": 59366,
+        "peak_memory_mb": 83.0205078125,
+        "restarts": [
+          {
+            "best_epoch": 51,
+            "peak_memory_mb": 81.693359375,
+            "restart": 0,
+            "seconds": 90.50469829999201,
+            "val_accuracy": 0.934,
+            "val_loss": 0.15938714981079102
+          },
+          {
+            "best_epoch": 3,
+            "peak_memory_mb": 82.35693359375,
+            "restart": 1,
+            "seconds": 29.336145499997656,
+            "val_accuracy": 0.514,
+            "val_loss": 0.6930659332275391
+          },
+          {
+            "best_epoch": 1,
+            "peak_memory_mb": 83.0205078125,
+            "restart": 2,
+            "seconds": 26.815467200009152,
+            "val_accuracy": 0.498,
+            "val_loss": 0.6930220336914062
+          }
+        ],
+        "rho": 0.8631740212440491,
+        "seconds": 146.65631099999882,
+        "seed": 7,
+        "selected_restart": 0,
+        "success": false,
+        "test_accuracy": 0.92,
+        "test_loss": 0.20066306257247926,
+        "validation": {
+          "best_epoch": 51,
+          "peak_memory_mb": 81.693359375,
+          "restart": 0,
+          "seconds": 90.50469829999201,
+          "val_accuracy": 0.934,
+          "val_loss": 0.15938714981079102
+        }
+      },
+      {
+        "parameters": 59366,
+        "peak_memory_mb": 82.35693359375,
+        "restarts": [
+          {
+            "best_epoch": 48,
+            "peak_memory_mb": 81.693359375,
+            "restart": 0,
+            "seconds": 87.16942380000546,
+            "val_accuracy": 0.5,
+            "val_loss": 0.6931472778320312
+          },
+          {
+            "best_epoch": 4,
+            "peak_memory_mb": 82.35693359375,
+            "restart": 1,
+            "seconds": 30.8103654999868,
+            "val_accuracy": 0.502,
+            "val_loss": 0.6931389007568359
+          },
+          {
+            "best_epoch": 30,
+            "peak_memory_mb": 82.35693359375,
+            "restart": 2,
+            "seconds": 64.15862889999698,
+            "val_accuracy": 0.932,
+            "val_loss": 0.15477792072296143
+          }
+        ],
+        "rho": 0.8631740212440491,
+        "seconds": 182.13841819998925,
+        "seed": 8,
+        "selected_restart": 2,
+        "success": false,
+        "test_accuracy": 0.926,
+        "test_loss": 0.16888235282897948,
+        "validation": {
+          "best_epoch": 30,
+          "peak_memory_mb": 82.35693359375,
+          "restart": 2,
+          "seconds": 64.15862889999698,
+          "val_accuracy": 0.932,
+          "val_loss": 0.15477792072296143
+        }
+      },
+      {
+        "parameters": 59366,
+        "peak_memory_mb": 83.0205078125,
+        "restarts": [
+          {
+            "best_epoch": 43,
+            "peak_memory_mb": 81.693359375,
+            "restart": 0,
+            "seconds": 80.11903190000157,
+            "val_accuracy": 0.946,
+            "val_loss": 0.13822632098197937
+          },
+          {
+            "best_epoch": 23,
+            "peak_memory_mb": 82.35693359375,
+            "restart": 1,
+            "seconds": 55.18885099999898,
+            "val_accuracy": 0.934,
+            "val_loss": 0.15470688629150392
+          },
+          {
+            "best_epoch": 26,
+            "peak_memory_mb": 83.0205078125,
+            "restart": 2,
+            "seconds": 58.85539009999775,
+            "val_accuracy": 0.5,
+            "val_loss": 0.6931472091674805
+          }
+        ],
+        "rho": 0.8631740212440491,
+        "seconds": 194.1632729999983,
+        "seed": 9,
+        "selected_restart": 0,
+        "success": false,
+        "test_accuracy": 0.936,
+        "test_loss": 0.1709476137161255,
+        "validation": {
+          "best_epoch": 43,
+          "peak_memory_mb": 81.693359375,
+          "restart": 0,
+          "seconds": 80.11903190000157,
+          "val_accuracy": 0.946,
+          "val_loss": 0.13822632098197937
+        }
+      }
+    ],
+    "fixed_er": [
+      {
+        "parameters": 59366,
+        "peak_memory_mb": 84.3681640625,
+        "restarts": [
+          {
+            "best_epoch": 45,
+            "peak_memory_mb": 82.923828125,
+            "restart": 0,
+            "seconds": 163.04950370000734,
+            "val_accuracy": 0.948,
+            "val_loss": 0.1403176383972168
+          },
+          {
+            "best_epoch": 2,
+            "peak_memory_mb": 83.64599609375,
+            "restart": 1,
+            "seconds": 55.29004599999462,
+            "val_accuracy": 0.5,
+            "val_loss": 0.6931471862792968
+          },
+          {
+            "best_epoch": 69,
+            "peak_memory_mb": 84.3681640625,
+            "restart": 2,
+            "seconds": 223.78556679999747,
+            "val_accuracy": 0.954,
+            "val_loss": 0.12314409589767455
+          }
+        ],
+        "rho": 1.0,
+        "seconds": 442.1251164999994,
+        "seed": 0,
+        "selected_restart": 2,
+        "success": false,
+        "test_accuracy": 0.948,
+        "test_loss": 0.14868121480941773,
+        "validation": {
+          "best_epoch": 69,
+          "peak_memory_mb": 84.3681640625,
+          "restart": 2,
+          "seconds": 223.78556679999747,
+          "val_accuracy": 0.954,
+          "val_loss": 0.12314409589767455
+        }
+      },
+      {
+        "parameters": 59366,
+        "peak_memory_mb": 83.64599609375,
+        "restarts": [
+          {
+            "best_epoch": 43,
+            "peak_memory_mb": 82.923828125,
+            "restart": 0,
+            "seconds": 158.34095359999628,
+            "val_accuracy": 0.936,
+            "val_loss": 0.14481106615066527
+          },
+          {
+            "best_epoch": 44,
+            "peak_memory_mb": 83.64599609375,
+            "restart": 1,
+            "seconds": 161.3138781000016,
+            "val_accuracy": 0.958,
+            "val_loss": 0.13110099649429321
+          },
+          {
+            "best_epoch": 2,
+            "peak_memory_mb": 83.64599609375,
+            "restart": 2,
+            "seconds": 55.440113100004965,
+            "val_accuracy": 0.5,
+            "val_loss": 0.6931471862792968
+          }
+        ],
+        "rho": 1.0,
+        "seconds": 375.09494480000285,
+        "seed": 1,
+        "selected_restart": 1,
+        "success": true,
+        "test_accuracy": 0.956,
+        "test_loss": 0.14271080017089843,
+        "validation": {
+          "best_epoch": 44,
+          "peak_memory_mb": 83.64599609375,
+          "restart": 1,
+          "seconds": 161.3138781000016,
+          "val_accuracy": 0.958,
+          "val_loss": 0.13110099649429321
+        }
+      },
+      {
+        "parameters": 59366,
+        "peak_memory_mb": 83.64599609375,
+        "restarts": [
+          {
+            "best_epoch": 5,
+            "peak_memory_mb": 82.923828125,
+            "restart": 0,
+            "seconds": 62.9780322000006,
+            "val_accuracy": 0.5,
+            "val_loss": 0.6928846588134766
+          },
+          {
+            "best_epoch": 2,
+            "peak_memory_mb": 83.64599609375,
+            "restart": 1,
+            "seconds": 55.427031300001545,
+            "val_accuracy": 0.526,
+            "val_loss": 0.6927423477172852
+          },
+          {
+            "best_epoch": 68,
+            "peak_memory_mb": 83.64599609375,
+            "restart": 2,
+            "seconds": 221.89444509999885,
+            "val_accuracy": 0.942,
+            "val_loss": 0.13953711080551148
+          }
+        ],
+        "rho": 1.0,
+        "seconds": 340.299508600001,
+        "seed": 2,
+        "selected_restart": 2,
+        "success": true,
+        "test_accuracy": 0.956,
+        "test_loss": 0.1369466314315796,
+        "validation": {
+          "best_epoch": 68,
+          "peak_memory_mb": 83.64599609375,
+          "restart": 2,
+          "seconds": 221.89444509999885,
+          "val_accuracy": 0.942,
+          "val_loss": 0.13953711080551148
+        }
+      },
+      {
+        "parameters": 59366,
+        "peak_memory_mb": 84.3681640625,
+        "restarts": [
+          {
+            "best_epoch": 34,
+            "peak_memory_mb": 82.923828125,
+            "restart": 0,
+            "seconds": 135.61425489999237,
+            "val_accuracy": 0.942,
+            "val_loss": 0.1358219232559204
+          },
+          {
+            "best_epoch": 14,
+            "peak_memory_mb": 83.64599609375,
+            "restart": 1,
+            "seconds": 85.81761579999875,
+            "val_accuracy": 0.5,
+            "val_loss": 0.6931473770141602
+          },
+          {
+            "best_epoch": 12,
+            "peak_memory_mb": 84.3681640625,
+            "restart": 2,
+            "seconds": 80.69989730000088,
+            "val_accuracy": 0.5,
+            "val_loss": 0.6931251983642578
+          }
+        ],
+        "rho": 1.0,
+        "seconds": 302.131767999992,
+        "seed": 3,
+        "selected_restart": 0,
+        "success": false,
+        "test_accuracy": 0.944,
+        "test_loss": 0.12289581632614135,
+        "validation": {
+          "best_epoch": 34,
+          "peak_memory_mb": 82.923828125,
+          "restart": 0,
+          "seconds": 135.61425489999237,
+          "val_accuracy": 0.942,
+          "val_loss": 0.1358219232559204
+        }
+      },
+      {
+        "parameters": 59366,
+        "peak_memory_mb": 83.64599609375,
+        "restarts": [
+          {
+            "best_epoch": 3,
+            "peak_memory_mb": 82.923828125,
+            "restart": 0,
+            "seconds": 57.56186180000077,
+            "val_accuracy": 0.5,
+            "val_loss": 0.6920768814086914
+          },
+          {
+            "best_epoch": 41,
+            "peak_memory_mb": 83.64599609375,
+            "restart": 1,
+            "seconds": 154.7495334999985,
+            "val_accuracy": 0.958,
+            "val_loss": 0.13735266590118408
+          },
+          {
+            "best_epoch": 8,
+            "peak_memory_mb": 83.64599609375,
+            "restart": 2,
+            "seconds": 70.64515119999123,
+            "val_accuracy": 0.5,
+            "val_loss": 0.6931489791870117
+          }
+        ],
+        "rho": 1.0,
+        "seconds": 282.9565464999905,
+        "seed": 4,
+        "selected_restart": 1,
+        "success": true,
+        "test_accuracy": 0.954,
+        "test_loss": 0.1314643100500107,
+        "validation": {
+          "best_epoch": 41,
+          "peak_memory_mb": 83.64599609375,
+          "restart": 1,
+          "seconds": 154.7495334999985,
+          "val_accuracy": 0.958,
+          "val_loss": 0.13735266590118408
+        }
+      },
+      {
+        "parameters": 59366,
+        "peak_memory_mb": 84.3681640625,
+        "restarts": [
+          {
+            "best_epoch": 58,
+            "peak_memory_mb": 82.923828125,
+            "restart": 0,
+            "seconds": 195.77972859999863,
+            "val_accuracy": 0.956,
+            "val_loss": 0.1298880763053894
+          },
+          {
+            "best_epoch": 5,
+            "peak_memory_mb": 83.64599609375,
+            "restart": 1,
+            "seconds": 62.88566700000956,
+            "val_accuracy": 0.528,
+            "val_loss": 0.6921205444335937
+          },
+          {
+            "best_epoch": 1,
+            "peak_memory_mb": 84.3681640625,
+            "restart": 2,
+            "seconds": 52.70431380000082,
+            "val_accuracy": 0.524,
+            "val_loss": 0.6927620010375977
+          }
+        ],
+        "rho": 1.0,
+        "seconds": 311.369709400009,
+        "seed": 5,
+        "selected_restart": 0,
+        "success": false,
+        "test_accuracy": 0.948,
+        "test_loss": 0.15336417150497436,
+        "validation": {
+          "best_epoch": 58,
+          "peak_memory_mb": 82.923828125,
+          "restart": 0,
+          "seconds": 195.77972859999863,
+          "val_accuracy": 0.956,
+          "val_loss": 0.1298880763053894
+        }
+      },
+      {
+        "parameters": 59366,
+        "peak_memory_mb": 84.3681640625,
+        "restarts": [
+          {
+            "best_epoch": 62,
+            "peak_memory_mb": 82.923828125,
+            "restart": 0,
+            "seconds": 206.1112984999927,
+            "val_accuracy": 0.952,
+            "val_loss": 0.11954908514022827
+          },
+          {
+            "best_epoch": 38,
+            "peak_memory_mb": 83.64599609375,
+            "restart": 1,
+            "seconds": 145.55785599999945,
+            "val_accuracy": 0.954,
+            "val_loss": 0.14607755947113038
+          },
+          {
+            "best_epoch": 53,
+            "peak_memory_mb": 84.3681640625,
+            "restart": 2,
+            "seconds": 183.74573860000237,
+            "val_accuracy": 0.944,
+            "val_loss": 0.12840637016296386
+          }
+        ],
+        "rho": 1.0,
+        "seconds": 535.4148930999945,
+        "seed": 6,
+        "selected_restart": 0,
+        "success": false,
+        "test_accuracy": 0.95,
+        "test_loss": 0.12907491064071655,
+        "validation": {
+          "best_epoch": 62,
+          "peak_memory_mb": 82.923828125,
+          "restart": 0,
+          "seconds": 206.1112984999927,
+          "val_accuracy": 0.952,
+          "val_loss": 0.11954908514022827
+        }
+      },
+      {
+        "parameters": 59366,
+        "peak_memory_mb": 83.64599609375,
+        "restarts": [
+          {
+            "best_epoch": 32,
+            "peak_memory_mb": 82.923828125,
+            "restart": 0,
+            "seconds": 130.77129309999873,
+            "val_accuracy": 0.5,
+            "val_loss": 0.693149887084961
+          },
+          {
+            "best_epoch": 31,
+            "peak_memory_mb": 83.64599609375,
+            "restart": 1,
+            "seconds": 128.47874389999197,
+            "val_accuracy": 0.948,
+            "val_loss": 0.14777487087249755
+          },
+          {
+            "best_epoch": 83,
+            "peak_memory_mb": 83.64599609375,
+            "restart": 2,
+            "seconds": 259.58801890000177,
+            "val_accuracy": 0.942,
+            "val_loss": 0.13079345607757567
+          }
+        ],
+        "rho": 1.0,
+        "seconds": 518.8380558999925,
+        "seed": 7,
+        "selected_restart": 2,
+        "success": true,
+        "test_accuracy": 0.952,
+        "test_loss": 0.12552616596221924,
+        "validation": {
+          "best_epoch": 83,
+          "peak_memory_mb": 83.64599609375,
+          "restart": 2,
+          "seconds": 259.58801890000177,
+          "val_accuracy": 0.942,
+          "val_loss": 0.13079345607757567
+        }
+      },
+      {
+        "parameters": 59366,
+        "peak_memory_mb": 84.3681640625,
+        "restarts": [
+          {
+            "best_epoch": 10,
+            "peak_memory_mb": 82.923828125,
+            "restart": 0,
+            "seconds": 75.55810179999389,
+            "val_accuracy": 0.518,
+            "val_loss": 0.6920733947753906
+          },
+          {
+            "best_epoch": 3,
+            "peak_memory_mb": 83.64599609375,
+            "restart": 1,
+            "seconds": 58.109954300001846,
+            "val_accuracy": 0.494,
+            "val_loss": 0.6931024780273437
+          },
+          {
+            "best_epoch": 46,
+            "peak_memory_mb": 84.3681640625,
+            "restart": 2,
+            "seconds": 165.7222241999989,
+            "val_accuracy": 0.946,
+            "val_loss": 0.144476722240448
+          }
+        ],
+        "rho": 1.0,
+        "seconds": 299.39028029999463,
+        "seed": 8,
+        "selected_restart": 2,
+        "success": false,
+        "test_accuracy": 0.936,
+        "test_loss": 0.1521906580924988,
+        "validation": {
+          "best_epoch": 46,
+          "peak_memory_mb": 84.3681640625,
+          "restart": 2,
+          "seconds": 165.7222241999989,
+          "val_accuracy": 0.946,
+          "val_loss": 0.144476722240448
+        }
+      },
+      {
+        "parameters": 59366,
+        "peak_memory_mb": 84.3681640625,
+        "restarts": [
+          {
+            "best_epoch": 23,
+            "peak_memory_mb": 82.923828125,
+            "restart": 0,
+            "seconds": 108.04798129999836,
+            "val_accuracy": 0.948,
+            "val_loss": 0.14382000017166138
+          },
+          {
+            "best_epoch": 6,
+            "peak_memory_mb": 83.64599609375,
+            "restart": 1,
+            "seconds": 65.52403400000185,
+            "val_accuracy": 0.5,
+            "val_loss": 0.693147216796875
+          },
+          {
+            "best_epoch": 26,
+            "peak_memory_mb": 84.3681640625,
+            "restart": 2,
+            "seconds": 115.57255880000594,
+            "val_accuracy": 0.5,
+            "val_loss": 0.6931471557617187
+          }
+        ],
+        "rho": 1.0,
+        "seconds": 289.14457410000614,
+        "seed": 9,
+        "selected_restart": 0,
+        "success": false,
+        "test_accuracy": 0.936,
+        "test_loss": 0.14979138422012328,
+        "validation": {
+          "best_epoch": 23,
+          "peak_memory_mb": 82.923828125,
+          "restart": 0,
+          "seconds": 108.04798129999836,
+          "val_accuracy": 0.948,
+          "val_loss": 0.14382000017166138
+        }
+      }
+    ],
+    "gat": [
+      {
+        "parameters": 61378,
+        "peak_memory_mb": 146.38720703125,
+        "restarts": [
+          {
+            "best_epoch": 2,
+            "peak_memory_mb": 145.90576171875,
+            "restart": 0,
+            "seconds": 28.317137799997,
+            "val_accuracy": 0.5,
+            "val_loss": 0.6931454620361328
+          },
+          {
+            "best_epoch": 4,
+            "peak_memory_mb": 146.38720703125,
+            "restart": 1,
+            "seconds": 30.861134900012985,
+            "val_accuracy": 0.5,
+            "val_loss": 0.692997200012207
+          },
+          {
+            "best_epoch": 7,
+            "peak_memory_mb": 146.38720703125,
+            "restart": 2,
+            "seconds": 34.56370810000226,
+            "val_accuracy": 0.5,
+            "val_loss": 0.6931477355957031
+          }
+        ],
+        "rho": null,
+        "seconds": 93.74198080001224,
+        "seed": 0,
+        "selected_restart": 1,
+        "success": false,
+        "test_accuracy": 0.556,
+        "test_loss": 0.6925040283203125,
+        "validation": {
+          "best_epoch": 4,
+          "peak_memory_mb": 146.38720703125,
+          "restart": 1,
+          "seconds": 30.861134900012985,
+          "val_accuracy": 0.5,
+          "val_loss": 0.692997200012207
+        }
+      },
+      {
+        "parameters": 61378,
+        "peak_memory_mb": 146.86865234375,
+        "restarts": [
+          {
+            "best_epoch": 15,
+            "peak_memory_mb": 145.90576171875,
+            "restart": 0,
+            "seconds": 45.05832189999637,
+            "val_accuracy": 0.5,
+            "val_loss": 0.6931471557617187
+          },
+          {
+            "best_epoch": 23,
+            "peak_memory_mb": 146.38720703125,
+            "restart": 1,
+            "seconds": 55.00945599999977,
+            "val_accuracy": 0.5,
+            "val_loss": 0.6931471710205078
+          },
+          {
+            "best_epoch": 2,
+            "peak_memory_mb": 146.86865234375,
+            "restart": 2,
+            "seconds": 28.303746399993543,
+            "val_accuracy": 0.5,
+            "val_loss": 0.6931512451171875
+          }
+        ],
+        "rho": null,
+        "seconds": 128.3715242999897,
+        "seed": 1,
+        "selected_restart": 0,
+        "success": false,
+        "test_accuracy": 0.5,
+        "test_loss": 0.6931471786499024,
+        "validation": {
+          "best_epoch": 15,
+          "peak_memory_mb": 145.90576171875,
+          "restart": 0,
+          "seconds": 45.05832189999637,
+          "val_accuracy": 0.5,
+          "val_loss": 0.6931471557617187
+        }
+      },
+      {
+        "parameters": 61378,
+        "peak_memory_mb": 146.86865234375,
+        "restarts": [
+          {
+            "best_epoch": 34,
+            "peak_memory_mb": 145.90576171875,
+            "restart": 0,
+            "seconds": 69.8014303999953,
+            "val_accuracy": 0.54,
+            "val_loss": 0.6922216491699219
+          },
+          {
+            "best_epoch": 9,
+            "peak_memory_mb": 146.38720703125,
+            "restart": 1,
+            "seconds": 37.41029760001402,
+            "val_accuracy": 0.508,
+            "val_loss": 0.6930428009033203
+          },
+          {
+            "best_epoch": 2,
+            "peak_memory_mb": 146.86865234375,
+            "restart": 2,
+            "seconds": 28.160431700001936,
+            "val_accuracy": 0.524,
+            "val_loss": 0.6930880737304688
+          }
+        ],
+        "rho": null,
+        "seconds": 135.37215970001125,
+        "seed": 2,
+        "selected_restart": 0,
+        "success": false,
+        "test_accuracy": 0.556,
+        "test_loss": 0.6902250747680664,
+        "validation": {
+          "best_epoch": 34,
+          "peak_memory_mb": 145.90576171875,
+          "restart": 0,
+          "seconds": 69.8014303999953,
+          "val_accuracy": 0.54,
+          "val_loss": 0.6922216491699219
+        }
+      },
+      {
+        "parameters": 61378,
+        "peak_memory_mb": 146.86865234375,
+        "restarts": [
+          {
+            "best_epoch": 6,
+            "peak_memory_mb": 145.90576171875,
+            "restart": 0,
+            "seconds": 33.27369499999622,
+            "val_accuracy": 0.5,
+            "val_loss": 0.6919871978759765
+          },
+          {
+            "best_epoch": 6,
+            "peak_memory_mb": 146.38720703125,
+            "restart": 1,
+            "seconds": 33.27826970000751,
+            "val_accuracy": 0.5,
+            "val_loss": 0.6927006301879883
+          },
+          {
+            "best_epoch": 4,
+            "peak_memory_mb": 146.86865234375,
+            "restart": 2,
+            "seconds": 30.89788829999452,
+            "val_accuracy": 0.528,
+            "val_loss": 0.6925667266845703
+          }
+        ],
+        "rho": null,
+        "seconds": 97.44985299999826,
+        "seed": 3,
+        "selected_restart": 0,
+        "success": false,
+        "test_accuracy": 0.5,
+        "test_loss": 0.6932882537841797,
+        "validation": {
+          "best_epoch": 6,
+          "peak_memory_mb": 145.90576171875,
+          "restart": 0,
+          "seconds": 33.27369499999622,
+          "val_accuracy": 0.5,
+          "val_loss": 0.6919871978759765
+        }
+      },
+      {
+        "parameters": 61378,
+        "peak_memory_mb": 146.86865234375,
+        "restarts": [
+          {
+            "best_epoch": 13,
+            "peak_memory_mb": 145.90576171875,
+            "restart": 0,
+            "seconds": 42.22561910000513,
+            "val_accuracy": 0.518,
+            "val_loss": 0.6928870544433594
+          },
+          {
+            "best_epoch": 5,
+            "peak_memory_mb": 146.38720703125,
+            "restart": 1,
+            "seconds": 32.11950159999833,
+            "val_accuracy": 0.494,
+            "val_loss": 0.6931330718994141
+          },
+          {
+            "best_epoch": 21,
+            "peak_memory_mb": 146.86865234375,
+            "restart": 2,
+            "seconds": 52.70115059999807,
+            "val_accuracy": 0.5,
+            "val_loss": 0.6928718566894532
+          }
+        ],
+        "rho": null,
+        "seconds": 127.04627130000154,
+        "seed": 4,
+        "selected_restart": 2,
+        "success": false,
+        "test_accuracy": 0.5,
+        "test_loss": 0.6931656112670899,
+        "validation": {
+          "best_epoch": 21,
+          "peak_memory_mb": 146.86865234375,
+          "restart": 2,
+          "seconds": 52.70115059999807,
+          "val_accuracy": 0.5,
+          "val_loss": 0.6928718566894532
+        }
+      },
+      {
+        "parameters": 61378,
+        "peak_memory_mb": 146.38720703125,
+        "restarts": [
+          {
+            "best_epoch": 17,
+            "peak_memory_mb": 145.90576171875,
+            "restart": 0,
+            "seconds": 47.36159859999316,
+            "val_accuracy": 0.5,
+            "val_loss": 0.6931471710205078
+          },
+          {
+            "best_epoch": 15,
+            "peak_memory_mb": 146.38720703125,
+            "restart": 1,
+            "seconds": 44.80865350000386,
+            "val_accuracy": 0.518,
+            "val_loss": 0.6921466064453125
+          },
+          {
+            "best_epoch": 32,
+            "peak_memory_mb": 146.38720703125,
+            "restart": 2,
+            "seconds": 66.88013809999393,
+            "val_accuracy": 0.508,
+            "val_loss": 0.6929093170166015
+          }
+        ],
+        "rho": null,
+        "seconds": 159.05039019999094,
+        "seed": 5,
+        "selected_restart": 1,
+        "success": false,
+        "test_accuracy": 0.532,
+        "test_loss": 0.6906042022705078,
+        "validation": {
+          "best_epoch": 15,
+          "peak_memory_mb": 146.38720703125,
+          "restart": 1,
+          "seconds": 44.80865350000386,
+          "val_accuracy": 0.518,
+          "val_loss": 0.6921466064453125
+        }
+      },
+      {
+        "parameters": 61378,
+        "peak_memory_mb": 146.86865234375,
+        "restarts": [
+          {
+            "best_epoch": 2,
+            "peak_memory_mb": 145.90576171875,
+            "restart": 0,
+            "seconds": 28.305658800003584,
+            "val_accuracy": 0.5,
+            "val_loss": 0.6931313323974609
+          },
+          {
+            "best_epoch": 24,
+            "peak_memory_mb": 146.38720703125,
+            "restart": 1,
+            "seconds": 56.4752972000133,
+            "val_accuracy": 0.5,
+            "val_loss": 0.6931472778320312
+          },
+          {
+            "best_epoch": 2,
+            "peak_memory_mb": 146.86865234375,
+            "restart": 2,
+            "seconds": 28.19332150000264,
+            "val_accuracy": 0.502,
+            "val_loss": 0.6931384963989258
+          }
+        ],
+        "rho": null,
+        "seconds": 112.97427750001953,
+        "seed": 6,
+        "selected_restart": 0,
+        "success": false,
+        "test_accuracy": 0.5,
+        "test_loss": 0.6930422592163086,
+        "validation": {
+          "best_epoch": 2,
+          "peak_memory_mb": 145.90576171875,
+          "restart": 0,
+          "seconds": 28.305658800003584,
+          "val_accuracy": 0.5,
+          "val_loss": 0.6931313323974609
+        }
+      },
+      {
+        "parameters": 61378,
+        "peak_memory_mb": 146.86865234375,
+        "restarts": [
+          {
+            "best_epoch": 6,
+            "peak_memory_mb": 145.90576171875,
+            "restart": 0,
+            "seconds": 33.199918999991496,
+            "val_accuracy": 0.516,
+            "val_loss": 0.6924875335693359
+          },
+          {
+            "best_epoch": 31,
+            "peak_memory_mb": 146.38720703125,
+            "restart": 1,
+            "seconds": 65.48553209999227,
+            "val_accuracy": 0.5,
+            "val_loss": 0.6931473083496094
+          },
+          {
+            "best_epoch": 13,
+            "peak_memory_mb": 146.86865234375,
+            "restart": 2,
+            "seconds": 42.46888479999325,
+            "val_accuracy": 0.52,
+            "val_loss": 0.6925013122558594
+          }
+        ],
+        "rho": null,
+        "seconds": 141.154335899977,
+        "seed": 7,
+        "selected_restart": 0,
+        "success": false,
+        "test_accuracy": 0.528,
+        "test_loss": 0.6918386154174805,
+        "validation": {
+          "best_epoch": 6,
+          "peak_memory_mb": 145.90576171875,
+          "restart": 0,
+          "seconds": 33.199918999991496,
+          "val_accuracy": 0.516,
+          "val_loss": 0.6924875335693359
+        }
+      },
+      {
+        "parameters": 61378,
+        "peak_memory_mb": 146.38720703125,
+        "restarts": [
+          {
+            "best_epoch": 42,
+            "peak_memory_mb": 145.90576171875,
+            "restart": 0,
+            "seconds": 79.39670659998956,
+            "val_accuracy": 0.5,
+            "val_loss": 0.6931472244262695
+          },
+          {
+            "best_epoch": 5,
+            "peak_memory_mb": 146.38720703125,
+            "restart": 1,
+            "seconds": 31.974228799997945,
+            "val_accuracy": 0.5,
+            "val_loss": 0.6929708938598633
+          },
+          {
+            "best_epoch": 17,
+            "peak_memory_mb": 146.38720703125,
+            "restart": 2,
+            "seconds": 47.49533679999877,
+            "val_accuracy": 0.5,
+            "val_loss": 0.6930950546264648
+          }
+        ],
+        "rho": null,
+        "seconds": 158.86627219998627,
+        "seed": 8,
+        "selected_restart": 1,
+        "success": false,
+        "test_accuracy": 0.5,
+        "test_loss": 0.6932660064697266,
+        "validation": {
+          "best_epoch": 5,
+          "peak_memory_mb": 146.38720703125,
+          "restart": 1,
+          "seconds": 31.974228799997945,
+          "val_accuracy": 0.5,
+          "val_loss": 0.6929708938598633
+        }
+      },
+      {
+        "parameters": 61378,
+        "peak_memory_mb": 146.86865234375,
+        "restarts": [
+          {
+            "best_epoch": 1,
+            "peak_memory_mb": 145.90576171875,
+            "restart": 0,
+            "seconds": 26.889646800002083,
+            "val_accuracy": 0.518,
+            "val_loss": 0.6928951950073242
+          },
+          {
+            "best_epoch": 1,
+            "peak_memory_mb": 146.38720703125,
+            "restart": 1,
+            "seconds": 26.88721919999807,
+            "val_accuracy": 0.5,
+            "val_loss": 0.6931236801147461
+          },
+          {
+            "best_epoch": 4,
+            "peak_memory_mb": 146.86865234375,
+            "restart": 2,
+            "seconds": 30.895940899994457,
+            "val_accuracy": 0.516,
+            "val_loss": 0.6929475173950196
+          }
+        ],
+        "rho": null,
+        "seconds": 84.67280689999461,
+        "seed": 9,
+        "selected_restart": 0,
+        "success": false,
+        "test_accuracy": 0.486,
+        "test_loss": 0.6932828674316406,
+        "validation": {
+          "best_epoch": 1,
+          "peak_memory_mb": 145.90576171875,
+          "restart": 0,
+          "seconds": 26.889646800002083,
+          "val_accuracy": 0.518,
+          "val_loss": 0.6928951950073242
+        }
+      }
+    ],
+    "gcn": [
+      {
+        "parameters": 21698,
+        "peak_memory_mb": 76.28369140625,
+        "restarts": [
+          {
+            "best_epoch": 10,
+            "peak_memory_mb": 76.10498046875,
+            "restart": 0,
+            "seconds": 26.512212200002978,
+            "val_accuracy": 0.508,
+            "val_loss": 0.6930795822143555
+          },
+          {
+            "best_epoch": 76,
+            "peak_memory_mb": 76.28369140625,
+            "restart": 1,
+            "seconds": 83.06079230000614,
+            "val_accuracy": 0.814,
+            "val_loss": 0.4200430946350098
+          },
+          {
+            "best_epoch": 6,
+            "peak_memory_mb": 76.28369140625,
+            "restart": 2,
+            "seconds": 22.462066799998865,
+            "val_accuracy": 0.514,
+            "val_loss": 0.6928431015014649
+          }
+        ],
+        "rho": null,
+        "seconds": 132.03507130000798,
+        "seed": 0,
+        "selected_restart": 1,
+        "success": false,
+        "test_accuracy": 0.818,
+        "test_loss": 0.40859279632568357,
+        "validation": {
+          "best_epoch": 76,
+          "peak_memory_mb": 76.28369140625,
+          "restart": 1,
+          "seconds": 83.06079230000614,
+          "val_accuracy": 0.814,
+          "val_loss": 0.4200430946350098
+        }
+      },
+      {
+        "parameters": 21698,
+        "peak_memory_mb": 76.28369140625,
+        "restarts": [
+          {
+            "best_epoch": 33,
+            "peak_memory_mb": 76.10498046875,
+            "restart": 0,
+            "seconds": 45.66407650000474,
+            "val_accuracy": 0.494,
+            "val_loss": 0.6931474990844727
+          },
+          {
+            "best_epoch": 4,
+            "peak_memory_mb": 76.28369140625,
+            "restart": 1,
+            "seconds": 20.71100409999781,
+            "val_accuracy": 0.504,
+            "val_loss": 0.6931255722045898
+          },
+          {
+            "best_epoch": 2,
+            "peak_memory_mb": 76.28369140625,
+            "restart": 2,
+            "seconds": 19.008616999999504,
+            "val_accuracy": 0.5,
+            "val_loss": 0.6931472778320312
+          }
+        ],
+        "rho": null,
+        "seconds": 85.38369760000205,
+        "seed": 1,
+        "selected_restart": 1,
+        "success": false,
+        "test_accuracy": 0.5,
+        "test_loss": 0.6931859130859375,
+        "validation": {
+          "best_epoch": 4,
+          "peak_memory_mb": 76.28369140625,
+          "restart": 1,
+          "seconds": 20.71100409999781,
+          "val_accuracy": 0.504,
+          "val_loss": 0.6931255722045898
+        }
+      },
+      {
+        "parameters": 21698,
+        "peak_memory_mb": 76.46240234375,
+        "restarts": [
+          {
+            "best_epoch": 7,
+            "peak_memory_mb": 76.10498046875,
+            "restart": 0,
+            "seconds": 23.39209259999916,
+            "val_accuracy": 0.506,
+            "val_loss": 0.693036117553711
+          },
+          {
+            "best_epoch": 10,
+            "peak_memory_mb": 76.28369140625,
+            "restart": 1,
+            "seconds": 25.860251300007803,
+            "val_accuracy": 0.5,
+            "val_loss": 0.6931471633911133
+          },
+          {
+            "best_epoch": 9,
+            "peak_memory_mb": 76.46240234375,
+            "restart": 2,
+            "seconds": 24.97564419999253,
+            "val_accuracy": 0.504,
+            "val_loss": 0.6927782592773437
+          }
+        ],
+        "rho": null,
+        "seconds": 74.2279880999995,
+        "seed": 2,
+        "selected_restart": 2,
+        "success": false,
+        "test_accuracy": 0.51,
+        "test_loss": 0.6931251068115234,
+        "validation": {
+          "best_epoch": 9,
+          "peak_memory_mb": 76.46240234375,
+          "restart": 2,
+          "seconds": 24.97564419999253,
+          "val_accuracy": 0.504,
+          "val_loss": 0.6927782592773437
+        }
+      },
+      {
+        "parameters": 21698,
+        "peak_memory_mb": 76.28369140625,
+        "restarts": [
+          {
+            "best_epoch": 14,
+            "peak_memory_mb": 76.10498046875,
+            "restart": 0,
+            "seconds": 29.31292620000022,
+            "val_accuracy": 0.5,
+            "val_loss": 0.6931471939086914
+          },
+          {
+            "best_epoch": 5,
+            "peak_memory_mb": 76.28369140625,
+            "restart": 1,
+            "seconds": 21.51261130000057,
+            "val_accuracy": 0.506,
+            "val_loss": 0.6930635070800781
+          },
+          {
+            "best_epoch": 6,
+            "peak_memory_mb": 76.28369140625,
+            "restart": 2,
+            "seconds": 22.371837600003346,
+            "val_accuracy": 0.506,
+            "val_loss": 0.6931317901611328
+          }
+        ],
+        "rho": null,
+        "seconds": 73.19737510000414,
+        "seed": 3,
+        "selected_restart": 1,
+        "success": false,
+        "test_accuracy": 0.496,
+        "test_loss": 0.6932551498413086,
+        "validation": {
+          "best_epoch": 5,
+          "peak_memory_mb": 76.28369140625,
+          "restart": 1,
+          "seconds": 21.51261130000057,
+          "val_accuracy": 0.506,
+          "val_loss": 0.6930635070800781
+        }
+      },
+      {
+        "parameters": 21698,
+        "peak_memory_mb": 76.28369140625,
+        "restarts": [
+          {
+            "best_epoch": 7,
+            "peak_memory_mb": 76.10498046875,
+            "restart": 0,
+            "seconds": 23.44358610000927,
+            "val_accuracy": 0.5,
+            "val_loss": 0.6929760818481445
+          },
+          {
+            "best_epoch": 7,
+            "peak_memory_mb": 76.28369140625,
+            "restart": 1,
+            "seconds": 23.27398369999719,
+            "val_accuracy": 0.518,
+            "val_loss": 0.6928872985839843
+          },
+          {
+            "best_epoch": 5,
+            "peak_memory_mb": 76.28369140625,
+            "restart": 2,
+            "seconds": 21.646780200011563,
+            "val_accuracy": 0.508,
+            "val_loss": 0.6925643768310547
+          }
+        ],
+        "rho": null,
+        "seconds": 68.36435000001802,
+        "seed": 4,
+        "selected_restart": 2,
+        "success": false,
+        "test_accuracy": 0.512,
+        "test_loss": 0.6911404876708984,
+        "validation": {
+          "best_epoch": 5,
+          "peak_memory_mb": 76.28369140625,
+          "restart": 2,
+          "seconds": 21.646780200011563,
+          "val_accuracy": 0.508,
+          "val_loss": 0.6925643768310547
+        }
+      },
+      {
+        "parameters": 21698,
+        "peak_memory_mb": 76.46240234375,
+        "restarts": [
+          {
+            "best_epoch": 3,
+            "peak_memory_mb": 76.10498046875,
+            "restart": 0,
+            "seconds": 19.82530470000347,
+            "val_accuracy": 0.522,
+            "val_loss": 0.6928821258544922
+          },
+          {
+            "best_epoch": 27,
+            "peak_memory_mb": 76.28369140625,
+            "restart": 1,
+            "seconds": 40.51626750000287,
+            "val_accuracy": 0.502,
+            "val_loss": 0.6929293136596679
+          },
+          {
+            "best_epoch": 3,
+            "peak_memory_mb": 76.46240234375,
+            "restart": 2,
+            "seconds": 19.88216829999874,
+            "val_accuracy": 0.52,
+            "val_loss": 0.692921257019043
+          }
+        ],
+        "rho": null,
+        "seconds": 80.22374050000508,
+        "seed": 5,
+        "selected_restart": 0,
+        "success": false,
+        "test_accuracy": 0.522,
+        "test_loss": 0.6916049041748047,
+        "validation": {
+          "best_epoch": 3,
+          "peak_memory_mb": 76.10498046875,
+          "restart": 0,
+          "seconds": 19.82530470000347,
+          "val_accuracy": 0.522,
+          "val_loss": 0.6928821258544922
+        }
+      },
+      {
+        "parameters": 21698,
+        "peak_memory_mb": 76.28369140625,
+        "restarts": [
+          {
+            "best_epoch": 28,
+            "peak_memory_mb": 76.10498046875,
+            "restart": 0,
+            "seconds": 41.20926139999938,
+            "val_accuracy": 0.5,
+            "val_loss": 0.6931472778320312
+          },
+          {
+            "best_epoch": 11,
+            "peak_memory_mb": 76.28369140625,
+            "restart": 1,
+            "seconds": 26.751207099994645,
+            "val_accuracy": 0.5,
+            "val_loss": 0.6931462860107422
+          },
+          {
+            "best_epoch": 104,
+            "peak_memory_mb": 76.28369140625,
+            "restart": 2,
+            "seconds": 103.45695750000596,
+            "val_accuracy": 0.858,
+            "val_loss": 0.3144644832611084
+          }
+        ],
+        "rho": null,
+        "seconds": 171.41742599999998,
+        "seed": 6,
+        "selected_restart": 2,
+        "success": false,
+        "test_accuracy": 0.85,
+        "test_loss": 0.33542925071716306,
+        "validation": {
+          "best_epoch": 104,
+          "peak_memory_mb": 76.28369140625,
+          "restart": 2,
+          "seconds": 103.45695750000596,
+          "val_accuracy": 0.858,
+          "val_loss": 0.3144644832611084
+        }
+      },
+      {
+        "parameters": 21698,
+        "peak_memory_mb": 76.46240234375,
+        "restarts": [
+          {
+            "best_epoch": 5,
+            "peak_memory_mb": 76.10498046875,
+            "restart": 0,
+            "seconds": 21.66944810000132,
+            "val_accuracy": 0.506,
+            "val_loss": 0.6930983657836914
+          },
+          {
+            "best_epoch": 7,
+            "peak_memory_mb": 76.28369140625,
+            "restart": 1,
+            "seconds": 23.39978140000312,
+            "val_accuracy": 0.5,
+            "val_loss": 0.693147216796875
+          },
+          {
+            "best_epoch": 5,
+            "peak_memory_mb": 76.46240234375,
+            "restart": 2,
+            "seconds": 21.572527099997387,
+            "val_accuracy": 0.51,
+            "val_loss": 0.6931233825683594
+          }
+        ],
+        "rho": null,
+        "seconds": 66.64175660000183,
+        "seed": 7,
+        "selected_restart": 0,
+        "success": false,
+        "test_accuracy": 0.458,
+        "test_loss": 0.6934739456176758,
+        "validation": {
+          "best_epoch": 5,
+          "peak_memory_mb": 76.10498046875,
+          "restart": 0,
+          "seconds": 21.66944810000132,
+          "val_accuracy": 0.506,
+          "val_loss": 0.6930983657836914
+        }
+      },
+      {
+        "parameters": 21698,
+        "peak_memory_mb": 76.28369140625,
+        "restarts": [
+          {
+            "best_epoch": 48,
+            "peak_memory_mb": 76.10498046875,
+            "restart": 0,
+            "seconds": 58.72527819999959,
+            "val_accuracy": 0.5,
+            "val_loss": 0.6931472091674805
+          },
+          {
+            "best_epoch": 16,
+            "peak_memory_mb": 76.28369140625,
+            "restart": 1,
+            "seconds": 31.119341099998564,
+            "val_accuracy": 0.5,
+            "val_loss": 0.6930526199340821
+          },
+          {
+            "best_epoch": 8,
+            "peak_memory_mb": 76.28369140625,
+            "restart": 2,
+            "seconds": 24.159874100005254,
+            "val_accuracy": 0.5,
+            "val_loss": 0.6930283050537109
+          }
+        ],
+        "rho": null,
+        "seconds": 114.00449340000341,
+        "seed": 8,
+        "selected_restart": 2,
+        "success": false,
+        "test_accuracy": 0.5,
+        "test_loss": 0.6928023986816406,
+        "validation": {
+          "best_epoch": 8,
+          "peak_memory_mb": 76.28369140625,
+          "restart": 2,
+          "seconds": 24.159874100005254,
+          "val_accuracy": 0.5,
+          "val_loss": 0.6930283050537109
+        }
+      },
+      {
+        "parameters": 21698,
+        "peak_memory_mb": 76.28369140625,
+        "restarts": [
+          {
+            "best_epoch": 8,
+            "peak_memory_mb": 76.10498046875,
+            "restart": 0,
+            "seconds": 24.40795349999098,
+            "val_accuracy": 0.51,
+            "val_loss": 0.6929992752075196
+          },
+          {
+            "best_epoch": 11,
+            "peak_memory_mb": 76.28369140625,
+            "restart": 1,
+            "seconds": 26.685546499997145,
+            "val_accuracy": 0.508,
+            "val_loss": 0.6926037673950195
+          },
+          {
+            "best_epoch": 26,
+            "peak_memory_mb": 76.28369140625,
+            "restart": 2,
+            "seconds": 39.67104180000024,
+            "val_accuracy": 0.5,
+            "val_loss": 0.693147087097168
+          }
+        ],
+        "rho": null,
+        "seconds": 90.76454179998836,
+        "seed": 9,
+        "selected_restart": 1,
+        "success": false,
+        "test_accuracy": 0.528,
+        "test_loss": 0.6924454574584961,
+        "validation": {
+          "best_epoch": 11,
+          "peak_memory_mb": 76.28369140625,
+          "restart": 1,
+          "seconds": 26.685546499997145,
+          "val_accuracy": 0.508,
+          "val_loss": 0.6926037673950195
+        }
+      }
+    ],
+    "local_gate": [
+      {
+        "parameters": 59366,
+        "peak_memory_mb": 102.03564453125,
+        "restarts": [
+          {
+            "best_epoch": 12,
+            "peak_memory_mb": 101.27197265625,
+            "restart": 0,
+            "seconds": 46.31929859999218,
+            "val_accuracy": 0.51,
+            "val_loss": 0.691418083190918
+          },
+          {
+            "best_epoch": 30,
+            "peak_memory_mb": 102.03564453125,
+            "restart": 1,
+            "seconds": 72.50292319999426,
+            "val_accuracy": 0.72,
+            "val_loss": 0.5396381874084473
+          },
+          {
+            "best_epoch": 16,
+            "peak_memory_mb": 102.03564453125,
+            "restart": 2,
+            "seconds": 52.35188259999268,
+            "val_accuracy": 0.504,
+            "val_loss": 0.6929648132324219
+          }
+        ],
+        "rho": 0.8998347520828247,
+        "seconds": 171.17410439997911,
+        "seed": 0,
+        "selected_restart": 1,
+        "success": false,
+        "test_accuracy": 0.72,
+        "test_loss": 0.5176406326293945,
+        "validation": {
+          "best_epoch": 30,
+          "peak_memory_mb": 102.03564453125,
+          "restart": 1,
+          "seconds": 72.50292319999426,
+          "val_accuracy": 0.72,
+          "val_loss": 0.5396381874084473
+        }
+      },
+      {
+        "parameters": 59366,
+        "peak_memory_mb": 102.03564453125,
+        "restarts": [
+          {
+            "best_epoch": 1,
+            "peak_memory_mb": 101.27197265625,
+            "restart": 0,
+            "seconds": 30.43965840000601,
+            "val_accuracy": 0.546,
+            "val_loss": 0.6927720031738281
+          },
+          {
+            "best_epoch": 45,
+            "peak_memory_mb": 102.03564453125,
+            "restart": 1,
+            "seconds": 94.56738169999153,
+            "val_accuracy": 0.912,
+            "val_loss": 0.2331874189376831
+          },
+          {
+            "best_epoch": 4,
+            "peak_memory_mb": 102.03564453125,
+            "restart": 2,
+            "seconds": 34.80868879999616,
+            "val_accuracy": 0.5,
+            "val_loss": 0.693149169921875
+          }
+        ],
+        "rho": 0.00023768564278725535,
+        "seconds": 159.8157288999937,
+        "seed": 1,
+        "selected_restart": 1,
+        "success": false,
+        "test_accuracy": 0.912,
+        "test_loss": 0.23836327075958252,
+        "validation": {
+          "best_epoch": 45,
+          "peak_memory_mb": 102.03564453125,
+          "restart": 1,
+          "seconds": 94.56738169999153,
+          "val_accuracy": 0.912,
+          "val_loss": 0.2331874189376831
+        }
+      },
+      {
+        "parameters": 59366,
+        "peak_memory_mb": 102.79931640625,
+        "restarts": [
+          {
+            "best_epoch": 59,
+            "peak_memory_mb": 101.27197265625,
+            "restart": 0,
+            "seconds": 114.84266389999539,
+            "val_accuracy": 0.922,
+            "val_loss": 0.1826312346458435
+          },
+          {
+            "best_epoch": 1,
+            "peak_memory_mb": 102.03564453125,
+            "restart": 1,
+            "seconds": 30.738920600007987,
+            "val_accuracy": 0.506,
+            "val_loss": 0.6922333374023437
+          },
+          {
+            "best_epoch": 7,
+            "peak_memory_mb": 102.79931640625,
+            "restart": 2,
+            "seconds": 39.36108829999284,
+            "val_accuracy": 0.5,
+            "val_loss": 0.6931471557617187
+          }
+        ],
+        "rho": 0.6158395409584045,
+        "seconds": 184.94267279999622,
+        "seed": 2,
+        "selected_restart": 0,
+        "success": false,
+        "test_accuracy": 0.924,
+        "test_loss": 0.20355121326446532,
+        "validation": {
+          "best_epoch": 59,
+          "peak_memory_mb": 101.27197265625,
+          "restart": 0,
+          "seconds": 114.84266389999539,
+          "val_accuracy": 0.922,
+          "val_loss": 0.1826312346458435
+        }
+      },
+      {
+        "parameters": 59366,
+        "peak_memory_mb": 102.79931640625,
+        "restarts": [
+          {
+            "best_epoch": 22,
+            "peak_memory_mb": 101.27197265625,
+            "restart": 0,
+            "seconds": 60.80764349999663,
+            "val_accuracy": 0.524,
+            "val_loss": 0.6917129211425781
+          },
+          {
+            "best_epoch": 18,
+            "peak_memory_mb": 102.03564453125,
+            "restart": 1,
+            "seconds": 55.287742600005004,
+            "val_accuracy": 0.494,
+            "val_loss": 0.6930966720581054
+          },
+          {
+            "best_epoch": 22,
+            "peak_memory_mb": 102.79931640625,
+            "restart": 2,
+            "seconds": 61.16916810000839,
+            "val_accuracy": 0.5,
+            "val_loss": 0.6931471710205078
+          }
+        ],
+        "rho": 0.15028634667396545,
+        "seconds": 177.26455420001002,
+        "seed": 3,
+        "selected_restart": 0,
+        "success": false,
+        "test_accuracy": 0.486,
+        "test_loss": 0.6938845291137695,
+        "validation": {
+          "best_epoch": 22,
+          "peak_memory_mb": 101.27197265625,
+          "restart": 0,
+          "seconds": 60.80764349999663,
+          "val_accuracy": 0.524,
+          "val_loss": 0.6917129211425781
+        }
+      },
+      {
+        "parameters": 59366,
+        "peak_memory_mb": 102.03564453125,
+        "restarts": [
+          {
+            "best_epoch": 4,
+            "peak_memory_mb": 101.27197265625,
+            "restart": 0,
+            "seconds": 34.78556810000737,
+            "val_accuracy": 0.5,
+            "val_loss": 0.6927996063232422
+          },
+          {
+            "best_epoch": 78,
+            "peak_memory_mb": 102.03564453125,
+            "restart": 1,
+            "seconds": 142.51711729999806,
+            "val_accuracy": 0.904,
+            "val_loss": 0.2521257991790771
+          },
+          {
+            "best_epoch": 21,
+            "peak_memory_mb": 102.03564453125,
+            "restart": 2,
+            "seconds": 59.470210500003304,
+            "val_accuracy": 0.5,
+            "val_loss": 0.6931493682861328
+          }
+        ],
+        "rho": 0.5158945322036743,
+        "seconds": 236.77289590000873,
+        "seed": 4,
+        "selected_restart": 1,
+        "success": false,
+        "test_accuracy": 0.878,
+        "test_loss": 0.29222124290466306,
+        "validation": {
+          "best_epoch": 78,
+          "peak_memory_mb": 102.03564453125,
+          "restart": 1,
+          "seconds": 142.51711729999806,
+          "val_accuracy": 0.904,
+          "val_loss": 0.2521257991790771
+        }
+      },
+      {
+        "parameters": 59366,
+        "peak_memory_mb": 102.79931640625,
+        "restarts": [
+          {
+            "best_epoch": 81,
+            "peak_memory_mb": 101.27197265625,
+            "restart": 0,
+            "seconds": 146.3164023999998,
+            "val_accuracy": 0.862,
+            "val_loss": 0.3134728717803955
+          },
+          {
+            "best_epoch": 10,
+            "peak_memory_mb": 102.03564453125,
+            "restart": 1,
+            "seconds": 43.57069819999742,
+            "val_accuracy": 0.5,
+            "val_loss": 0.6930603637695313
+          },
+          {
+            "best_epoch": 7,
+            "peak_memory_mb": 102.79931640625,
+            "restart": 2,
+            "seconds": 39.10911629999464,
+            "val_accuracy": 0.496,
+            "val_loss": 0.6930939102172852
+          }
+        ],
+        "rho": 0.9122589230537415,
+        "seconds": 228.99621689999185,
+        "seed": 5,
+        "selected_restart": 0,
+        "success": false,
+        "test_accuracy": 0.854,
+        "test_loss": 0.35180121994018554,
+        "validation": {
+          "best_epoch": 81,
+          "peak_memory_mb": 101.27197265625,
+          "restart": 0,
+          "seconds": 146.3164023999998,
+          "val_accuracy": 0.862,
+          "val_loss": 0.3134728717803955
+        }
+      },
+      {
+        "parameters": 59366,
+        "peak_memory_mb": 102.79931640625,
+        "restarts": [
+          {
+            "best_epoch": 65,
+            "peak_memory_mb": 101.27197265625,
+            "restart": 0,
+            "seconds": 123.39786270000332,
+            "val_accuracy": 0.894,
+            "val_loss": 0.2763610897064209
+          },
+          {
+            "best_epoch": 12,
+            "peak_memory_mb": 102.03564453125,
+            "restart": 1,
+            "seconds": 46.55606230000558,
+            "val_accuracy": 0.508,
+            "val_loss": 0.6930588684082031
+          },
+          {
+            "best_epoch": 117,
+            "peak_memory_mb": 102.79931640625,
+            "restart": 2,
+            "seconds": 174.59951770000043,
+            "val_accuracy": 0.876,
+            "val_loss": 0.25608358573913576
+          }
+        ],
+        "rho": 0.5255470871925354,
+        "seconds": 344.5534427000093,
+        "seed": 6,
+        "selected_restart": 2,
+        "success": false,
+        "test_accuracy": 0.862,
+        "test_loss": 0.29854535675048827,
+        "validation": {
+          "best_epoch": 117,
+          "peak_memory_mb": 102.79931640625,
+          "restart": 2,
+          "seconds": 174.59951770000043,
+          "val_accuracy": 0.876,
+          "val_loss": 0.25608358573913576
+        }
+      },
+      {
+        "parameters": 59366,
+        "peak_memory_mb": 102.79931640625,
+        "restarts": [
+          {
+            "best_epoch": 73,
+            "peak_memory_mb": 101.27197265625,
+            "restart": 0,
+            "seconds": 135.10071959999914,
+            "val_accuracy": 0.938,
+            "val_loss": 0.1477239980697632
+          },
+          {
+            "best_epoch": 2,
+            "peak_memory_mb": 102.03564453125,
+            "restart": 1,
+            "seconds": 32.01179530000081,
+            "val_accuracy": 0.472,
+            "val_loss": 0.6932349624633789
+          },
+          {
+            "best_epoch": 8,
+            "peak_memory_mb": 102.79931640625,
+            "restart": 2,
+            "seconds": 40.758143400002155,
+            "val_accuracy": 0.5,
+            "val_loss": 0.6931056747436524
+          }
+        ],
+        "rho": 0.09397312253713608,
+        "seconds": 207.8706583000021,
+        "seed": 7,
+        "selected_restart": 0,
+        "success": false,
+        "test_accuracy": 0.936,
+        "test_loss": 0.16370115470886232,
+        "validation": {
+          "best_epoch": 73,
+          "peak_memory_mb": 101.27197265625,
+          "restart": 0,
+          "seconds": 135.10071959999914,
+          "val_accuracy": 0.938,
+          "val_loss": 0.1477239980697632
+        }
+      },
+      {
+        "parameters": 59366,
+        "peak_memory_mb": 102.03564453125,
+        "restarts": [
+          {
+            "best_epoch": 35,
+            "peak_memory_mb": 101.27197265625,
+            "restart": 0,
+            "seconds": 79.85301069999696,
+            "val_accuracy": 0.512,
+            "val_loss": 0.6930007934570312
+          },
+          {
+            "best_epoch": 1,
+            "peak_memory_mb": 102.03564453125,
+            "restart": 1,
+            "seconds": 30.425887000004877,
+            "val_accuracy": 0.5,
+            "val_loss": 0.6920735244750976
+          },
+          {
+            "best_epoch": 119,
+            "peak_memory_mb": 102.03564453125,
+            "restart": 2,
+            "seconds": 174.39139540000178,
+            "val_accuracy": 0.95,
+            "val_loss": 0.1300648937225342
+          }
+        ],
+        "rho": 0.45588481426239014,
+        "seconds": 284.6702931000036,
+        "seed": 8,
+        "selected_restart": 2,
+        "success": false,
+        "test_accuracy": 0.932,
+        "test_loss": 0.19324018001556398,
+        "validation": {
+          "best_epoch": 119,
+          "peak_memory_mb": 102.03564453125,
+          "restart": 2,
+          "seconds": 174.39139540000178,
+          "val_accuracy": 0.95,
+          "val_loss": 0.1300648937225342
+        }
+      },
+      {
+        "parameters": 59366,
+        "peak_memory_mb": 102.03564453125,
+        "restarts": [
+          {
+            "best_epoch": 21,
+            "peak_memory_mb": 101.27197265625,
+            "restart": 0,
+            "seconds": 59.790957300006994,
+            "val_accuracy": 0.5,
+            "val_loss": 0.6931471176147461
+          },
+          {
+            "best_epoch": 37,
+            "peak_memory_mb": 102.03564453125,
+            "restart": 1,
+            "seconds": 82.8440624000068,
+            "val_accuracy": 0.794,
+            "val_loss": 0.48387057495117186
+          },
+          {
+            "best_epoch": 10,
+            "peak_memory_mb": 102.03564453125,
+            "restart": 2,
+            "seconds": 43.64974739999161,
+            "val_accuracy": 0.506,
+            "val_loss": 0.6931314544677735
+          }
+        ],
+        "rho": 0.640393853187561,
+        "seconds": 186.2847671000054,
+        "seed": 9,
+        "selected_restart": 1,
+        "success": false,
+        "test_accuracy": 0.802,
+        "test_loss": 0.4697398109436035,
+        "validation": {
+          "best_epoch": 37,
+          "peak_memory_mb": 102.03564453125,
+          "restart": 1,
+          "seconds": 82.8440624000068,
+          "val_accuracy": 0.794,
+          "val_loss": 0.48387057495117186
+        }
+      }
+    ],
+    "oracle_local": [
+      {
+        "parameters": 34242,
+        "peak_memory_mb": 82.2197265625,
+        "restarts": [
+          {
+            "best_epoch": 114,
+            "peak_memory_mb": 81.9453125,
+            "restart": 0,
+            "seconds": 97.32285579999734,
+            "val_accuracy": 0.986,
+            "val_loss": 0.06406544280052186
+          },
+          {
+            "best_epoch": 29,
+            "peak_memory_mb": 82.2197265625,
+            "restart": 1,
+            "seconds": 39.47118949999276,
+            "val_accuracy": 0.978,
+            "val_loss": 0.05900346374511719
+          },
+          {
+            "best_epoch": 29,
+            "peak_memory_mb": 82.2197265625,
+            "restart": 2,
+            "seconds": 39.655915399998776,
+            "val_accuracy": 0.5,
+            "val_loss": 0.6931472091674805
+          }
+        ],
+        "rho": 0.0001,
+        "seconds": 176.44996069998888,
+        "seed": 0,
+        "selected_restart": 1,
+        "success": true,
+        "test_accuracy": 0.97,
+        "test_loss": 0.09167937731742859,
+        "validation": {
+          "best_epoch": 29,
+          "peak_memory_mb": 82.2197265625,
+          "restart": 1,
+          "seconds": 39.47118949999276,
+          "val_accuracy": 0.978,
+          "val_loss": 0.05900346374511719
+        }
+      },
+      {
+        "parameters": 34242,
+        "peak_memory_mb": 82.494140625,
+        "restarts": [
+          {
+            "best_epoch": 54,
+            "peak_memory_mb": 81.9453125,
+            "restart": 0,
+            "seconds": 59.78453000000445,
+            "val_accuracy": 0.984,
+            "val_loss": 0.05113623708486557
+          },
+          {
+            "best_epoch": 19,
+            "peak_memory_mb": 82.2197265625,
+            "restart": 1,
+            "seconds": 31.43011230000411,
+            "val_accuracy": 0.98,
+            "val_loss": 0.06536676454544067
+          },
+          {
+            "best_epoch": 30,
+            "peak_memory_mb": 82.494140625,
+            "restart": 2,
+            "seconds": 40.348045000006096,
+            "val_accuracy": 0.982,
+            "val_loss": 0.05482265508174896
+          }
+        ],
+        "rho": 0.0001,
+        "seconds": 131.56268730001466,
+        "seed": 1,
+        "selected_restart": 0,
+        "success": true,
+        "test_accuracy": 0.984,
+        "test_loss": 0.05705964553356171,
+        "validation": {
+          "best_epoch": 54,
+          "peak_memory_mb": 81.9453125,
+          "restart": 0,
+          "seconds": 59.78453000000445,
+          "val_accuracy": 0.984,
+          "val_loss": 0.05113623708486557
+        }
+      },
+      {
+        "parameters": 34242,
+        "peak_memory_mb": 82.494140625,
+        "restarts": [
+          {
+            "best_epoch": 57,
+            "peak_memory_mb": 81.9453125,
+            "restart": 0,
+            "seconds": 62.265437899986864,
+            "val_accuracy": 0.984,
+            "val_loss": 0.056143376797437666
+          },
+          {
+            "best_epoch": 23,
+            "peak_memory_mb": 82.2197265625,
+            "restart": 1,
+            "seconds": 34.90364090001094,
+            "val_accuracy": 0.986,
+            "val_loss": 0.0628677031993866
+          },
+          {
+            "best_epoch": 45,
+            "peak_memory_mb": 82.494140625,
+            "restart": 2,
+            "seconds": 52.853679799998645,
+            "val_accuracy": 0.976,
+            "val_loss": 0.06103344213962555
+          }
+        ],
+        "rho": 0.0001,
+        "seconds": 150.02275859999645,
+        "seed": 2,
+        "selected_restart": 0,
+        "success": true,
+        "test_accuracy": 0.976,
+        "test_loss": 0.06368405777215957,
+        "validation": {
+          "best_epoch": 57,
+          "peak_memory_mb": 81.9453125,
+          "restart": 0,
+          "seconds": 62.265437899986864,
+          "val_accuracy": 0.984,
+          "val_loss": 0.056143376797437666
+        }
+      },
+      {
+        "parameters": 34242,
+        "peak_memory_mb": 82.2197265625,
+        "restarts": [
+          {
+            "best_epoch": 75,
+            "peak_memory_mb": 81.9453125,
+            "restart": 0,
+            "seconds": 77.32713140000124,
+            "val_accuracy": 0.982,
+            "val_loss": 0.1358131456375122
+          },
+          {
+            "best_epoch": 32,
+            "peak_memory_mb": 82.2197265625,
+            "restart": 1,
+            "seconds": 42.07900199999858,
+            "val_accuracy": 0.978,
+            "val_loss": 0.05815562236309051
+          },
+          {
+            "best_epoch": 36,
+            "peak_memory_mb": 82.2197265625,
+            "restart": 2,
+            "seconds": 45.33298900000227,
+            "val_accuracy": 0.978,
+            "val_loss": 0.06520769786834717
+          }
+        ],
+        "rho": 0.0001,
+        "seconds": 164.7391224000021,
+        "seed": 3,
+        "selected_restart": 1,
+        "success": true,
+        "test_accuracy": 0.978,
+        "test_loss": 0.07795722818374634,
+        "validation": {
+          "best_epoch": 32,
+          "peak_memory_mb": 82.2197265625,
+          "restart": 1,
+          "seconds": 42.07900199999858,
+          "val_accuracy": 0.978,
+          "val_loss": 0.05815562236309051
+        }
+      },
+      {
+        "parameters": 34242,
+        "peak_memory_mb": 82.2197265625,
+        "restarts": [
+          {
+            "best_epoch": 70,
+            "peak_memory_mb": 81.9453125,
+            "restart": 0,
+            "seconds": 72.65135190000001,
+            "val_accuracy": 0.98,
+            "val_loss": 0.05038764214515686
+          },
+          {
+            "best_epoch": 75,
+            "peak_memory_mb": 82.2197265625,
+            "restart": 1,
+            "seconds": 76.86720540000533,
+            "val_accuracy": 0.988,
+            "val_loss": 0.041921767830848694
+          },
+          {
+            "best_epoch": 86,
+            "peak_memory_mb": 82.2197265625,
+            "restart": 2,
+            "seconds": 85.7283255999937,
+            "val_accuracy": 0.988,
+            "val_loss": 0.04536442986130714
+          }
+        ],
+        "rho": 0.0001,
+        "seconds": 235.24688289999904,
+        "seed": 4,
+        "selected_restart": 1,
+        "success": true,
+        "test_accuracy": 0.986,
+        "test_loss": 0.0558385169506073,
+        "validation": {
+          "best_epoch": 75,
+          "peak_memory_mb": 82.2197265625,
+          "restart": 1,
+          "seconds": 76.86720540000533,
+          "val_accuracy": 0.988,
+          "val_loss": 0.041921767830848694
+        }
+      },
+      {
+        "parameters": 34242,
+        "peak_memory_mb": 82.2197265625,
+        "restarts": [
+          {
+            "best_epoch": 65,
+            "peak_memory_mb": 81.9453125,
+            "restart": 0,
+            "seconds": 68.8772861000034,
+            "val_accuracy": 0.986,
+            "val_loss": 0.04768063449859619
+          },
+          {
+            "best_epoch": 73,
+            "peak_memory_mb": 82.2197265625,
+            "restart": 1,
+            "seconds": 75.28796889999649,
+            "val_accuracy": 0.984,
+            "val_loss": 0.04185734847187996
+          },
+          {
+            "best_epoch": 76,
+            "peak_memory_mb": 82.2197265625,
+            "restart": 2,
+            "seconds": 77.91504790000909,
+            "val_accuracy": 0.982,
+            "val_loss": 0.05848666134476661
+          }
+        ],
+        "rho": 0.0001,
+        "seconds": 222.08030290000897,
+        "seed": 5,
+        "selected_restart": 1,
+        "success": true,
+        "test_accuracy": 0.982,
+        "test_loss": 0.05818382847309113,
+        "validation": {
+          "best_epoch": 73,
+          "peak_memory_mb": 82.2197265625,
+          "restart": 1,
+          "seconds": 75.28796889999649,
+          "val_accuracy": 0.984,
+          "val_loss": 0.04185734847187996
+        }
+      },
+      {
+        "parameters": 34242,
+        "peak_memory_mb": 82.2197265625,
+        "restarts": [
+          {
+            "best_epoch": 30,
+            "peak_memory_mb": 81.9453125,
+            "restart": 0,
+            "seconds": 40.51125929999398,
+            "val_accuracy": 0.98,
+            "val_loss": 0.0664103765487671
+          },
+          {
+            "best_epoch": 23,
+            "peak_memory_mb": 82.2197265625,
+            "restart": 1,
+            "seconds": 34.66346480000357,
+            "val_accuracy": 0.984,
+            "val_loss": 0.057345919013023376
+          },
+          {
+            "best_epoch": 21,
+            "peak_memory_mb": 82.2197265625,
+            "restart": 2,
+            "seconds": 33.435031300003175,
+            "val_accuracy": 0.978,
+            "val_loss": 0.05959924650192261
+          }
+        ],
+        "rho": 0.0001,
+        "seconds": 108.60975540000072,
+        "seed": 6,
+        "selected_restart": 1,
+        "success": true,
+        "test_accuracy": 0.974,
+        "test_loss": 0.06730382072925567,
+        "validation": {
+          "best_epoch": 23,
+          "peak_memory_mb": 82.2197265625,
+          "restart": 1,
+          "seconds": 34.66346480000357,
+          "val_accuracy": 0.984,
+          "val_loss": 0.057345919013023376
+        }
+      },
+      {
+        "parameters": 34242,
+        "peak_memory_mb": 82.494140625,
+        "restarts": [
+          {
+            "best_epoch": 42,
+            "peak_memory_mb": 81.9453125,
+            "restart": 0,
+            "seconds": 50.300810699991416,
+            "val_accuracy": 0.984,
+            "val_loss": 0.04938795375823975
+          },
+          {
+            "best_epoch": 30,
+            "peak_memory_mb": 82.2197265625,
+            "restart": 1,
+            "seconds": 40.5228933999897,
+            "val_accuracy": 0.98,
+            "val_loss": 0.05934143364429474
+          },
+          {
+            "best_epoch": 65,
+            "peak_memory_mb": 82.494140625,
+            "restart": 2,
+            "seconds": 68.65567700000247,
+            "val_accuracy": 0.982,
+            "val_loss": 0.0593118406534195
+          }
+        ],
+        "rho": 0.0001,
+        "seconds": 159.47938109998358,
+        "seed": 7,
+        "selected_restart": 0,
+        "success": true,
+        "test_accuracy": 0.978,
+        "test_loss": 0.07398354315757752,
+        "validation": {
+          "best_epoch": 42,
+          "peak_memory_mb": 81.9453125,
+          "restart": 0,
+          "seconds": 50.300810699991416,
+          "val_accuracy": 0.984,
+          "val_loss": 0.04938795375823975
+        }
+      },
+      {
+        "parameters": 34242,
+        "peak_memory_mb": 82.494140625,
+        "restarts": [
+          {
+            "best_epoch": 61,
+            "peak_memory_mb": 81.9453125,
+            "restart": 0,
+            "seconds": 65.36962499999208,
+            "val_accuracy": 0.984,
+            "val_loss": 0.058600356817245486
+          },
+          {
+            "best_epoch": 26,
+            "peak_memory_mb": 82.2197265625,
+            "restart": 1,
+            "seconds": 37.31777910000528,
+            "val_accuracy": 0.982,
+            "val_loss": 0.061800289392471314
+          },
+          {
+            "best_epoch": 29,
+            "peak_memory_mb": 82.494140625,
+            "restart": 2,
+            "seconds": 39.62969489999523,
+            "val_accuracy": 0.982,
+            "val_loss": 0.061613614320755
+          }
+        ],
+        "rho": 0.0001,
+        "seconds": 142.3170989999926,
+        "seed": 8,
+        "selected_restart": 0,
+        "success": true,
+        "test_accuracy": 0.98,
+        "test_loss": 0.07545945250988007,
+        "validation": {
+          "best_epoch": 61,
+          "peak_memory_mb": 81.9453125,
+          "restart": 0,
+          "seconds": 65.36962499999208,
+          "val_accuracy": 0.984,
+          "val_loss": 0.058600356817245486
+        }
+      },
+      {
+        "parameters": 34242,
+        "peak_memory_mb": 82.494140625,
+        "restarts": [
+          {
+            "best_epoch": 32,
+            "peak_memory_mb": 81.9453125,
+            "restart": 0,
+            "seconds": 42.23549030000868,
+            "val_accuracy": 0.976,
+            "val_loss": 0.060091566920280455
+          },
+          {
+            "best_epoch": 52,
+            "peak_memory_mb": 82.2197265625,
+            "restart": 1,
+            "seconds": 58.27135290000297,
+            "val_accuracy": 0.986,
+            "val_loss": 0.06162314653396606
+          },
+          {
+            "best_epoch": 51,
+            "peak_memory_mb": 82.494140625,
+            "restart": 2,
+            "seconds": 57.372741800005315,
+            "val_accuracy": 0.976,
+            "val_loss": 0.06273871257901192
+          }
+        ],
+        "rho": 0.0001,
+        "seconds": 157.87958500001696,
+        "seed": 9,
+        "selected_restart": 0,
+        "success": true,
+        "test_accuracy": 0.976,
+        "test_loss": 0.07384056985378265,
+        "validation": {
+          "best_epoch": 32,
+          "peak_memory_mb": 81.9453125,
+          "restart": 0,
+          "seconds": 42.23549030000868,
+          "val_accuracy": 0.976,
+          "val_loss": 0.060091566920280455
+        }
+      }
+    ],
+    "oracle_st": [
+      {
+        "parameters": 34242,
+        "peak_memory_mb": 82.2197265625,
+        "restarts": [
+          {
+            "best_epoch": 27,
+            "peak_memory_mb": 81.9453125,
+            "restart": 0,
+            "seconds": 59.56716170000436,
+            "val_accuracy": 0.5,
+            "val_loss": 0.6931471939086914
+          },
+          {
+            "best_epoch": 21,
+            "peak_memory_mb": 82.2197265625,
+            "restart": 1,
+            "seconds": 52.07765909998852,
+            "val_accuracy": 1.0,
+            "val_loss": 0.08364996433258057
+          },
+          {
+            "best_epoch": 19,
+            "peak_memory_mb": 82.2197265625,
+            "restart": 2,
+            "seconds": 49.337722700001905,
+            "val_accuracy": 0.5,
+            "val_loss": 0.6930719375610351
+          }
+        ],
+        "rho": 0.0001,
+        "seconds": 160.9825434999948,
+        "seed": 0,
+        "selected_restart": 1,
+        "success": true,
+        "test_accuracy": 1.0,
+        "test_loss": 0.08365339183807373,
+        "validation": {
+          "best_epoch": 21,
+          "peak_memory_mb": 82.2197265625,
+          "restart": 1,
+          "seconds": 52.07765909998852,
+          "val_accuracy": 1.0,
+          "val_loss": 0.08364996433258057
+        }
+      },
+      {
+        "parameters": 34242,
+        "peak_memory_mb": 82.494140625,
+        "restarts": [
+          {
+            "best_epoch": 41,
+            "peak_memory_mb": 81.9453125,
+            "restart": 0,
+            "seconds": 77.22284709999803,
+            "val_accuracy": 1.0,
+            "val_loss": 1.970878953579813e-05
+          },
+          {
+            "best_epoch": 62,
+            "peak_memory_mb": 82.2197265625,
+            "restart": 1,
+            "seconds": 104.9377502999996,
+            "val_accuracy": 1.0,
+            "val_loss": 0.003779579758644104
+          },
+          {
+            "best_epoch": 111,
+            "peak_memory_mb": 82.494140625,
+            "restart": 2,
+            "seconds": 152.58481349999784,
+            "val_accuracy": 1.0,
+            "val_loss": 0.0012326535582542419
+          }
+        ],
+        "rho": 0.0001,
+        "seconds": 334.7454108999955,
+        "seed": 1,
+        "selected_restart": 0,
+        "success": true,
+        "test_accuracy": 1.0,
+        "test_loss": 2.024967991746962e-05,
+        "validation": {
+          "best_epoch": 41,
+          "peak_memory_mb": 81.9453125,
+          "restart": 0,
+          "seconds": 77.22284709999803,
+          "val_accuracy": 1.0,
+          "val_loss": 1.970878953579813e-05
+        }
+      },
+      {
+        "parameters": 34242,
+        "peak_memory_mb": 82.2197265625,
+        "restarts": [
+          {
+            "best_epoch": 34,
+            "peak_memory_mb": 81.9453125,
+            "restart": 0,
+            "seconds": 71.01523209999141,
+            "val_accuracy": 0.5,
+            "val_loss": 0.6931471710205078
+          },
+          {
+            "best_epoch": 31,
+            "peak_memory_mb": 82.2197265625,
+            "restart": 1,
+            "seconds": 69.51645209999697,
+            "val_accuracy": 1.0,
+            "val_loss": 3.745502267520351e-07
+          },
+          {
+            "best_epoch": 45,
+            "peak_memory_mb": 82.2197265625,
+            "restart": 2,
+            "seconds": 84.1871128000057,
+            "val_accuracy": 1.0,
+            "val_loss": 9.503298933850601e-06
+          }
+        ],
+        "rho": 0.0001,
+        "seconds": 224.71879699999408,
+        "seed": 2,
+        "selected_restart": 1,
+        "success": true,
+        "test_accuracy": 1.0,
+        "test_loss": 3.4555830443423473e-06,
+        "validation": {
+          "best_epoch": 31,
+          "peak_memory_mb": 82.2197265625,
+          "restart": 1,
+          "seconds": 69.51645209999697,
+          "val_accuracy": 1.0,
+          "val_loss": 3.745502267520351e-07
+        }
+      },
+      {
+        "parameters": 34242,
+        "peak_memory_mb": 82.2197265625,
+        "restarts": [
+          {
+            "best_epoch": 31,
+            "peak_memory_mb": 81.9453125,
+            "restart": 0,
+            "seconds": 68.38899039999524,
+            "val_accuracy": 1.0,
+            "val_loss": 4.8534067580476405e-05
+          },
+          {
+            "best_epoch": 83,
+            "peak_memory_mb": 82.2197265625,
+            "restart": 1,
+            "seconds": 137.53659610000614,
+            "val_accuracy": 1.0,
+            "val_loss": 1.430511019862024e-09
+          },
+          {
+            "best_epoch": 17,
+            "peak_memory_mb": 82.2197265625,
+            "restart": 2,
+            "seconds": 50.57822799999849,
+            "val_accuracy": 1.0,
+            "val_loss": 0.08655699634552003
+          }
+        ],
+        "rho": 0.0001,
+        "seconds": 256.50381449999986,
+        "seed": 3,
+        "selected_restart": 1,
+        "success": true,
+        "test_accuracy": 1.0,
+        "test_loss": 1.1562972204615107e-07,
+        "validation": {
+          "best_epoch": 83,
+          "peak_memory_mb": 82.2197265625,
+          "restart": 1,
+          "seconds": 137.53659610000614,
+          "val_accuracy": 1.0,
+          "val_loss": 1.430511019862024e-09
+        }
+      },
+      {
+        "parameters": 34242,
+        "peak_memory_mb": 82.2197265625,
+        "restarts": [
+          {
+            "best_epoch": 76,
+            "peak_memory_mb": 81.9453125,
+            "restart": 0,
+            "seconds": 128.87339619999693,
+            "val_accuracy": 1.0,
+            "val_loss": 1.0454363873577676e-06
+          },
+          {
+            "best_epoch": 51,
+            "peak_memory_mb": 82.2197265625,
+            "restart": 1,
+            "seconds": 92.52415440000186,
+            "val_accuracy": 1.0,
+            "val_loss": 5.097228402632936e-07
+          },
+          {
+            "best_epoch": 45,
+            "peak_memory_mb": 82.2197265625,
+            "restart": 2,
+            "seconds": 86.7439194000035,
+            "val_accuracy": 1.0,
+            "val_loss": 8.416162279445416e-08
+          }
+        ],
+        "rho": 0.0001,
+        "seconds": 308.1414700000023,
+        "seed": 4,
+        "selected_restart": 2,
+        "success": true,
+        "test_accuracy": 1.0,
+        "test_loss": 6.363045244484055e-07,
+        "validation": {
+          "best_epoch": 45,
+          "peak_memory_mb": 82.2197265625,
+          "restart": 2,
+          "seconds": 86.7439194000035,
+          "val_accuracy": 1.0,
+          "val_loss": 8.416162279445416e-08
+        }
+      },
+      {
+        "parameters": 34242,
+        "peak_memory_mb": 82.494140625,
+        "restarts": [
+          {
+            "best_epoch": 36,
+            "peak_memory_mb": 81.9453125,
+            "restart": 0,
+            "seconds": 71.80592249998881,
+            "val_accuracy": 1.0,
+            "val_loss": 2.6416737091494726e-07
+          },
+          {
+            "best_epoch": 33,
+            "peak_memory_mb": 82.2197265625,
+            "restart": 1,
+            "seconds": 66.61591629999748,
+            "val_accuracy": 1.0,
+            "val_loss": 4.863722369918833e-07
+          },
+          {
+            "best_epoch": 34,
+            "peak_memory_mb": 82.494140625,
+            "restart": 2,
+            "seconds": 69.85860239999602,
+            "val_accuracy": 1.0,
+            "val_loss": 3.9958845991350244e-07
+          }
+        ],
+        "rho": 0.0001,
+        "seconds": 208.2804411999823,
+        "seed": 5,
+        "selected_restart": 0,
+        "success": true,
+        "test_accuracy": 1.0,
+        "test_loss": 7.290546818694565e-07,
+        "validation": {
+          "best_epoch": 36,
+          "peak_memory_mb": 81.9453125,
+          "restart": 0,
+          "seconds": 71.80592249998881,
+          "val_accuracy": 1.0,
+          "val_loss": 2.6416737091494726e-07
+        }
+      },
+      {
+        "parameters": 34242,
+        "peak_memory_mb": 82.494140625,
+        "restarts": [
+          {
+            "best_epoch": 77,
+            "peak_memory_mb": 81.9453125,
+            "restart": 0,
+            "seconds": 121.3237339000043,
+            "val_accuracy": 1.0,
+            "val_loss": 7.176372845663082e-08
+          },
+          {
+            "best_epoch": 24,
+            "peak_memory_mb": 82.2197265625,
+            "restart": 1,
+            "seconds": 54.9763096000097,
+            "val_accuracy": 0.5,
+            "val_loss": 0.6931471633911133
+          },
+          {
+            "best_epoch": 29,
+            "peak_memory_mb": 82.494140625,
+            "restart": 2,
+            "seconds": 61.669216400012374,
+            "val_accuracy": 1.0,
+            "val_loss": 1.1242370659601875e-05
+          }
+        ],
+        "rho": 0.0001,
+        "seconds": 237.96925990002637,
+        "seed": 6,
+        "selected_restart": 0,
+        "success": true,
+        "test_accuracy": 1.0,
+        "test_loss": 1.287459078014308e-08,
+        "validation": {
+          "best_epoch": 77,
+          "peak_memory_mb": 81.9453125,
+          "restart": 0,
+          "seconds": 121.3237339000043,
+          "val_accuracy": 1.0,
+          "val_loss": 7.176372845663082e-08
+        }
+      },
+      {
+        "parameters": 34242,
+        "peak_memory_mb": 82.2197265625,
+        "restarts": [
+          {
+            "best_epoch": 2,
+            "peak_memory_mb": 81.9453125,
+            "restart": 0,
+            "seconds": 27.611615500005428,
+            "val_accuracy": 0.5,
+            "val_loss": 0.6931473388671875
+          },
+          {
+            "best_epoch": 7,
+            "peak_memory_mb": 82.2197265625,
+            "restart": 1,
+            "seconds": 33.80917490000138,
+            "val_accuracy": 0.5,
+            "val_loss": 0.6931471710205078
+          },
+          {
+            "best_epoch": 45,
+            "peak_memory_mb": 82.2197265625,
+            "restart": 2,
+            "seconds": 81.58151089999592,
+            "val_accuracy": 1.0,
+            "val_loss": 0.08213152694702149
+          }
+        ],
+        "rho": 0.0001,
+        "seconds": 143.00230130000273,
+        "seed": 7,
+        "selected_restart": 2,
+        "success": true,
+        "test_accuracy": 0.998,
+        "test_loss": 0.08434358596801758,
+        "validation": {
+          "best_epoch": 45,
+          "peak_memory_mb": 82.2197265625,
+          "restart": 2,
+          "seconds": 81.58151089999592,
+          "val_accuracy": 1.0,
+          "val_loss": 0.08213152694702149
+        }
+      },
+      {
+        "parameters": 34242,
+        "peak_memory_mb": 82.2197265625,
+        "restarts": [
+          {
+            "best_epoch": 48,
+            "peak_memory_mb": 81.9453125,
+            "restart": 0,
+            "seconds": 85.23696310000378,
+            "val_accuracy": 1.0,
+            "val_loss": 1.564018775752629e-07
+          },
+          {
+            "best_epoch": 61,
+            "peak_memory_mb": 82.2197265625,
+            "restart": 1,
+            "seconds": 101.26277739999932,
+            "val_accuracy": 1.0,
+            "val_loss": 1.6927711158132298e-08
+          },
+          {
+            "best_epoch": 68,
+            "peak_memory_mb": 82.2197265625,
+            "restart": 2,
+            "seconds": 110.94448890000058,
+            "val_accuracy": 1.0,
+            "val_loss": 0.0043938253819942475
+          }
+        ],
+        "rho": 0.0001,
+        "seconds": 297.4442294000037,
+        "seed": 8,
+        "selected_restart": 1,
+        "success": true,
+        "test_accuracy": 1.0,
+        "test_loss": 2.813334967299852e-08,
+        "validation": {
+          "best_epoch": 61,
+          "peak_memory_mb": 82.2197265625,
+          "restart": 1,
+          "seconds": 101.26277739999932,
+          "val_accuracy": 1.0,
+          "val_loss": 1.6927711158132298e-08
+        }
+      },
+      {
+        "parameters": 34242,
+        "peak_memory_mb": 82.494140625,
+        "restarts": [
+          {
+            "best_epoch": 56,
+            "peak_memory_mb": 81.9453125,
+            "restart": 0,
+            "seconds": 95.104963699996,
+            "val_accuracy": 1.0,
+            "val_loss": 1.254077385368646e-07
+          },
+          {
+            "best_epoch": 33,
+            "peak_memory_mb": 82.2197265625,
+            "restart": 1,
+            "seconds": 66.34721819999686,
+            "val_accuracy": 1.0,
+            "val_loss": 0.01774104106426239
+          },
+          {
+            "best_epoch": 56,
+            "peak_memory_mb": 82.494140625,
+            "restart": 2,
+            "seconds": 95.37304029999359,
+            "val_accuracy": 1.0,
+            "val_loss": 2.381787257036194e-06
+          }
+        ],
+        "rho": 0.0001,
+        "seconds": 256.82522219998646,
+        "seed": 9,
+        "selected_restart": 0,
+        "success": true,
+        "test_accuracy": 1.0,
+        "test_loss": 2.8204006126486547e-07,
+        "validation": {
+          "best_epoch": 56,
+          "peak_memory_mb": 81.9453125,
+          "restart": 0,
+          "seconds": 95.104963699996,
+          "val_accuracy": 1.0,
+          "val_loss": 1.254077385368646e-07
+        }
+      }
+    ],
+    "st_a": [
+      {
+        "parameters": 59366,
+        "peak_memory_mb": 107.025390625,
+        "restarts": [
+          {
+            "best_epoch": 1,
+            "peak_memory_mb": 105.57861328125,
+            "restart": 0,
+            "seconds": 70.62578669999493,
+            "val_accuracy": 0.5,
+            "val_loss": 0.6930766677856446
+          },
+          {
+            "best_epoch": 4,
+            "peak_memory_mb": 106.40087890625,
+            "restart": 1,
+            "seconds": 80.03893969999626,
+            "val_accuracy": 0.508,
+            "val_loss": 0.6930524444580078
+          },
+          {
+            "best_epoch": 66,
+            "peak_memory_mb": 107.025390625,
+            "restart": 2,
+            "seconds": 289.4236702999915,
+            "val_accuracy": 1.0,
+            "val_loss": 9.803657419979572e-06
+          }
+        ],
+        "rho": 6.32894880254753e-05,
+        "seconds": 440.0883966999827,
+        "seed": 0,
+        "selected_restart": 2,
+        "success": true,
+        "test_accuracy": 1.0,
+        "test_loss": 1.1838745442219078e-05,
+        "validation": {
+          "best_epoch": 66,
+          "peak_memory_mb": 107.025390625,
+          "restart": 2,
+          "seconds": 289.4236702999915,
+          "val_accuracy": 1.0,
+          "val_loss": 9.803657419979572e-06
+        }
+      },
+      {
+        "parameters": 59366,
+        "peak_memory_mb": 107.22314453125,
+        "restarts": [
+          {
+            "best_epoch": 2,
+            "peak_memory_mb": 105.57861328125,
+            "restart": 0,
+            "seconds": 74.14669969999522,
+            "val_accuracy": 0.52,
+            "val_loss": 0.6922293319702149
+          },
+          {
+            "best_epoch": 2,
+            "peak_memory_mb": 106.40087890625,
+            "restart": 1,
+            "seconds": 74.01842230001057,
+            "val_accuracy": 0.506,
+            "val_loss": 0.6930605850219727
+          },
+          {
+            "best_epoch": 4,
+            "peak_memory_mb": 107.22314453125,
+            "restart": 2,
+            "seconds": 80.39022519999708,
+            "val_accuracy": 0.5,
+            "val_loss": 0.693150634765625
+          }
+        ],
+        "rho": 0.3426554203033447,
+        "seconds": 228.55534720000287,
+        "seed": 1,
+        "selected_restart": 0,
+        "success": false,
+        "test_accuracy": 0.528,
+        "test_loss": 0.6909846878051757,
+        "validation": {
+          "best_epoch": 2,
+          "peak_memory_mb": 105.57861328125,
+          "restart": 0,
+          "seconds": 74.14669969999522,
+          "val_accuracy": 0.52,
+          "val_loss": 0.6922293319702149
+        }
+      },
+      {
+        "parameters": 59366,
+        "peak_memory_mb": 107.22314453125,
+        "restarts": [
+          {
+            "best_epoch": 41,
+            "peak_memory_mb": 106.203125,
+            "restart": 0,
+            "seconds": 206.197780100003,
+            "val_accuracy": 1.0,
+            "val_loss": 0.0863861198425293
+          },
+          {
+            "best_epoch": 13,
+            "peak_memory_mb": 106.40087890625,
+            "restart": 1,
+            "seconds": 110.99193509999895,
+            "val_accuracy": 0.5,
+            "val_loss": 0.6930998458862304
+          },
+          {
+            "best_epoch": 42,
+            "peak_memory_mb": 107.22314453125,
+            "restart": 2,
+            "seconds": 208.33680980000645,
+            "val_accuracy": 1.0,
+            "val_loss": 2.915661141742021e-06
+          }
+        ],
+        "rho": 3.3113187782873865e-06,
+        "seconds": 525.5265250000084,
+        "seed": 2,
+        "selected_restart": 2,
+        "success": true,
+        "test_accuracy": 1.0,
+        "test_loss": 4.249209638510365e-05,
+        "validation": {
+          "best_epoch": 42,
+          "peak_memory_mb": 107.22314453125,
+          "restart": 2,
+          "seconds": 208.33680980000645,
+          "val_accuracy": 1.0,
+          "val_loss": 2.915661141742021e-06
+        }
+      },
+      {
+        "parameters": 59366,
+        "peak_memory_mb": 107.22314453125,
+        "restarts": [
+          {
+            "best_epoch": 113,
+            "peak_memory_mb": 106.203125,
+            "restart": 0,
+            "seconds": 403.25495209998917,
+            "val_accuracy": 1.0,
+            "val_loss": 3.0374094738760957e-07
+          },
+          {
+            "best_epoch": 1,
+            "peak_memory_mb": 106.40087890625,
+            "restart": 1,
+            "seconds": 70.5814512999932,
+            "val_accuracy": 0.492,
+            "val_loss": 0.6930534439086914
+          },
+          {
+            "best_epoch": 12,
+            "peak_memory_mb": 107.22314453125,
+            "restart": 2,
+            "seconds": 108.10885640000924,
+            "val_accuracy": 0.5,
+            "val_loss": 0.6928219757080079
+          }
+        ],
+        "rho": 1.5021118088043295e-05,
+        "seconds": 581.9452597999916,
+        "seed": 3,
+        "selected_restart": 0,
+        "success": true,
+        "test_accuracy": 1.0,
+        "test_loss": 9.989625065998098e-08,
+        "validation": {
+          "best_epoch": 113,
+          "peak_memory_mb": 106.203125,
+          "restart": 0,
+          "seconds": 403.25495209998917,
+          "val_accuracy": 1.0,
+          "val_loss": 3.0374094738760957e-07
+        }
+      },
+      {
+        "parameters": 59366,
+        "peak_memory_mb": 106.40087890625,
+        "restarts": [
+          {
+            "best_epoch": 1,
+            "peak_memory_mb": 105.57861328125,
+            "restart": 0,
+            "seconds": 70.96211890000268,
+            "val_accuracy": 0.5,
+            "val_loss": 0.6931423873901367
+          },
+          {
+            "best_epoch": 34,
+            "peak_memory_mb": 106.40087890625,
+            "restart": 1,
+            "seconds": 182.16686860000482,
+            "val_accuracy": 1.0,
+            "val_loss": 7.393016858259216e-06
+          },
+          {
+            "best_epoch": 7,
+            "peak_memory_mb": 106.40087890625,
+            "restart": 2,
+            "seconds": 90.68193409999367,
+            "val_accuracy": 0.508,
+            "val_loss": 0.6930312271118164
+          }
+        ],
+        "rho": 3.53255791196716e-06,
+        "seconds": 343.81092160000117,
+        "seed": 4,
+        "selected_restart": 1,
+        "success": true,
+        "test_accuracy": 1.0,
+        "test_loss": 6.209466577274725e-06,
+        "validation": {
+          "best_epoch": 34,
+          "peak_memory_mb": 106.40087890625,
+          "restart": 1,
+          "seconds": 182.16686860000482,
+          "val_accuracy": 1.0,
+          "val_loss": 7.393016858259216e-06
+        }
+      },
+      {
+        "parameters": 59366,
+        "peak_memory_mb": 107.64990234375,
+        "restarts": [
+          {
+            "best_epoch": 72,
+            "peak_memory_mb": 105.57861328125,
+            "restart": 0,
+            "seconds": 309.07512219999626,
+            "val_accuracy": 1.0,
+            "val_loss": 0.0036171649098396303
+          },
+          {
+            "best_epoch": 78,
+            "peak_memory_mb": 107.64990234375,
+            "restart": 1,
+            "seconds": 337.12281950000033,
+            "val_accuracy": 1.0,
+            "val_loss": 0.0006333446251228452
+          },
+          {
+            "best_epoch": 2,
+            "peak_memory_mb": 106.40087890625,
+            "restart": 2,
+            "seconds": 73.90956539999752,
+            "val_accuracy": 0.512,
+            "val_loss": 0.6927144622802734
+          }
+        ],
+        "rho": 4.8853648877411615e-06,
+        "seconds": 720.1075070999941,
+        "seed": 5,
+        "selected_restart": 1,
+        "success": true,
+        "test_accuracy": 1.0,
+        "test_loss": 0.0003669701376929879,
+        "validation": {
+          "best_epoch": 78,
+          "peak_memory_mb": 107.64990234375,
+          "restart": 1,
+          "seconds": 337.12281950000033,
+          "val_accuracy": 1.0,
+          "val_loss": 0.0006333446251228452
+        }
+      },
+      {
+        "parameters": 59366,
+        "peak_memory_mb": 107.025390625,
+        "restarts": [
+          {
+            "best_epoch": 39,
+            "peak_memory_mb": 105.57861328125,
+            "restart": 0,
+            "seconds": 197.86551769998914,
+            "val_accuracy": 1.0,
+            "val_loss": 1.0074867866933346e-05
+          },
+          {
+            "best_epoch": 45,
+            "peak_memory_mb": 107.025390625,
+            "restart": 1,
+            "seconds": 218.44526469999983,
+            "val_accuracy": 1.0,
+            "val_loss": 2.3522250703535975e-06
+          },
+          {
+            "best_epoch": 31,
+            "peak_memory_mb": 106.40087890625,
+            "restart": 2,
+            "seconds": 170.79744480000227,
+            "val_accuracy": 1.0,
+            "val_loss": 2.8586202256519753e-07
+          }
+        ],
+        "rho": 4.843510851060273e-06,
+        "seconds": 587.1082271999912,
+        "seed": 6,
+        "selected_restart": 2,
+        "success": true,
+        "test_accuracy": 1.0,
+        "test_loss": 2.0222539983478784e-06,
+        "validation": {
+          "best_epoch": 31,
+          "peak_memory_mb": 106.40087890625,
+          "restart": 2,
+          "seconds": 170.79744480000227,
+          "val_accuracy": 1.0,
+          "val_loss": 2.8586202256519753e-07
+        }
+      },
+      {
+        "parameters": 59366,
+        "peak_memory_mb": 107.84765625,
+        "restarts": [
+          {
+            "best_epoch": 33,
+            "peak_memory_mb": 105.57861328125,
+            "restart": 0,
+            "seconds": 177.33376930000668,
+            "val_accuracy": 1.0,
+            "val_loss": 0.018338686347007752
+          },
+          {
+            "best_epoch": 3,
+            "peak_memory_mb": 106.40087890625,
+            "restart": 1,
+            "seconds": 77.08811229999992,
+            "val_accuracy": 0.504,
+            "val_loss": 0.6921223983764648
+          },
+          {
+            "best_epoch": 27,
+            "peak_memory_mb": 107.84765625,
+            "restart": 2,
+            "seconds": 158.10504659998696,
+            "val_accuracy": 0.974,
+            "val_loss": 0.06382496136426925
+          }
+        ],
+        "rho": 8.47116025397554e-05,
+        "seconds": 412.52692819999356,
+        "seed": 7,
+        "selected_restart": 0,
+        "success": true,
+        "test_accuracy": 1.0,
+        "test_loss": 0.01833868944644928,
+        "validation": {
+          "best_epoch": 33,
+          "peak_memory_mb": 105.57861328125,
+          "restart": 0,
+          "seconds": 177.33376930000668,
+          "val_accuracy": 1.0,
+          "val_loss": 0.018338686347007752
+        }
+      },
+      {
+        "parameters": 59366,
+        "peak_memory_mb": 107.84765625,
+        "restarts": [
+          {
+            "best_epoch": 22,
+            "peak_memory_mb": 105.57861328125,
+            "restart": 0,
+            "seconds": 140.2338327000034,
+            "val_accuracy": 0.508,
+            "val_loss": 0.6931167449951172
+          },
+          {
+            "best_epoch": 2,
+            "peak_memory_mb": 106.40087890625,
+            "restart": 1,
+            "seconds": 74.01355089999561,
+            "val_accuracy": 0.5,
+            "val_loss": 0.6931471786499024
+          },
+          {
+            "best_epoch": 65,
+            "peak_memory_mb": 107.84765625,
+            "restart": 2,
+            "seconds": 285.87021589999495,
+            "val_accuracy": 1.0,
+            "val_loss": 2.622603460622486e-09
+          }
+        ],
+        "rho": 1.8358383613303886e-06,
+        "seconds": 500.11759949999396,
+        "seed": 8,
+        "selected_restart": 2,
+        "success": true,
+        "test_accuracy": 1.0,
+        "test_loss": 2.8610219260372104e-09,
+        "validation": {
+          "best_epoch": 65,
+          "peak_memory_mb": 107.84765625,
+          "restart": 2,
+          "seconds": 285.87021589999495,
+          "val_accuracy": 1.0,
+          "val_loss": 2.622603460622486e-09
+        }
+      },
+      {
+        "parameters": 59366,
+        "peak_memory_mb": 107.025390625,
+        "restarts": [
+          {
+            "best_epoch": 45,
+            "peak_memory_mb": 106.203125,
+            "restart": 0,
+            "seconds": 217.53671349999786,
+            "val_accuracy": 1.0,
+            "val_loss": 1.4305113325008277e-09
+          },
+          {
+            "best_epoch": 60,
+            "peak_memory_mb": 107.025390625,
+            "restart": 1,
+            "seconds": 268.00589690000925,
+            "val_accuracy": 1.0,
+            "val_loss": 1.4305113182899732e-09
+          },
+          {
+            "best_epoch": 26,
+            "peak_memory_mb": 106.40087890625,
+            "restart": 2,
+            "seconds": 154.32188030000543,
+            "val_accuracy": 0.5,
+            "val_loss": 0.6931472244262695
+          }
+        ],
+        "rho": 1.8124061398339109e-06,
+        "seconds": 639.8644907000125,
+        "seed": 9,
+        "selected_restart": 1,
+        "success": true,
+        "test_accuracy": 1.0,
+        "test_loss": 2.336496410748623e-08,
+        "validation": {
+          "best_epoch": 60,
+          "peak_memory_mb": 107.025390625,
+          "restart": 1,
+          "seconds": 268.00589690000925,
+          "val_accuracy": 1.0,
+          "val_loss": 1.4305113182899732e-09
+        }
+      }
+    ],
+    "st_d": [
+      {
+        "parameters": 34403,
+        "peak_memory_mb": 91.349609375,
+        "restarts": [
+          {
+            "best_epoch": 18,
+            "peak_memory_mb": 90.984375,
+            "restart": 0,
+            "seconds": 54.5221634000045,
+            "val_accuracy": 0.5,
+            "val_loss": 0.6931472091674805
+          },
+          {
+            "best_epoch": 7,
+            "peak_memory_mb": 91.349609375,
+            "restart": 1,
+            "seconds": 38.82646489999024,
+            "val_accuracy": 0.51,
+            "val_loss": 0.6926604080200195
+          },
+          {
+            "best_epoch": 49,
+            "peak_memory_mb": 91.349609375,
+            "restart": 2,
+            "seconds": 98.00945189999766,
+            "val_accuracy": 1.0,
+            "val_loss": 0.08138065528869629
+          }
+        ],
+        "rho": 0.0001548007712699473,
+        "seconds": 191.3580801999924,
+        "seed": 0,
+        "selected_restart": 2,
+        "success": true,
+        "test_accuracy": 1.0,
+        "test_loss": 0.08184783458709717,
+        "validation": {
+          "best_epoch": 49,
+          "peak_memory_mb": 91.349609375,
+          "restart": 2,
+          "seconds": 98.00945189999766,
+          "val_accuracy": 1.0,
+          "val_loss": 0.08138065528869629
+        }
+      },
+      {
+        "parameters": 34403,
+        "peak_memory_mb": 91.71484375,
+        "restarts": [
+          {
+            "best_epoch": 66,
+            "peak_memory_mb": 90.984375,
+            "restart": 0,
+            "seconds": 122.16914430000179,
+            "val_accuracy": 1.0,
+            "val_loss": 1.1682506624310917e-08
+          },
+          {
+            "best_epoch": 30,
+            "peak_memory_mb": 91.349609375,
+            "restart": 1,
+            "seconds": 71.37438829999883,
+            "val_accuracy": 0.998,
+            "val_loss": 0.08219928741455078
+          },
+          {
+            "best_epoch": 14,
+            "peak_memory_mb": 91.71484375,
+            "restart": 2,
+            "seconds": 48.434340499996324,
+            "val_accuracy": 0.544,
+            "val_loss": 0.6922240829467774
+          }
+        ],
+        "rho": 3.5154957913619e-06,
+        "seconds": 241.97787309999694,
+        "seed": 1,
+        "selected_restart": 0,
+        "success": true,
+        "test_accuracy": 1.0,
+        "test_loss": 4.267676675340226e-08,
+        "validation": {
+          "best_epoch": 66,
+          "peak_memory_mb": 90.984375,
+          "restart": 0,
+          "seconds": 122.16914430000179,
+          "val_accuracy": 1.0,
+          "val_loss": 1.1682506624310917e-08
+        }
+      },
+      {
+        "parameters": 34403,
+        "peak_memory_mb": 91.349609375,
+        "restarts": [
+          {
+            "best_epoch": 113,
+            "peak_memory_mb": 90.984375,
+            "restart": 0,
+            "seconds": 170.31980330000806,
+            "val_accuracy": 1.0,
+            "val_loss": 0.017177215933799745
+          },
+          {
+            "best_epoch": 110,
+            "peak_memory_mb": 91.349609375,
+            "restart": 1,
+            "seconds": 170.84954019999714,
+            "val_accuracy": 1.0,
+            "val_loss": 0.0004884627014398575
+          },
+          {
+            "best_epoch": 7,
+            "peak_memory_mb": 91.349609375,
+            "restart": 2,
+            "seconds": 38.437300899997354,
+            "val_accuracy": 0.5,
+            "val_loss": 0.6931472854614258
+          }
+        ],
+        "rho": 3.269254875704064e-06,
+        "seconds": 379.60664440000255,
+        "seed": 2,
+        "selected_restart": 1,
+        "success": true,
+        "test_accuracy": 1.0,
+        "test_loss": 0.0004884603172540665,
+        "validation": {
+          "best_epoch": 110,
+          "peak_memory_mb": 91.349609375,
+          "restart": 1,
+          "seconds": 170.84954019999714,
+          "val_accuracy": 1.0,
+          "val_loss": 0.0004884627014398575
+        }
+      },
+      {
+        "parameters": 34403,
+        "peak_memory_mb": 91.71484375,
+        "restarts": [
+          {
+            "best_epoch": 36,
+            "peak_memory_mb": 90.984375,
+            "restart": 0,
+            "seconds": 79.72192110000469,
+            "val_accuracy": 1.0,
+            "val_loss": 3.6024052769789703e-07
+          },
+          {
+            "best_epoch": 14,
+            "peak_memory_mb": 91.349609375,
+            "restart": 1,
+            "seconds": 48.0626881000062,
+            "val_accuracy": 0.5,
+            "val_loss": 0.6931473693847656
+          },
+          {
+            "best_epoch": 2,
+            "peak_memory_mb": 91.71484375,
+            "restart": 2,
+            "seconds": 31.182625200002803,
+            "val_accuracy": 0.512,
+            "val_loss": 0.6930311279296875
+          }
+        ],
+        "rho": 1.1816731785074808e-05,
+        "seconds": 158.9672344000137,
+        "seed": 3,
+        "selected_restart": 0,
+        "success": true,
+        "test_accuracy": 1.0,
+        "test_loss": 1.153162905438876e-06,
+        "validation": {
+          "best_epoch": 36,
+          "peak_memory_mb": 90.984375,
+          "restart": 0,
+          "seconds": 79.72192110000469,
+          "val_accuracy": 1.0,
+          "val_loss": 3.6024052769789703e-07
+        }
+      },
+      {
+        "parameters": 34403,
+        "peak_memory_mb": 91.349609375,
+        "restarts": [
+          {
+            "best_epoch": 7,
+            "peak_memory_mb": 90.984375,
+            "restart": 0,
+            "seconds": 38.372700299994904,
+            "val_accuracy": 0.508,
+            "val_loss": 0.6928441619873047
+          },
+          {
+            "best_epoch": 42,
+            "peak_memory_mb": 91.349609375,
+            "restart": 1,
+            "seconds": 88.08413800000562,
+            "val_accuracy": 1.0,
+            "val_loss": 2.6225991859973873e-08
+          },
+          {
+            "best_epoch": 63,
+            "peak_memory_mb": 91.349609375,
+            "restart": 2,
+            "seconds": 118.51092359999893,
+            "val_accuracy": 1.0,
+            "val_loss": 9.77514883970798e-09
+          }
+        ],
+        "rho": 1.0439044672239106e-05,
+        "seconds": 244.96776189999946,
+        "seed": 4,
+        "selected_restart": 2,
+        "success": true,
+        "test_accuracy": 1.0,
+        "test_loss": 2.1696022514561264e-08,
+        "validation": {
+          "best_epoch": 63,
+          "peak_memory_mb": 91.349609375,
+          "restart": 2,
+          "seconds": 118.51092359999893,
+          "val_accuracy": 1.0,
+          "val_loss": 9.77514883970798e-09
+        }
+      },
+      {
+        "parameters": 34403,
+        "peak_memory_mb": 91.71484375,
+        "restarts": [
+          {
+            "best_epoch": 47,
+            "peak_memory_mb": 90.984375,
+            "restart": 0,
+            "seconds": 95.26235230000748,
+            "val_accuracy": 1.0,
+            "val_loss": 3.266330575968368e-08
+          },
+          {
+            "best_epoch": 92,
+            "peak_memory_mb": 91.349609375,
+            "restart": 1,
+            "seconds": 158.82248970000364,
+            "val_accuracy": 1.0,
+            "val_loss": 6.079662841784739e-08
+          },
+          {
+            "best_epoch": 48,
+            "peak_memory_mb": 91.71484375,
+            "restart": 2,
+            "seconds": 97.31632040000113,
+            "val_accuracy": 1.0,
+            "val_loss": 2.722713594494053e-07
+          }
+        ],
+        "rho": 2.591976453913958e-06,
+        "seconds": 351.40116240001225,
+        "seed": 5,
+        "selected_restart": 0,
+        "success": true,
+        "test_accuracy": 1.0,
+        "test_loss": 1.0228081728769212e-07,
+        "validation": {
+          "best_epoch": 47,
+          "peak_memory_mb": 90.984375,
+          "restart": 0,
+          "seconds": 95.26235230000748,
+          "val_accuracy": 1.0,
+          "val_loss": 3.266330575968368e-08
+        }
+      },
+      {
+        "parameters": 34403,
+        "peak_memory_mb": 91.71484375,
+        "restarts": [
+          {
+            "best_epoch": 43,
+            "peak_memory_mb": 90.984375,
+            "restart": 0,
+            "seconds": 89.60595979999925,
+            "val_accuracy": 1.0,
+            "val_loss": 1.6188321404797534e-07
+          },
+          {
+            "best_epoch": 28,
+            "peak_memory_mb": 91.349609375,
+            "restart": 1,
+            "seconds": 68.33273480000207,
+            "val_accuracy": 1.0,
+            "val_loss": 2.29508195843664e-06
+          },
+          {
+            "best_epoch": 65,
+            "peak_memory_mb": 91.71484375,
+            "restart": 2,
+            "seconds": 121.66119460000482,
+            "val_accuracy": 1.0,
+            "val_loss": 5.245204548032234e-09
+          }
+        ],
+        "rho": 3.383684543223353e-06,
+        "seconds": 279.59988920000615,
+        "seed": 6,
+        "selected_restart": 2,
+        "success": true,
+        "test_accuracy": 1.0,
+        "test_loss": 8.106226559334573e-09,
+        "validation": {
+          "best_epoch": 65,
+          "peak_memory_mb": 91.71484375,
+          "restart": 2,
+          "seconds": 121.66119460000482,
+          "val_accuracy": 1.0,
+          "val_loss": 5.245204548032234e-09
+        }
+      },
+      {
+        "parameters": 34403,
+        "peak_memory_mb": 91.71484375,
+        "restarts": [
+          {
+            "best_epoch": 56,
+            "peak_memory_mb": 90.984375,
+            "restart": 0,
+            "seconds": 108.01888479999616,
+            "val_accuracy": 1.0,
+            "val_loss": 8.027528492675628e-07
+          },
+          {
+            "best_epoch": 7,
+            "peak_memory_mb": 91.349609375,
+            "restart": 1,
+            "seconds": 38.41784130000451,
+            "val_accuracy": 0.502,
+            "val_loss": 0.6931455154418945
+          },
+          {
+            "best_epoch": 36,
+            "peak_memory_mb": 91.71484375,
+            "restart": 2,
+            "seconds": 79.79767050000373,
+            "val_accuracy": 1.0,
+            "val_loss": 1.163211913080886e-05
+          }
+        ],
+        "rho": 6.20733953837771e-06,
+        "seconds": 226.2343966000044,
+        "seed": 7,
+        "selected_restart": 0,
+        "success": true,
+        "test_accuracy": 1.0,
+        "test_loss": 1.5070143563207239e-06,
+        "validation": {
+          "best_epoch": 56,
+          "peak_memory_mb": 90.984375,
+          "restart": 0,
+          "seconds": 108.01888479999616,
+          "val_accuracy": 1.0,
+          "val_loss": 8.027528492675628e-07
+        }
+      },
+      {
+        "parameters": 34403,
+        "peak_memory_mb": 91.71484375,
+        "restarts": [
+          {
+            "best_epoch": 63,
+            "peak_memory_mb": 90.984375,
+            "restart": 0,
+            "seconds": 117.97014249999484,
+            "val_accuracy": 1.0,
+            "val_loss": 7.867809628692158e-09
+          },
+          {
+            "best_epoch": 7,
+            "peak_memory_mb": 91.349609375,
+            "restart": 1,
+            "seconds": 38.59576519999246,
+            "val_accuracy": 0.5,
+            "val_loss": 0.6931037216186523
+          },
+          {
+            "best_epoch": 1,
+            "peak_memory_mb": 91.71484375,
+            "restart": 2,
+            "seconds": 29.80869549998897,
+            "val_accuracy": 0.498,
+            "val_loss": 0.693102668762207
+          }
+        ],
+        "rho": 5.065104687673738e-06,
+        "seconds": 186.37460319997626,
+        "seed": 8,
+        "selected_restart": 0,
+        "success": true,
+        "test_accuracy": 1.0,
+        "test_loss": 1.220670858970152e-07,
+        "validation": {
+          "best_epoch": 63,
+          "peak_memory_mb": 90.984375,
+          "restart": 0,
+          "seconds": 117.97014249999484,
+          "val_accuracy": 1.0,
+          "val_loss": 7.867809628692158e-09
+        }
+      },
+      {
+        "parameters": 34403,
+        "peak_memory_mb": 91.71484375,
+        "restarts": [
+          {
+            "best_epoch": 102,
+            "peak_memory_mb": 90.984375,
+            "restart": 0,
+            "seconds": 170.71355739999854,
+            "val_accuracy": 1.0,
+            "val_loss": 1.790512786783438e-07
+          },
+          {
+            "best_epoch": 6,
+            "peak_memory_mb": 91.349609375,
+            "restart": 1,
+            "seconds": 37.04011309999623,
+            "val_accuracy": 0.5,
+            "val_loss": 0.6931475677490234
+          },
+          {
+            "best_epoch": 35,
+            "peak_memory_mb": 91.71484375,
+            "restart": 2,
+            "seconds": 78.11725149999256,
+            "val_accuracy": 0.952,
+            "val_loss": 0.13519967269897462
+          }
+        ],
+        "rho": 6.697233402519487e-06,
+        "seconds": 285.87092199998733,
+        "seed": 9,
+        "selected_restart": 0,
+        "success": true,
+        "test_accuracy": 1.0,
+        "test_loss": 3.733557223171147e-07,
+        "validation": {
+          "best_epoch": 102,
+          "peak_memory_mb": 90.984375,
+          "restart": 0,
+          "seconds": 170.71355739999854,
+          "val_accuracy": 1.0,
+          "val_loss": 1.790512786783438e-07
+        }
+      }
+    ],
+    "stopgrad": [
+      {
+        "parameters": 59366,
+        "peak_memory_mb": 83.64599609375,
+        "restarts": [
+          {
+            "best_epoch": 28,
+            "peak_memory_mb": 82.923828125,
+            "restart": 0,
+            "seconds": 123.75418469999568,
+            "val_accuracy": 0.5,
+            "val_loss": 0.6931472625732422
+          },
+          {
+            "best_epoch": 18,
+            "peak_memory_mb": 83.64599609375,
+            "restart": 1,
+            "seconds": 98.36282449999999,
+            "val_accuracy": 0.508,
+            "val_loss": 0.6928557968139648
+          },
+          {
+            "best_epoch": 50,
+            "peak_memory_mb": 83.64599609375,
+            "restart": 2,
+            "seconds": 180.99318499999936,
+            "val_accuracy": 0.944,
+            "val_loss": 0.15604368019104004
+          }
+        ],
+        "rho": 1.045031189918518,
+        "seconds": 403.110194199995,
+        "seed": 0,
+        "selected_restart": 2,
+        "success": false,
+        "test_accuracy": 0.932,
+        "test_loss": 0.17386798238754272,
+        "validation": {
+          "best_epoch": 50,
+          "peak_memory_mb": 83.64599609375,
+          "restart": 2,
+          "seconds": 180.99318499999936,
+          "val_accuracy": 0.944,
+          "val_loss": 0.15604368019104004
+        }
+      },
+      {
+        "parameters": 59366,
+        "peak_memory_mb": 83.64599609375,
+        "restarts": [
+          {
+            "best_epoch": 40,
+            "peak_memory_mb": 82.923828125,
+            "restart": 0,
+            "seconds": 154.88851799999247,
+            "val_accuracy": 0.936,
+            "val_loss": 0.1629555253982544
+          },
+          {
+            "best_epoch": 41,
+            "peak_memory_mb": 83.64599609375,
+            "restart": 1,
+            "seconds": 158.14352579999832,
+            "val_accuracy": 0.946,
+            "val_loss": 0.12895202255249025
+          },
+          {
+            "best_epoch": 4,
+            "peak_memory_mb": 83.64599609375,
+            "restart": 2,
+            "seconds": 62.25535069999751,
+            "val_accuracy": 0.5,
+            "val_loss": 0.6931481628417969
+          }
+        ],
+        "rho": 1.0474733114242554,
+        "seconds": 375.2873944999883,
+        "seed": 1,
+        "selected_restart": 1,
+        "success": true,
+        "test_accuracy": 0.952,
+        "test_loss": 0.12973882246017457,
+        "validation": {
+          "best_epoch": 41,
+          "peak_memory_mb": 83.64599609375,
+          "restart": 1,
+          "seconds": 158.14352579999832,
+          "val_accuracy": 0.946,
+          "val_loss": 0.12895202255249025
+        }
+      },
+      {
+        "parameters": 59366,
+        "peak_memory_mb": 83.64599609375,
+        "restarts": [
+          {
+            "best_epoch": 1,
+            "peak_memory_mb": 82.923828125,
+            "restart": 0,
+            "seconds": 54.18624060000002,
+            "val_accuracy": 0.494,
+            "val_loss": 0.6930755615234375
+          },
+          {
+            "best_epoch": 5,
+            "peak_memory_mb": 83.64599609375,
+            "restart": 1,
+            "seconds": 64.57816509999975,
+            "val_accuracy": 0.514,
+            "val_loss": 0.6929764099121094
+          },
+          {
+            "best_epoch": 2,
+            "peak_memory_mb": 83.64599609375,
+            "restart": 2,
+            "seconds": 57.052665199997136,
+            "val_accuracy": 0.498,
+            "val_loss": 0.693136589050293
+          }
+        ],
+        "rho": 0.963074266910553,
+        "seconds": 175.8170708999969,
+        "seed": 2,
+        "selected_restart": 1,
+        "success": false,
+        "test_accuracy": 0.526,
+        "test_loss": 0.6925629806518555,
+        "validation": {
+          "best_epoch": 5,
+          "peak_memory_mb": 83.64599609375,
+          "restart": 1,
+          "seconds": 64.57816509999975,
+          "val_accuracy": 0.514,
+          "val_loss": 0.6929764099121094
+        }
+      },
+      {
+        "parameters": 59366,
+        "peak_memory_mb": 84.3681640625,
+        "restarts": [
+          {
+            "best_epoch": 39,
+            "peak_memory_mb": 82.923828125,
+            "restart": 0,
+            "seconds": 152.3278305999993,
+            "val_accuracy": 0.934,
+            "val_loss": 0.1417126021385193
+          },
+          {
+            "best_epoch": 3,
+            "peak_memory_mb": 83.64599609375,
+            "restart": 1,
+            "seconds": 59.275980399994296,
+            "val_accuracy": 0.522,
+            "val_loss": 0.6928673324584961
+          },
+          {
+            "best_epoch": 22,
+            "peak_memory_mb": 84.3681640625,
+            "restart": 2,
+            "seconds": 108.59701889999269,
+            "val_accuracy": 0.5,
+            "val_loss": 0.6931471328735351
+          }
+        ],
+        "rho": 0.9775305390357971,
+        "seconds": 320.2008298999863,
+        "seed": 3,
+        "selected_restart": 0,
+        "success": false,
+        "test_accuracy": 0.94,
+        "test_loss": 0.14455620098114014,
+        "validation": {
+          "best_epoch": 39,
+          "peak_memory_mb": 82.923828125,
+          "restart": 0,
+          "seconds": 152.3278305999993,
+          "val_accuracy": 0.934,
+          "val_loss": 0.1417126021385193
+        }
+      },
+      {
+        "parameters": 59366,
+        "peak_memory_mb": 83.64599609375,
+        "restarts": [
+          {
+            "best_epoch": 3,
+            "peak_memory_mb": 82.923828125,
+            "restart": 0,
+            "seconds": 59.413257000007434,
+            "val_accuracy": 0.5,
+            "val_loss": 0.6930782928466797
+          },
+          {
+            "best_epoch": 88,
+            "peak_memory_mb": 83.64599609375,
+            "restart": 1,
+            "seconds": 278.9241697000107,
+            "val_accuracy": 0.952,
+            "val_loss": 0.11001722955703735
+          },
+          {
+            "best_epoch": 25,
+            "peak_memory_mb": 83.64599609375,
+            "restart": 2,
+            "seconds": 116.53150409999944,
+            "val_accuracy": 0.51,
+            "val_loss": 0.6930179443359376
+          }
+        ],
+        "rho": 1.02003014087677,
+        "seconds": 454.86893080001755,
+        "seed": 4,
+        "selected_restart": 1,
+        "success": false,
+        "test_accuracy": 0.938,
+        "test_loss": 0.13542998337745665,
+        "validation": {
+          "best_epoch": 88,
+          "peak_memory_mb": 83.64599609375,
+          "restart": 1,
+          "seconds": 278.9241697000107,
+          "val_accuracy": 0.952,
+          "val_loss": 0.11001722955703735
+        }
+      },
+      {
+        "parameters": 59366,
+        "peak_memory_mb": 84.3681640625,
+        "restarts": [
+          {
+            "best_epoch": 43,
+            "peak_memory_mb": 82.923828125,
+            "restart": 0,
+            "seconds": 162.88287710001168,
+            "val_accuracy": 0.954,
+            "val_loss": 0.1375613832473755
+          },
+          {
+            "best_epoch": 36,
+            "peak_memory_mb": 83.64599609375,
+            "restart": 1,
+            "seconds": 144.08825860000798,
+            "val_accuracy": 0.942,
+            "val_loss": 0.14779918098449707
+          },
+          {
+            "best_epoch": 17,
+            "peak_memory_mb": 84.3681640625,
+            "restart": 2,
+            "seconds": 95.96714130000328,
+            "val_accuracy": 0.5,
+            "val_loss": 0.6931472473144531
+          }
+        ],
+        "rho": 1.0787397623062134,
+        "seconds": 402.93827700002294,
+        "seed": 5,
+        "selected_restart": 0,
+        "success": false,
+        "test_accuracy": 0.946,
+        "test_loss": 0.15004912853240968,
+        "validation": {
+          "best_epoch": 43,
+          "peak_memory_mb": 82.923828125,
+          "restart": 0,
+          "seconds": 162.88287710001168,
+          "val_accuracy": 0.954,
+          "val_loss": 0.1375613832473755
+        }
+      },
+      {
+        "parameters": 59366,
+        "peak_memory_mb": 84.3681640625,
+        "restarts": [
+          {
+            "best_epoch": 42,
+            "peak_memory_mb": 82.923828125,
+            "restart": 0,
+            "seconds": 159.81301549999625,
+            "val_accuracy": 0.932,
+            "val_loss": 0.14255613279342652
+          },
+          {
+            "best_epoch": 62,
+            "peak_memory_mb": 83.64599609375,
+            "restart": 1,
+            "seconds": 212.0590402999951,
+            "val_accuracy": 0.95,
+            "val_loss": 0.1451334238052368
+          },
+          {
+            "best_epoch": 24,
+            "peak_memory_mb": 84.3681640625,
+            "restart": 2,
+            "seconds": 113.98974910000106,
+            "val_accuracy": 0.95,
+            "val_loss": 0.13223540401458742
+          }
+        ],
+        "rho": 0.9915502667427063,
+        "seconds": 485.8618048999924,
+        "seed": 6,
+        "selected_restart": 2,
+        "success": false,
+        "test_accuracy": 0.926,
+        "test_loss": 0.1739091339111328,
+        "validation": {
+          "best_epoch": 24,
+          "peak_memory_mb": 84.3681640625,
+          "restart": 2,
+          "seconds": 113.98974910000106,
+          "val_accuracy": 0.95,
+          "val_loss": 0.13223540401458742
+        }
+      },
+      {
+        "parameters": 59366,
+        "peak_memory_mb": 84.3681640625,
+        "restarts": [
+          {
+            "best_epoch": 36,
+            "peak_memory_mb": 82.923828125,
+            "restart": 0,
+            "seconds": 144.44686310000543,
+            "val_accuracy": 0.95,
+            "val_loss": 0.12661756467819213
+          },
+          {
+            "best_epoch": 33,
+            "peak_memory_mb": 83.64599609375,
+            "restart": 1,
+            "seconds": 136.1821195000084,
+            "val_accuracy": 0.942,
+            "val_loss": 0.15434358024597167
+          },
+          {
+            "best_epoch": 50,
+            "peak_memory_mb": 84.3681640625,
+            "restart": 2,
+            "seconds": 181.570810899997,
+            "val_accuracy": 0.946,
+            "val_loss": 0.14302725076675415
+          }
+        ],
+        "rho": 0.9710891842842102,
+        "seconds": 462.19979350001086,
+        "seed": 7,
+        "selected_restart": 0,
+        "success": false,
+        "test_accuracy": 0.936,
+        "test_loss": 0.15768351078033446,
+        "validation": {
+          "best_epoch": 36,
+          "peak_memory_mb": 82.923828125,
+          "restart": 0,
+          "seconds": 144.44686310000543,
+          "val_accuracy": 0.95,
+          "val_loss": 0.12661756467819213
+        }
+      },
+      {
+        "parameters": 59366,
+        "peak_memory_mb": 83.64599609375,
+        "restarts": [
+          {
+            "best_epoch": 1,
+            "peak_memory_mb": 82.923828125,
+            "restart": 0,
+            "seconds": 53.81139129999792,
+            "val_accuracy": 0.51,
+            "val_loss": 0.6926851119995118
+          },
+          {
+            "best_epoch": 52,
+            "peak_memory_mb": 83.64599609375,
+            "restart": 1,
+            "seconds": 186.09223590001056,
+            "val_accuracy": 0.952,
+            "val_loss": 0.13997370958328248
+          },
+          {
+            "best_epoch": 21,
+            "peak_memory_mb": 83.64599609375,
+            "restart": 2,
+            "seconds": 106.01211189999594,
+            "val_accuracy": 0.502,
+            "val_loss": 0.6930011672973633
+          }
+        ],
+        "rho": 0.971138596534729,
+        "seconds": 345.91573910000443,
+        "seed": 8,
+        "selected_restart": 1,
+        "success": false,
+        "test_accuracy": 0.944,
+        "test_loss": 0.15483435654640199,
+        "validation": {
+          "best_epoch": 52,
+          "peak_memory_mb": 83.64599609375,
+          "restart": 1,
+          "seconds": 186.09223590001056,
+          "val_accuracy": 0.952,
+          "val_loss": 0.13997370958328248
+        }
+      },
+      {
+        "parameters": 59366,
+        "peak_memory_mb": 84.3681640625,
+        "restarts": [
+          {
+            "best_epoch": 55,
+            "peak_memory_mb": 82.923828125,
+            "restart": 0,
+            "seconds": 193.53131120000035,
+            "val_accuracy": 0.958,
+            "val_loss": 0.12130065155029297
+          },
+          {
+            "best_epoch": 29,
+            "peak_memory_mb": 83.64599609375,
+            "restart": 1,
+            "seconds": 126.64473310000903,
+            "val_accuracy": 0.944,
+            "val_loss": 0.1448415994644165
+          },
+          {
+            "best_epoch": 3,
+            "peak_memory_mb": 84.3681640625,
+            "restart": 2,
+            "seconds": 59.43270219999249,
+            "val_accuracy": 0.5,
+            "val_loss": 0.6928566818237305
+          }
+        ],
+        "rho": 0.9508833885192871,
+        "seconds": 379.60874650000187,
+        "seed": 9,
+        "selected_restart": 0,
+        "success": false,
+        "test_accuracy": 0.948,
+        "test_loss": 0.1361431245803833,
+        "validation": {
+          "best_epoch": 55,
+          "peak_memory_mb": 82.923828125,
+          "restart": 0,
+          "seconds": 193.53131120000035,
+          "val_accuracy": 0.958,
+          "val_loss": 0.12130065155029297
+        }
+      }
+    ]
+  },
+  "selected_recipe": "fixed"
+}

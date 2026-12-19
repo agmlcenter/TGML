@@ -1,0 +1,21 @@
+{
+  "completed": 50,
+  "deadline": 1796219226.0128975,
+  "exit_code": 0,
+  "expected": 50,
+  "finished": 1796203342.417012,
+  "gpu": "NVIDIA GeForce RTX 5060 Ti",
+  "pid": 7856,
+  "resumptions": [
+    {
+      "last_saved": 1796051545.811973,
+      "previous_deadline": 1796116329.0953214,
+      "reason": "User requested continuation after power outage; exclude downtime",
+      "remaining_seconds": 64783.283348321915,
+      "resumed_at": 1796154442.7295492
+    }
+  ],
+  "started": 1796033529.0953214,
+  "state": "finished",
+  "worker_pid": 19064
+}

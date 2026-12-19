@@ -1,0 +1,13 @@
+{
+  "seconds_per_epoch": {
+    "grit": 26.496250999996846,
+    "grit_rd": 28.122355450002942,
+    "grit_rdl": 55.96540954999364
+  },
+  "forecast_hours_per_run_sequential": {
+    "grit": 18.400174305553364,
+    "grit_rd": 19.529413506946486,
+    "grit_rdl": 38.864867743051136
+  },
+  "note": "two runs share the GPU in parallel, so wall-clock per run is higher but throughput is too"
+}

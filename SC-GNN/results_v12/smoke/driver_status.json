@@ -1,0 +1,12 @@
+{
+  "completed": 5,
+  "deadline": 1796034067.7934563,
+  "exit_code": 0,
+  "expected": 5,
+  "finished": 1796033480.4228165,
+  "gpu": "NVIDIA GeForce RTX 5060 Ti",
+  "pid": 30756,
+  "started": 1796033467.7934563,
+  "state": "finished",
+  "worker_pid": 28952
+}

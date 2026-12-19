@@ -1,0 +1,58 @@
+{
+  "config": {
+    "batch_size": 32,
+    "data_root": "D:\\SC-GNN\\SC-GNN\\data",
+    "dataset": "PROTEINS",
+    "device": "cuda",
+    "epochs": 2,
+    "hidden": 32,
+    "layers": 2,
+    "models": "gcn,st_a,st_b",
+    "output_root": "D:\\SC-GNN\\SC-GNN\\results\\smoke",
+    "runs": 1
+  },
+  "runs": {
+    "gcn": {
+      "accuracy_ci95": 0.0,
+      "accuracy_mean": 0.6071428571428571,
+      "individual": [
+        {
+          "best_epoch": 1,
+          "peak_memory_mb": 67.80517578125,
+          "seconds": 1.3290090998634696,
+          "test_accuracy": 0.6071428571428571,
+          "test_macro_f1": 0.4490161001788909,
+          "val_accuracy": 0.6666666666666666
+        }
+      ]
+    },
+    "st_a": {
+      "accuracy_ci95": 0.0,
+      "accuracy_mean": 0.6160714285714286,
+      "individual": [
+        {
+          "best_epoch": 1,
+          "peak_memory_mb": 82.81201171875,
+          "seconds": 25.30239550024271,
+          "test_accuracy": 0.6160714285714286,
+          "test_macro_f1": 0.4210842649356894,
+          "val_accuracy": 0.6216216216216216
+        }
+      ]
+    },
+    "st_b": {
+      "accuracy_ci95": 0.0,
+      "accuracy_mean": 0.625,
+      "individual": [
+        {
+          "best_epoch": 1,
+          "peak_memory_mb": 83.775390625,
+          "seconds": 25.400287700351328,
+          "test_accuracy": 0.625,
+          "test_macro_f1": 0.4431818181818182,
+          "val_accuracy": 0.6306306306306306
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "config": {
+    "batch_size": 32,
+    "cg_iterations": 12,
+    "data_root": "data\\CLRS-Bridges",
+    "device": "cuda",
+    "epochs": 2,
+    "hidden": 32,
+    "layers": 2,
+    "models": "gcn,fixed_er,st_d",
+    "output_root": "results_v2\\clrs_bridges_smoke",
+    "patience": 2,
+    "projections": 16,
+    "resume": false,
+    "seeds": "42"
+  },
+  "dataset": {
+    "positive_rate": 0.9601390024529844,
+    "test": 128,
+    "test_nodes": 64,
+    "train": 1000,
+    "train_nodes": 16,
+    "val": 128
+  },
+  "results": {
+    "fixed_er": {
+      "42": {
+        "attention_average_precision": 0.7041635575406042,
+        "attention_roc_auc": 0.9484325962085556,
+        "average_precision": 0.6896186328822549,
+        "best_epoch": 1,
+        "f1": 0.09668508287292818,
+        "roc_auc": 0.865621042891435,
+        "seconds": 5.6841395999945235,
+        "val_average_precision": 0.9979645178960805
+      }
+    },
+    "gcn": {
+      "42": {
+        "average_precision": 0.1632817576207683,
+        "best_epoch": 1,
+        "f1": 0.0,
+        "roc_auc": 0.4232928973778166,
+        "seconds": 2.240406199998688,
+        "val_average_precision": 0.9381155846400229
+      }
+    },
+    "st_d": {
+      "42": {
+        "average_precision": 0.6931638595203731,
+        "best_epoch": 2,
+        "f1": 0.6392997283428916,
+        "roc_auc": 0.8675308919827553,
+        "seconds": 5.0810249999922235,
+        "val_average_precision": 0.998465609575938
+      }
+    }
+  }
+}

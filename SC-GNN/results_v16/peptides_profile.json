@@ -1,0 +1,24 @@
+{
+  "graphs": 256,
+  "mean_cpu_seconds": {
+    "spd": 0.00058351718735139,
+    "exact": 0.001789643750015557,
+    "jl32": 0.009136022656008436,
+    "jl64": 0.012790980468849966
+  },
+  "mean_graph_relative_error": {
+    "32": 0.08917871327290866,
+    "64": 0.06306899200934296
+  },
+  "memory": {
+    "rd": {
+      "forward_mib": 125.32421875,
+      "forward_backward_mib": 125.32421875
+    },
+    "rd_learned": {
+      "forward_mib": 218.4296875,
+      "forward_backward_mib": 218.4296875
+    }
+  },
+  "batch_size": 64
+}

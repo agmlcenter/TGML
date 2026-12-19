@@ -1,0 +1,8 @@
+{
+  "best_val": 0.15493661499023437,
+  "epoch": 230,
+  "model": "gps_rwse",
+  "seconds_per_epoch": 5.678383568122217,
+  "seed": 71,
+  "updated": 1796203329.6399932
+}

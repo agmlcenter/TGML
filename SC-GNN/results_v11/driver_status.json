@@ -1,0 +1,46 @@
+{
+  "deadline": 1796011712.3781643,
+  "finished": 1795990634.755397,
+  "gpu": "NVIDIA GeForce RTX 5060 Ti",
+  "pid": 25132,
+  "stages": {
+    "clique4": {
+      "completed": 60,
+      "deadline": 1795994297.8142593,
+      "exit_code": 0,
+      "expected": 60,
+      "finished": 1795990605.9979665,
+      "started": 1795974497.815261,
+      "state": "done"
+    },
+    "cycle3": {
+      "completed": 59,
+      "deadline": 1795948712.3798633,
+      "exit_code": 0,
+      "expected": 60,
+      "finished": 1795948683.6075647,
+      "started": 1795928912.3798633,
+      "state": "incomplete"
+    },
+    "cycle4": {
+      "completed": 60,
+      "deadline": 1795968512.7028704,
+      "exit_code": 0,
+      "expected": 60,
+      "finished": 1795966487.731784,
+      "started": 1795948712.7028704,
+      "state": "done"
+    },
+    "cycle6": {
+      "completed": 60,
+      "deadline": 1795986315.4310577,
+      "exit_code": 0,
+      "expected": 60,
+      "finished": 1795974491.0672889,
+      "started": 1795966515.4310577,
+      "state": "done"
+    }
+  },
+  "started": 1795928912.3781643,
+  "state": "finished_incomplete"
+}

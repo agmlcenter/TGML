@@ -1,0 +1,37 @@
+{
+  "selected": [
+    "nci1"
+  ],
+  "table": {
+    "zinc": {
+      "status": "skipped: smoke prescreen exited 1 (dataset unavailable or loader error): zipfile.BadZipFile: File is not a zip file"
+    },
+    "peptides_struct": {
+      "status": "ok",
+      "mean_val": {
+        "local_gate": 0.3322000041802724,
+        "fixed_feature": 0.32482492597897844,
+        "fixed_er": 0.3411949543158213
+      },
+      "better": "fixed_feature",
+      "gain": 0.022200716762459112,
+      "seeds_beat": 3,
+      "n_seeds": 3,
+      "qualifies": false
+    },
+    "nci1": {
+      "status": "ok",
+      "mean_val": {
+        "local_gate": 0.23195458245248401,
+        "fixed_feature": 0.22465531252451476,
+        "fixed_er": 0.21086780222953092
+      },
+      "better": "fixed_er",
+      "gain": 0.09090909090909094,
+      "seeds_beat": 3,
+      "n_seeds": 3,
+      "qualifies": true
+    }
+  },
+  "rule": "gain >= 3% and better resistance model wins >= 2/3 seeds; top 2 by gain"
+}

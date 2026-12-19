@@ -1,0 +1,118 @@
+{
+  "config": {
+    "batch_size": 64,
+    "data_root": "data\\PowerGraph\\cascades",
+    "device": "cuda",
+    "dropout": 0.2,
+    "epochs": 1,
+    "grids": "ieee24",
+    "heads": 4,
+    "hidden": 64,
+    "layers": 3,
+    "learning_rate": 0.001,
+    "max_samples": 256,
+    "models": "gcn,local_gate,st_c",
+    "output": "results_v2\\power_smoke\\powergraph.json",
+    "patience": 1,
+    "resolved_device": "cuda",
+    "seeds": "42",
+    "tasks": "binary,regression",
+    "weight_decay": 0.0001
+  },
+  "runs": {
+    "ieee24/binary/gcn": [
+      {
+        "best_epoch": 1,
+        "parameters": 17346,
+        "peak_memory_mb": 71.28564453125,
+        "seconds": 0.7700313000241295,
+        "seed": 42,
+        "test": {
+          "accuracy": 0.7692307692307693,
+          "auroc": 0.7083333333333334,
+          "balanced_accuracy": 0.5,
+          "f1": 0.0,
+          "loss": 0.6528356075286865
+        }
+      }
+    ],
+    "ieee24/binary/local_gate": [
+      {
+        "best_epoch": 1,
+        "parameters": 42501,
+        "peak_memory_mb": 81.8623046875,
+        "seconds": 0.29513999994378537,
+        "seed": 42,
+        "test": {
+          "accuracy": 0.7692307692307693,
+          "auroc": 0.7833333333333333,
+          "balanced_accuracy": 0.5,
+          "f1": 0.0,
+          "loss": 0.5063865780830383
+        }
+      }
+    ],
+    "ieee24/binary/st_c": [
+      {
+        "best_epoch": 1,
+        "parameters": 92814,
+        "peak_memory_mb": 106.00146484375,
+        "seconds": 12.867349099949934,
+        "seed": 42,
+        "test": {
+          "accuracy": 0.7692307692307693,
+          "auroc": 0.8166666666666667,
+          "balanced_accuracy": 0.675,
+          "f1": 0.5,
+          "loss": 0.5586186647415161
+        }
+      }
+    ],
+    "ieee24/regression/gcn": [
+      {
+        "best_epoch": 1,
+        "parameters": 17281,
+        "peak_memory_mb": 71.28759765625,
+        "seconds": 0.19287499994970858,
+        "seed": 42,
+        "test": {
+          "loss": 3.9998199939727783,
+          "mae_mw": 0.03422758359318742,
+          "r2": -0.020552362597697993,
+          "rmse_mw": 0.08122349568594911
+        }
+      }
+    ],
+    "ieee24/regression/local_gate": [
+      {
+        "best_epoch": 1,
+        "parameters": 42436,
+        "peak_memory_mb": 81.869140625,
+        "seconds": 0.19154139992315322,
+        "seed": 42,
+        "test": {
+          "loss": 3.99961519241333,
+          "mae_mw": 0.040127142368314356,
+          "r2": -0.02049997800965153,
+          "rmse_mw": 0.08122141107269522
+        }
+      }
+    ],
+    "ieee24/regression/st_c": [
+      {
+        "best_epoch": 1,
+        "parameters": 92749,
+        "peak_memory_mb": 106.00830078125,
+        "seconds": 12.675771499983966,
+        "seed": 42,
+        "test": {
+          "loss": 3.976384162902832,
+          "mae_mw": 0.028672591478635486,
+          "r2": -0.014572629346951027,
+          "rmse_mw": 0.08098518925163899
+        }
+      }
+    ]
+  },
+  "source": "PowerGraph NeurIPS 2024 / Figshare file 50083479"
+}

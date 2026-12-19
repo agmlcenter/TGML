@@ -1,0 +1,128 @@
+{
+  "best": {
+    "diffwire": {
+      "dropout": 0.5,
+      "hidden": 32,
+      "layers": 3,
+      "learning_rate": 0.0003,
+      "validation_mean": 0.3684210526315789,
+      "weight_decay": 0.0
+    },
+    "fosr": {
+      "dropout": 0.5,
+      "hidden": 32,
+      "layers": 3,
+      "learning_rate": 0.0003,
+      "validation_mean": 0.3684210526315789,
+      "weight_decay": 0.0
+    },
+    "sdrf": {
+      "dropout": 0.5,
+      "hidden": 32,
+      "layers": 3,
+      "learning_rate": 0.0003,
+      "validation_mean": 0.3684210526315789,
+      "weight_decay": 0.0
+    },
+    "st_c": {
+      "dropout": 0.5,
+      "hidden": 32,
+      "layers": 3,
+      "learning_rate": 0.0003,
+      "validation_mean": 0.631578947368421,
+      "weight_decay": 0.0
+    },
+    "st_d": {
+      "dropout": 0.5,
+      "hidden": 32,
+      "layers": 3,
+      "learning_rate": 0.0003,
+      "validation_mean": 0.3684210526315789,
+      "weight_decay": 0.0
+    }
+  },
+  "config": {
+    "batch_size": 32,
+    "data_root": "data",
+    "dataset": "MUTAG",
+    "device": "cuda",
+    "epochs": 2,
+    "models": "diffwire,fosr,sdrf,st_c,st_d",
+    "output_root": "results_v2\\smoke_tuning",
+    "rewire_iterations": 2,
+    "trials": 1,
+    "tuning_runs": 1
+  },
+  "trials": {
+    "diffwire": [
+      {
+        "dropout": 0.5,
+        "hidden": 32,
+        "layers": 3,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.3684210526315789,
+        "validation_runs": [
+          0.3684210526315789
+        ],
+        "validation_std": 0.0,
+        "weight_decay": 0.0
+      }
+    ],
+    "fosr": [
+      {
+        "dropout": 0.5,
+        "hidden": 32,
+        "layers": 3,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.3684210526315789,
+        "validation_runs": [
+          0.3684210526315789
+        ],
+        "validation_std": 0.0,
+        "weight_decay": 0.0
+      }
+    ],
+    "sdrf": [
+      {
+        "dropout": 0.5,
+        "hidden": 32,
+        "layers": 3,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.3684210526315789,
+        "validation_runs": [
+          0.3684210526315789
+        ],
+        "validation_std": 0.0,
+        "weight_decay": 0.0
+      }
+    ],
+    "st_c": [
+      {
+        "dropout": 0.5,
+        "hidden": 32,
+        "layers": 3,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.631578947368421,
+        "validation_runs": [
+          0.631578947368421
+        ],
+        "validation_std": 0.0,
+        "weight_decay": 0.0
+      }
+    ],
+    "st_d": [
+      {
+        "dropout": 0.5,
+        "hidden": 32,
+        "layers": 3,
+        "learning_rate": 0.0003,
+        "validation_mean": 0.3684210526315789,
+        "validation_runs": [
+          0.3684210526315789
+        ],
+        "validation_std": 0.0,
+        "weight_decay": 0.0
+      }
+    ]
+  }
+}

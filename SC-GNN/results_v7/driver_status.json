@@ -1,0 +1,18 @@
+{
+  "gate64": {
+    "state": "done",
+    "finished": "Tue Nov 24 07:46:29 2026"
+  },
+  "echo": {
+    "state": "done",
+    "finished": "Wed Nov 25 00:12:42 2026"
+  },
+  "gate96": {
+    "state": "done",
+    "finished": "Wed Nov 25 07:02:40 2026"
+  },
+  "gate128": {
+    "state": "done",
+    "finished": "Wed Nov 25 14:50:39 2026"
+  }
+}

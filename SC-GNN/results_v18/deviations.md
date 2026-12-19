@@ -1,0 +1,2 @@
+# V18 implementation notes
+The Stanford download timed out. The OGB-hosted Hugging Face version supplies the precomputed PyG graphs and official split files. The archive is unnecessary. The training SHA-256 and the validation and test Git blob IDs were checked against OGB metadata. All three SHA-256 values are pinned for repeat runs. ROC-AUC uses sklearn on the concatenated logits over each entire split. The GD baseline is the local V15 adaptation. No seed or model exclusions at launch.

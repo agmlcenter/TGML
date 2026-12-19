@@ -1,0 +1,18 @@
+{
+  "prescreen_zinc": {
+    "state": "done",
+    "finished": "Thu Nov 26 19:19:29 2026"
+  },
+  "prescreen_peptides_struct": {
+    "state": "done",
+    "finished": "Thu Nov 26 20:33:32 2026"
+  },
+  "prescreen_nci1": {
+    "state": "done",
+    "finished": "Thu Nov 26 20:42:06 2026"
+  },
+  "full_nci1": {
+    "state": "done",
+    "finished": "Thu Nov 26 22:38:25 2026"
+  }
+}

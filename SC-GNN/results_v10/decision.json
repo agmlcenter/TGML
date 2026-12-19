@@ -1,0 +1,365 @@
+{
+  "primary": [
+    {
+      "task": "cycle3",
+      "ref": "mpnn",
+      "n": 10,
+      "diff": -0.2212122480664293,
+      "rel": 0.7940317130603937,
+      "wins": 10,
+      "complete": true,
+      "p": 0.001953125,
+      "holm": 0.015625
+    },
+    {
+      "task": "cycle3",
+      "ref": "spd",
+      "n": 10,
+      "diff": -0.1162927580058466,
+      "rel": 0.6696028455919033,
+      "wins": 10,
+      "complete": true,
+      "p": 0.001953125,
+      "holm": 0.015625
+    },
+    {
+      "task": "cycle4",
+      "ref": "mpnn",
+      "n": 10,
+      "diff": -0.1102536172496135,
+      "rel": 0.4838235066080711,
+      "wins": 10,
+      "complete": true,
+      "p": 0.001953125,
+      "holm": 0.015625
+    },
+    {
+      "task": "cycle4",
+      "ref": "spd",
+      "n": 10,
+      "diff": -0.0639309886160774,
+      "rel": 0.3521258809799431,
+      "wins": 10,
+      "complete": true,
+      "p": 0.001953125,
+      "holm": 0.015625
+    },
+    {
+      "task": "cycle5",
+      "ref": "mpnn",
+      "n": 10,
+      "diff": -0.07356676918010996,
+      "rel": 0.3745696357099567,
+      "wins": 10,
+      "complete": true,
+      "p": 0.001953125,
+      "holm": 0.015625
+    },
+    {
+      "task": "cycle5",
+      "ref": "spd",
+      "n": 10,
+      "diff": -0.026543913131633817,
+      "rel": 0.17769318095861886,
+      "wins": 10,
+      "complete": true,
+      "p": 0.001953125,
+      "holm": 0.015625
+    },
+    {
+      "task": "cycle6",
+      "ref": "mpnn",
+      "n": 10,
+      "diff": -0.04261139638189815,
+      "rel": 0.2958492171943983,
+      "wins": 10,
+      "complete": true,
+      "p": 0.001953125,
+      "holm": 0.015625
+    },
+    {
+      "task": "cycle6",
+      "ref": "spd",
+      "n": 10,
+      "diff": -0.010398117573565832,
+      "rel": 0.09299185334665892,
+      "wins": 10,
+      "complete": true,
+      "p": 0.001953125,
+      "holm": 0.015625
+    }
+  ],
+  "tasks": {
+    "cycle3": {
+      "complete": true,
+      "win": true
+    },
+    "cycle4": {
+      "complete": true,
+      "win": true
+    },
+    "cycle5": {
+      "complete": true,
+      "win": true
+    },
+    "cycle6": {
+      "complete": true,
+      "win": true
+    }
+  },
+  "secondary": [
+    {
+      "task": "tailed_triangle",
+      "ref": "mpnn",
+      "n": 10,
+      "diff": -0.19567843304748572,
+      "rel": 0.6720897633114531,
+      "wins": 10,
+      "complete": true,
+      "p": 0.001953125,
+      "holm": 0.0234375
+    },
+    {
+      "task": "tailed_triangle",
+      "ref": "spd",
+      "n": 10,
+      "diff": -0.1379827033203334,
+      "rel": 0.59104999118048,
+      "wins": 10,
+      "complete": true,
+      "p": 0.001953125,
+      "holm": 0.0234375
+    },
+    {
+      "task": "chordal_cycle",
+      "ref": "mpnn",
+      "n": 10,
+      "diff": -0.12903323279622927,
+      "rel": 0.508407503282944,
+      "wins": 10,
+      "complete": true,
+      "p": 0.001953125,
+      "holm": 0.0234375
+    },
+    {
+      "task": "chordal_cycle",
+      "ref": "spd",
+      "n": 10,
+      "diff": -0.0740751225591689,
+      "rel": 0.37253496280621046,
+      "wins": 10,
+      "complete": true,
+      "p": 0.001953125,
+      "holm": 0.0234375
+    },
+    {
+      "task": "clique4",
+      "ref": "mpnn",
+      "n": 10,
+      "diff": -0.08700996657895485,
+      "rel": 0.5364952274512098,
+      "wins": 9,
+      "complete": true,
+      "p": 0.00390625,
+      "holm": 0.0234375
+    },
+    {
+      "task": "clique4",
+      "ref": "spd",
+      "n": 10,
+      "diff": -0.0034341655812486493,
+      "rel": 0.04368812736133493,
+      "wins": 9,
+      "complete": true,
+      "p": 0.083984375,
+      "holm": 0.083984375
+    },
+    {
+      "task": "path4",
+      "ref": "mpnn",
+      "n": 10,
+      "diff": -0.0552281401859181,
+      "rel": 0.6278237523075036,
+      "wins": 10,
+      "complete": true,
+      "p": 0.001953125,
+      "holm": 0.0234375
+    },
+    {
+      "task": "path4",
+      "ref": "spd",
+      "n": 10,
+      "diff": -0.011294669904830391,
+      "rel": 0.256498163149289,
+      "wins": 10,
+      "complete": true,
+      "p": 0.001953125,
+      "holm": 0.0234375
+    },
+    {
+      "task": "triangle_rectangle",
+      "ref": "mpnn",
+      "n": 10,
+      "diff": -0.041743576322662346,
+      "rel": 0.18207288172949518,
+      "wins": 10,
+      "complete": true,
+      "p": 0.001953125,
+      "holm": 0.0234375
+    },
+    {
+      "task": "triangle_rectangle",
+      "ref": "spd",
+      "n": 10,
+      "diff": -0.015632374672910593,
+      "rel": 0.07694714818702522,
+      "wins": 10,
+      "complete": true,
+      "p": 0.001953125,
+      "holm": 0.0234375
+    },
+    {
+      "task": "zinc",
+      "ref": "mpnn",
+      "n": 10,
+      "diff": -0.09491670684814449,
+      "rel": 0.5187891841310653,
+      "wins": 10,
+      "complete": true,
+      "p": 0.001953125,
+      "holm": 0.0234375
+    },
+    {
+      "task": "zinc",
+      "ref": "spd",
+      "n": 10,
+      "diff": -0.07888591003417969,
+      "rel": 0.47257630834311426,
+      "wins": 10,
+      "complete": true,
+      "p": 0.001953125,
+      "holm": 0.0234375
+    }
+  ],
+  "secondary_tasks": {
+    "tailed_triangle": {
+      "complete": true,
+      "win": true
+    },
+    "chordal_cycle": {
+      "complete": true,
+      "win": true
+    },
+    "clique4": {
+      "complete": true,
+      "win": false
+    },
+    "path4": {
+      "complete": true,
+      "win": true
+    },
+    "triangle_rectangle": {
+      "complete": true,
+      "win": true
+    },
+    "zinc": {
+      "complete": true,
+      "win": true
+    }
+  },
+  "learned": [
+    {
+      "task": "cycle3",
+      "n": 10,
+      "diff": -0.020243041417062353,
+      "complete": true,
+      "p": 0.001953125,
+      "holm": 0.01953125
+    },
+    {
+      "task": "cycle4",
+      "n": 10,
+      "diff": -0.016013522264035573,
+      "complete": true,
+      "p": 0.001953125,
+      "holm": 0.01953125
+    },
+    {
+      "task": "cycle5",
+      "n": 10,
+      "diff": -0.0024019006422160705,
+      "complete": true,
+      "p": 0.037109375,
+      "holm": 0.259765625
+    },
+    {
+      "task": "cycle6",
+      "n": 10,
+      "diff": 1.0333953213675917e-05,
+      "complete": true,
+      "p": 0.921875,
+      "holm": 1.0
+    },
+    {
+      "task": "tailed_triangle",
+      "n": 10,
+      "diff": -0.011534007646654826,
+      "complete": true,
+      "p": 0.083984375,
+      "holm": 0.50390625
+    },
+    {
+      "task": "chordal_cycle",
+      "n": 10,
+      "diff": -0.008531794251383631,
+      "complete": true,
+      "p": 0.16015625,
+      "holm": 0.80078125
+    },
+    {
+      "task": "clique4",
+      "n": 10,
+      "diff": 0.05534978601684637,
+      "complete": true,
+      "p": 0.00390625,
+      "holm": 0.03125
+    },
+    {
+      "task": "path4",
+      "n": 10,
+      "diff": 1.0620208684683496e-05,
+      "complete": true,
+      "p": 1.0,
+      "holm": 1.0
+    },
+    {
+      "task": "triangle_rectangle",
+      "n": 10,
+      "diff": 0.0003021657853657933,
+      "complete": true,
+      "p": 0.921875,
+      "holm": 1.0
+    },
+    {
+      "task": "zinc",
+      "n": 3,
+      "diff": 0.055351725260416665,
+      "complete": false,
+      "p": NaN,
+      "holm": NaN
+    }
+  ],
+  "wins": [
+    "cycle3",
+    "cycle4",
+    "cycle5",
+    "cycle6"
+  ],
+  "secondary_wins": [
+    "tailed_triangle",
+    "chordal_cycle",
+    "path4",
+    "triangle_rectangle",
+    "zinc"
+  ]
+}

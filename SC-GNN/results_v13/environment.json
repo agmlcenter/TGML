@@ -1,0 +1,9 @@
+{
+  "time": "Wed Dec  2 23:09:33 2026",
+  "python": "3.12.7",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "torch": "2.13.0+cu130",
+  "torch_geometric": "2.7.0",
+  "cuda_available": true,
+  "gpu": "NVIDIA GeForce RTX 5060 Ti"
+}

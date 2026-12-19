@@ -1,0 +1,130 @@
+# Python virtual environments
+.clrs_venv/
+.venv/
+venv/
+env/
+ENV/
+.python-version
+
+# Python cache and build artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+build/
+dist/
+.eggs/
+pip-wheel-metadata/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Jupyter / notebooks
+.ipynb_checkpoints/
+*.ipynb_checkpoints/
+
+# IDE / editor files
+.vscode/
+.idea/
+*.code-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Local logs and temp files
+*.log
+*.tmp
+*.bak
+*.swp
+*.swo
+
+# Project generated outputs
+output/
+out/
+checkpoint/
+checkpoints/
+wandb/
+mlruns/
+
+# Large local datasets or generated data folders
+# Keep source data tracked if needed; uncomment as appropriate.
+data/
+
+# V7 scratch (keep results_v7/*.json, SUMMARY.md, environment.json, driver_status.json)
+results_v7/preflight/
+results_v7/logs/
+results_v7/checkpoints/
+results_v8/preflight/
+results_v8/logs/
+results_v8/checkpoints/
+results_v8/smoke_run/
+results_v9/preflight/
+results_v9/logs/
+results_v9/checkpoints/
+results_v9/smoke_run/
+results_v10/preflight/
+results_v10/logs/
+results_v10/smoke_run/
+
+# V12 dataset caches are regenerated locally by the runner.
+/results_v12/dataset.pt
+/results_v12/smoke/dataset.pt
+/results_v14/smoke/
+/results_v14/launcher*.err
+/results_v14/progress.json
+/results_v15/checkpoints/
+/results_v15/smoke*/
+/results_v15/*.err
+/results_v15/*.lock
+/results_v15/PAUSE
+/results_v16/**/checkpoints/
+/results_v16/*.err
+/results_v16/PAUSE
+/results_v17/checkpoints/
+/results_v17/*.err
+/results_v17/*.lock
+/results_v17/PAUSE
+/results_v17/driver_status.json
+/results_v17/progress.json
+/results_v17/DONE
+/results_v18/checkpoints/
+/results_v18/smoke*/
+/results_v18/*.err
+/results_v18/*.lock
+/results_v18/PAUSE
+/results_v18/progress.json
+/results_v18/driver_status.json
+/results_v16/*.lock
+/results_v16/progress.json
+/results_v15/progress.json
+results_v13/checkpoints/
+results_v13/logs/
+results_v13/progress/
+results_v13/preflight/
+results_v13/smoke_run/
+
+# Private material kept locally, never published
+/Paper/
+/References/
+/supervisor/
+/AESCGNN/
+/AESCGNN.ipynb
+/chatgpt.txt
+/windscribe-watchdog/
+/SC-GNN.zip
+/Revised_Proposal_SpanningTree_GNN.docx
+/PROJECT_SUMMARY.md
+/Experiment_Report_*/
+/Full_Report_*/
+/Combined_Report_*/
+/Comprehensive_Report/
+/Technical_Report/
+# Run logs contain local machine paths
+*.err
+*.pid

@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sc-gnn"
+version = "0.1.0"
+description = "Learnable spanning-tree marginal attention for graph neural networks"
+requires-python = ">=3.11"
+dependencies = [
+  "numpy>=2.0",
+  "scipy>=1.13",
+  "scikit-learn>=1.5",
+  "networkx>=3.3",
+  "pandas>=2.2",
+  "mat73>=0.65",
+  "PyYAML>=6.0",
+  "tqdm>=4.66",
+  "torch-geometric>=2.6",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=8.0"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+

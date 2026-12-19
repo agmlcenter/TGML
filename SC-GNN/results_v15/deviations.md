@@ -1,0 +1,3 @@
+# V15 implementation notes
+
+No full-run model or seed exclusions at launch. Smoke testing interrupted the first fit after epoch one and resumed in a fresh process. All nine smoke fits completed. The GD comparator adapts equation 5 of Zhang et al. to the same molecular fields and training budget. It is not an official implementation. Stop-gradient detaches the resistance features, so the zero-initialized conductance output stays at unit weight. Peak allocated GPU memory includes the resident data cache. Epoch times exclude checkpoint writes. Every smoke result is excluded from statistical analyses.

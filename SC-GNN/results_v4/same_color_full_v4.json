@@ -1,0 +1,27 @@
+{
+  "config": {
+    "batch_size": 50,
+    "data_root": "data\\same_color_v4",
+    "device": "cuda",
+    "device_obj": "cuda",
+    "dropout": 0.2,
+    "edge_learning_rate": 0.05,
+    "epochs": 120,
+    "graphs": 3000,
+    "hidden": 64,
+    "layers": 4,
+    "learning_rate": 0.01,
+    "models": "gcn,gat,local_gate,degree_gate,fixed_er,stopgrad,st_a,st_d,oracle_local,oracle_st",
+    "n": null,
+    "oracle_sweep": "results_v4\\same_color_oracle_sweep.json",
+    "output": "results_v4\\same_color_full_v4.json",
+    "patience": 20,
+    "restarts": 3,
+    "seeds": "0,1,2,3,4,5,6,7,8,9",
+    "train_graphs": 2000,
+    "val_graphs": 500
+  },
+  "reason": "No tested n through 256 satisfied oracle local <= 60% and oracle ST >= 99%.",
+  "runs": {},
+  "status": "stopped_by_preregistration"
+}

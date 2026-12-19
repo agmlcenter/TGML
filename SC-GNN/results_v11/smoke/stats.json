@@ -1,0 +1,134 @@
+{
+  "H1": [
+    {
+      "task": "cycle3",
+      "a": "rd_learned",
+      "b": "rd",
+      "n": 1,
+      "diff": 0.11368449582891949,
+      "p": null,
+      "holm": null
+    },
+    {
+      "task": "cycle3",
+      "a": "rd_learned",
+      "b": "rd_local",
+      "n": 1,
+      "diff": -0.0011119777873410674,
+      "p": null,
+      "holm": null
+    },
+    {
+      "task": "cycle4",
+      "a": "rd_learned",
+      "b": "rd",
+      "n": 0,
+      "diff": null,
+      "p": null,
+      "holm": null
+    },
+    {
+      "task": "cycle4",
+      "a": "rd_learned",
+      "b": "rd_local",
+      "n": 0,
+      "diff": null,
+      "p": null,
+      "holm": null
+    }
+  ],
+  "H2": [
+    {
+      "task": "cycle3",
+      "a": "rd",
+      "b": "rd_pair_only",
+      "n": 1,
+      "diff": -0.07793692895921611,
+      "p": null,
+      "holm": null
+    },
+    {
+      "task": "cycle3",
+      "a": "rd",
+      "b": "rd_node_only",
+      "n": 1,
+      "diff": 0.03814862784692796,
+      "p": null,
+      "holm": null
+    },
+    {
+      "task": "cycle4",
+      "a": "rd",
+      "b": "rd_pair_only",
+      "n": 0,
+      "diff": null,
+      "p": null,
+      "holm": null
+    },
+    {
+      "task": "cycle4",
+      "a": "rd",
+      "b": "rd_node_only",
+      "n": 0,
+      "diff": null,
+      "p": null,
+      "holm": null
+    },
+    {
+      "task": "cycle6",
+      "a": "rd",
+      "b": "rd_pair_only",
+      "n": 0,
+      "diff": null,
+      "p": null,
+      "holm": null
+    },
+    {
+      "task": "cycle6",
+      "a": "rd",
+      "b": "rd_node_only",
+      "n": 0,
+      "diff": null,
+      "p": null,
+      "holm": null
+    },
+    {
+      "task": "clique4",
+      "a": "rd",
+      "b": "rd_pair_only",
+      "n": 0,
+      "diff": null,
+      "p": null,
+      "holm": null
+    },
+    {
+      "task": "clique4",
+      "a": "rd",
+      "b": "rd_node_only",
+      "n": 0,
+      "diff": null,
+      "p": null,
+      "holm": null
+    }
+  ],
+  "H3": [
+    {
+      "task": "cycle6",
+      "a": "rd_learned",
+      "b": "rd",
+      "n": 0,
+      "diff": null,
+      "p": null,
+      "holm": null
+    },
+    {
+      "task": "clique4",
+      "a": "rd_learned",
+      "b": "rd",
+      "n": 0,
+      "diff": null,
+      "p": null,
+      "holm": null
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "config": {
+    "batch_size": 10,
+    "data_root": "data\\same_color_v3_exact_smoke",
+    "device": "cpu",
+    "device_obj": "cpu",
+    "dropout": 0.2,
+    "edge_learning_rate": 0.05,
+    "epochs": 1,
+    "graphs": 40,
+    "hidden": 8,
+    "layers": 2,
+    "learning_rate": 0.01,
+    "models": "gcn",
+    "output": "results_v3\\smoke_checkpoint_full.json",
+    "patience": 1,
+    "phase": "full",
+    "restart_checkpointing": "atomic checkpoint after every completed restart",
+    "restarts": 1,
+    "rho_definition": "mean first-layer decoy conductance / mean first-layer real conductance; null for ungated GCN/GAT",
+    "seeds": "0",
+    "selection": "results_v3\\smoke_exact_selection.json",
+    "split_rule": "exact uncoloured adjacency twins remain together; train/validation/test topologies are disjoint",
+    "train_graphs": 20,
+    "val_graphs": 10,
+    "warmup_epochs": 10,
+    "weight_decay": 0.0
+  },
+  "runs": {
+    "gcn": [
+      {
+        "parameters": 298,
+        "peak_memory_mb": 0.0,
+        "restarts": [
+          {
+            "best_epoch": 1,
+            "peak_memory_mb": 0.0,
+            "restart": 0,
+            "seconds": 0.11235209999904328,
+            "val_accuracy": 0.5,
+            "val_loss": 0.7048678398132324
+          }
+        ],
+        "rho": null,
+        "seconds": 0.11235209999904328,
+        "seed": 0,
+        "selected_restart": 0,
+        "success": false,
+        "test_accuracy": 0.5,
+        "test_loss": 0.6984859466552734,
+        "validation": {
+          "best_epoch": 1,
+          "peak_memory_mb": 0.0,
+          "restart": 0,
+          "seconds": 0.11235209999904328,
+          "val_accuracy": 0.5,
+          "val_loss": 0.7048678398132324
+        }
+      }
+    ]
+  },
+  "selected_recipe": "curriculum_warmup"
+}

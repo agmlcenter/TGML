@@ -1,0 +1,74 @@
+{
+  "config": {
+    "cross_edges": [
+      2
+    ],
+    "data_root": "D:\\SC-GNN\\SC-GNN\\data",
+    "device": "cuda",
+    "epochs": 3,
+    "graphs": 80,
+    "models": "gcn,fixed_er,st_a,st_b",
+    "output_root": "D:\\SC-GNN\\SC-GNN\\results\\smoke",
+    "runs": 1
+  },
+  "results": {
+    "2": {
+      "fixed_er": {
+        "accuracy_ci95": 0.0,
+        "accuracy_mean": 0.625,
+        "individual": [
+          {
+            "best_epoch": 3,
+            "peak_memory_mb": 72.34326171875,
+            "seconds": 3.2728241002187133,
+            "test_accuracy": 0.625,
+            "test_macro_f1": 0.6190476190476191,
+            "val_accuracy": 0.625
+          }
+        ]
+      },
+      "gcn": {
+        "accuracy_ci95": 0.0,
+        "accuracy_mean": 0.5,
+        "individual": [
+          {
+            "best_epoch": 1,
+            "peak_memory_mb": 69.4873046875,
+            "seconds": 0.6660186001099646,
+            "test_accuracy": 0.5,
+            "test_macro_f1": 0.3333333333333333,
+            "val_accuracy": 0.5
+          }
+        ]
+      },
+      "st_a": {
+        "accuracy_ci95": 0.0,
+        "accuracy_mean": 0.625,
+        "individual": [
+          {
+            "best_epoch": 3,
+            "peak_memory_mb": 85.1220703125,
+            "seconds": 5.333574499934912,
+            "test_accuracy": 0.625,
+            "test_macro_f1": 0.6190476190476191,
+            "val_accuracy": 0.625
+          }
+        ]
+      },
+      "st_b": {
+        "accuracy_ci95": 0.0,
+        "accuracy_mean": 0.5,
+        "individual": [
+          {
+            "best_epoch": 1,
+            "peak_memory_mb": 98.08740234375,
+            "seconds": 5.043823700398207,
+            "test_accuracy": 0.5,
+            "test_macro_f1": 0.3333333333333333,
+            "val_accuracy": 0.5
+          }
+        ]
+      }
+    }
+  }
+}

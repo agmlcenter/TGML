@@ -1,0 +1,60 @@
+{
+  "comparisons": [
+    {
+      "a": "grit_rd",
+      "b": "grit",
+      "n": 4,
+      "seeds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "mean_diff": -7.164478302001953e-05,
+      "wins": 2,
+      "t_p": 0.977350454220365,
+      "wilcoxon_p": 1.0,
+      "family": "primary"
+    },
+    {
+      "a": "grit_rdl",
+      "b": "grit_rd",
+      "n": 4,
+      "seeds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "mean_diff": 0.0016803256273269663,
+      "wins": 1,
+      "t_p": 0.7309684324284417,
+      "wilcoxon_p": 0.875,
+      "family": "secondary"
+    },
+    {
+      "a": "grit_rdl",
+      "b": "grit",
+      "n": 4,
+      "seeds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "mean_diff": 0.0016086808443069468,
+      "wins": 1,
+      "t_p": 0.5282366414533692,
+      "wilcoxon_p": 0.875,
+      "family": "secondary"
+    }
+  ],
+  "resistance_improves_grit": false,
+  "grit_rd_mean": 0.06122594690322876,
+  "below_published_grit": false,
+  "means": {
+    "grit_rd": 0.06122594690322876,
+    "grit_rdl": 0.06290627253055572,
+    "grit": 0.06129759168624878
+  }
+}

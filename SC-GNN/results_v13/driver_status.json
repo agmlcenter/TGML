@@ -1,0 +1,14 @@
+{
+  "preflight_ok": "Wed Dec  2 23:15:39 2026",
+  "started": 1796240739.47723,
+  "budget_hours": 306.32721117775,
+  "deadline": "Tue Dec 15 17:35:17 2026",
+  "kill_gate": "passed",
+  "kill_gate_detail": "grit seed0 test MAE 0.0589 vs gate 0.067",
+  "prior_budget_finished": "Wed Dec  9 20:36:51 2026",
+  "finished": "2026-12-14T08:38:18+03:30",
+  "state": "stopped_early",
+  "completed": 12,
+  "planned": 18,
+  "reason": "Post-hoc futility analysis of the primary paired t-test. See SUMMARY.md."
+}

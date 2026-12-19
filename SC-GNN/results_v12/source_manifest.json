@@ -1,0 +1,7 @@
+{
+  "results_v12/PREREGISTRATION.md": "d5a288fcc89312c48c81c1bfb070e90406499d0cb7e45c2f326d8255ec0a127f",
+  "scripts/run_v12.py": "6e674f0bd21e3a8edec962e14ff9df09cd41723bc301e9c910bcd42e81e33274",
+  "scripts/run_v12_all.py": "260516352c6ac983b457a0f6786f84d2f01d98003e9339bb93563b21f9ceed08",
+  "scripts/summarize_v12.py": "e32e0d8031335f262a70cd7dd0510e84f4f950f3bdfb1bc0cba3212786477c89",
+  "src/scgnn/real_v12.py": "8ddfbf36f173dfb203c84b78574cbbc1ecd4e15895f1f1f554418e52db04da5d"
+}

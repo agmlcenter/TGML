@@ -1,0 +1,14 @@
+{
+  "prescreen_peptides_struct": {
+    "state": "done",
+    "finished": "Wed Nov 25 21:41:57 2026"
+  },
+  "prescreen_nci1": {
+    "state": "done",
+    "finished": "Wed Nov 25 22:42:37 2026"
+  },
+  "full_nci1": {
+    "state": "done",
+    "finished": "Thu Nov 26 16:37:54 2026"
+  }
+}

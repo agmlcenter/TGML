@@ -1,0 +1,118 @@
+{
+  "config": {
+    "base_diameter": 7,
+    "batch_size": 64,
+    "deep_layers": 7,
+    "dropout": 0.1,
+    "edge_features": [
+      "active_power_flow",
+      "reactive_power_flow",
+      "released_reactance",
+      "released_line_rating"
+    ],
+    "epochs": 1,
+    "graphgps_heads": 2,
+    "hidden": 64,
+    "layers": 3,
+    "learning_rate": 0.001,
+    "models": "gcn,physical_er_gate,physical_er_feature,graphgps,st_d",
+    "node_features": [
+      "P_net",
+      "S_net",
+      "voltage_magnitude"
+    ],
+    "paper_seed_difference": "v3 uses mandated seeds 42--51",
+    "patience": 1,
+    "physical_conductance": "1/abs(edge_attr[:,2]); proxy because released X/rating appear standardized and inverse metadata is unavailable",
+    "resolved_device": "cuda",
+    "rwse_walk_length": 8,
+    "seeds": "42",
+    "split": "stratified 85/5/10 per seed",
+    "transformer_handling": "PowerGraph does not provide a line/transformer type flag; all released branches use column 2 identically",
+    "tuning": "none; one fixed budget for every model",
+    "weight_decay": 0.0001
+  },
+  "deviations": [],
+  "runs": {
+    "gcn": [
+      {
+        "best_epoch": 1,
+        "parameters": 17346,
+        "peak_memory_mb": 71.3662109375,
+        "seconds": 1.0739745000000767,
+        "seed": 42,
+        "test": {
+          "accuracy": 0.23076923076923078,
+          "auroc": 0.7083333333333334,
+          "balanced_accuracy": 0.5,
+          "f1": 0.375,
+          "loss": 0.7402631044387817
+        }
+      }
+    ],
+    "graphgps": [
+      {
+        "best_epoch": 1,
+        "parameters": 42774,
+        "peak_memory_mb": 80.27685546875,
+        "seconds": 0.3996049000002131,
+        "seed": 42,
+        "test": {
+          "accuracy": 0.5769230769230769,
+          "auroc": 0.8083333333333333,
+          "balanced_accuracy": 0.725,
+          "f1": 0.5217391304347826,
+          "loss": 0.7247549295425415
+        }
+      }
+    ],
+    "physical_er_feature": [
+      {
+        "best_epoch": 1,
+        "parameters": 43221,
+        "peak_memory_mb": 87.2978515625,
+        "seconds": 0.23608210000020335,
+        "seed": 42,
+        "test": {
+          "accuracy": 0.5769230769230769,
+          "auroc": 0.8333333333333334,
+          "balanced_accuracy": 0.6666666666666667,
+          "f1": 0.47619047619047616,
+          "loss": 0.6532068848609924
+        }
+      }
+    ],
+    "physical_er_gate": [
+      {
+        "best_epoch": 1,
+        "parameters": 25730,
+        "peak_memory_mb": 73.70458984375,
+        "seconds": 0.14645289999998568,
+        "seed": 42,
+        "test": {
+          "accuracy": 0.7307692307692307,
+          "auroc": 0.75,
+          "balanced_accuracy": 0.7666666666666666,
+          "f1": 0.5882352941176471,
+          "loss": 0.6778446435928345
+        }
+      }
+    ],
+    "st_d": [
+      {
+        "best_epoch": 1,
+        "parameters": 25859,
+        "peak_memory_mb": 77.81884765625,
+        "seconds": 1.363774999999805,
+        "seed": 42,
+        "test": {
+          "accuracy": 0.7692307692307693,
+          "auroc": 0.7416666666666667,
+          "balanced_accuracy": 0.6166666666666667,
+          "f1": 0.4,
+          "loss": 0.5746164321899414
+        }
+      }
+    ]
+  }
+}

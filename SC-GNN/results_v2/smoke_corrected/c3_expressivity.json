@@ -1,0 +1,372 @@
+{
+  "config": {
+    "device": "cuda",
+    "epochs": 80,
+    "graphs": 100,
+    "models": "gcn,gat,fixed_er,st_a,st_c,st_d",
+    "output_root": "results_v2\\smoke_corrected",
+    "runs": 1
+  },
+  "results": {
+    "fixed_er": {
+      "accuracy_ci95": 0.0,
+      "accuracy_mean": 1.0,
+      "individual": [
+        {
+          "best_epoch": 7,
+          "peak_memory_mb": 65.22314453125,
+          "seconds": 31.565411200281233,
+          "structural_diagnostics": {
+            "layers.0": {
+              "conductance_cv": 0.0,
+              "conductance_fixed_spearman": null,
+              "conductance_mean": 1.0,
+              "conductance_std": 0.0,
+              "marginal_entropy": 0.9965892417209409,
+              "marginal_fixed_spearman": 0.9347495477424752,
+              "marginal_inverse_degree_spearman": null,
+              "marginal_max": 1.0,
+              "marginal_mean": 0.6000000198682149,
+              "marginal_min": 0.5,
+              "marginal_std": 0.08660253884898823,
+              "num_edges": 150.0
+            },
+            "layers.1": {
+              "conductance_cv": 0.0,
+              "conductance_fixed_spearman": null,
+              "conductance_mean": 1.0,
+              "conductance_std": 0.0,
+              "marginal_entropy": 0.9965892417209409,
+              "marginal_fixed_spearman": 0.9347495477424752,
+              "marginal_inverse_degree_spearman": null,
+              "marginal_max": 1.0,
+              "marginal_mean": 0.6000000198682149,
+              "marginal_min": 0.5,
+              "marginal_std": 0.08660253884898823,
+              "num_edges": 150.0
+            },
+            "layers.2": {
+              "conductance_cv": 0.0,
+              "conductance_fixed_spearman": null,
+              "conductance_mean": 1.0,
+              "conductance_std": 0.0,
+              "marginal_entropy": 0.9965892417209409,
+              "marginal_fixed_spearman": 0.9347495477424752,
+              "marginal_inverse_degree_spearman": null,
+              "marginal_max": 1.0,
+              "marginal_mean": 0.6000000198682149,
+              "marginal_min": 0.5,
+              "marginal_std": 0.08660253884898823,
+              "num_edges": 150.0
+            }
+          },
+          "test_accuracy": 1.0,
+          "test_macro_f1": 1.0,
+          "val_accuracy": 1.0
+        }
+      ]
+    },
+    "gat": {
+      "accuracy_ci95": 0.0,
+      "accuracy_mean": 0.5,
+      "individual": [
+        {
+          "best_epoch": 1,
+          "peak_memory_mb": 69.03515625,
+          "seconds": 2.5258737998083234,
+          "structural_diagnostics": null,
+          "test_accuracy": 0.5,
+          "test_macro_f1": 0.3333333333333333,
+          "val_accuracy": 0.5
+        }
+      ]
+    },
+    "gcn": {
+      "accuracy_ci95": 0.0,
+      "accuracy_mean": 0.5,
+      "individual": [
+        {
+          "best_epoch": 1,
+          "peak_memory_mb": 64.8759765625,
+          "seconds": 2.5250960998237133,
+          "structural_diagnostics": null,
+          "test_accuracy": 0.5,
+          "test_macro_f1": 0.3333333333333333,
+          "val_accuracy": 0.5
+        }
+      ]
+    },
+    "st_a": {
+      "accuracy_ci95": 0.0,
+      "accuracy_mean": 1.0,
+      "individual": [
+        {
+          "best_epoch": 6,
+          "peak_memory_mb": 66.5146484375,
+          "seconds": 45.7034104000777,
+          "structural_diagnostics": {
+            "layers.0": {
+              "conductance_cv": 0.0,
+              "conductance_fixed_spearman": null,
+              "conductance_mean": 0.7421284914016724,
+              "conductance_std": 0.0,
+              "marginal_entropy": 0.9965892417209409,
+              "marginal_fixed_spearman": 0.9347495477424752,
+              "marginal_inverse_degree_spearman": null,
+              "marginal_max": 1.0,
+              "marginal_mean": 0.6000000198682149,
+              "marginal_min": 0.5,
+              "marginal_std": 0.08660253884898823,
+              "num_edges": 150.0
+            },
+            "layers.1": {
+              "conductance_cv": 0.1057945497118197,
+              "conductance_fixed_spearman": 0.9347495477424752,
+              "conductance_mean": 0.9656001528104147,
+              "conductance_std": 0.10215523336824212,
+              "marginal_entropy": 0.9959175496906326,
+              "marginal_fixed_spearman": 0.9347495477424752,
+              "marginal_inverse_degree_spearman": null,
+              "marginal_max": 1.0,
+              "marginal_mean": 0.6000000079472859,
+              "marginal_min": 0.4846019148826599,
+              "marginal_std": 0.09384666023238508,
+              "num_edges": 150.0
+            },
+            "layers.2": {
+              "conductance_cv": 0.06386990327688642,
+              "conductance_fixed_spearman": 0.26289831030257116,
+              "conductance_mean": 0.731072849035263,
+              "conductance_std": 0.04669355215624004,
+              "marginal_entropy": 0.9962265716985117,
+              "marginal_fixed_spearman": 0.9347495477424752,
+              "marginal_inverse_degree_spearman": null,
+              "marginal_max": 1.0,
+              "marginal_mean": 0.6000000099341075,
+              "marginal_min": 0.4833851754665375,
+              "marginal_std": 0.09052215702378193,
+              "num_edges": 150.0
+            }
+          },
+          "test_accuracy": 1.0,
+          "test_macro_f1": 1.0,
+          "val_accuracy": 1.0
+        }
+      ]
+    },
+    "st_c": {
+      "accuracy_ci95": 0.0,
+      "accuracy_mean": 1.0,
+      "individual": [
+        {
+          "best_epoch": 7,
+          "peak_memory_mb": 69.7548828125,
+          "seconds": 184.39666129974648,
+          "structural_diagnostics": {
+            "layers.0.heads.0": {
+              "conductance_cv": 0.0,
+              "conductance_fixed_spearman": null,
+              "conductance_mean": 0.731264591217041,
+              "conductance_std": 0.0,
+              "marginal_entropy": 0.9965892417209409,
+              "marginal_fixed_spearman": 0.9347495477424752,
+              "marginal_inverse_degree_spearman": null,
+              "marginal_max": 1.0,
+              "marginal_mean": 0.6000000198682149,
+              "marginal_min": 0.5,
+              "marginal_std": 0.08660253884898823,
+              "num_edges": 150.0
+            },
+            "layers.0.heads.1": {
+              "conductance_cv": 0.0,
+              "conductance_fixed_spearman": null,
+              "conductance_mean": 0.7139250636100769,
+              "conductance_std": 0.0,
+              "marginal_entropy": 0.9965892417209409,
+              "marginal_fixed_spearman": 0.9347495477424752,
+              "marginal_inverse_degree_spearman": null,
+              "marginal_max": 1.0,
+              "marginal_mean": 0.6000000198682149,
+              "marginal_min": 0.5,
+              "marginal_std": 0.08660253884898823,
+              "num_edges": 150.0
+            },
+            "layers.0.heads.2": {
+              "conductance_cv": 0.0,
+              "conductance_fixed_spearman": null,
+              "conductance_mean": 0.7677332162857056,
+              "conductance_std": 0.0,
+              "marginal_entropy": 0.9965892417209409,
+              "marginal_fixed_spearman": 0.9347495477424752,
+              "marginal_inverse_degree_spearman": null,
+              "marginal_max": 1.0,
+              "marginal_mean": 0.6000000198682149,
+              "marginal_min": 0.5,
+              "marginal_std": 0.08660253884898823,
+              "num_edges": 150.0
+            },
+            "layers.0.heads.3": {
+              "conductance_cv": 0.0,
+              "conductance_fixed_spearman": null,
+              "conductance_mean": 0.7584936022758484,
+              "conductance_std": 0.0,
+              "marginal_entropy": 0.9965892417209409,
+              "marginal_fixed_spearman": 0.9347495477424752,
+              "marginal_inverse_degree_spearman": null,
+              "marginal_max": 1.0,
+              "marginal_mean": 0.6000000198682149,
+              "marginal_min": 0.5,
+              "marginal_std": 0.08660253884898823,
+              "num_edges": 150.0
+            },
+            "layers.1.heads.0": {
+              "conductance_cv": 0.04214326399232153,
+              "conductance_fixed_spearman": 0.07886949309077133,
+              "conductance_mean": 0.7180371840794881,
+              "conductance_std": 0.030260430604965038,
+              "marginal_entropy": 0.9963418432368888,
+              "marginal_fixed_spearman": 0.9347495477424752,
+              "marginal_inverse_degree_spearman": null,
+              "marginal_max": 1.0,
+              "marginal_mean": 0.6000000139077505,
+              "marginal_min": 0.4930521547794342,
+              "marginal_std": 0.08932388391962422,
+              "num_edges": 150.0
+            },
+            "layers.1.heads.1": {
+              "conductance_cv": 0.10877532013586828,
+              "conductance_fixed_spearman": 0.9298810605146498,
+              "conductance_mean": 0.938979697227478,
+              "conductance_std": 0.10213781716699959,
+              "marginal_entropy": 0.9958900255848475,
+              "marginal_fixed_spearman": 0.9347495477424752,
+              "marginal_inverse_degree_spearman": null,
+              "marginal_max": 1.0,
+              "marginal_mean": 0.600000003973643,
+              "marginal_min": 0.484119176864624,
+              "marginal_std": 0.09413382016148034,
+              "num_edges": 150.0
+            },
+            "layers.1.heads.2": {
+              "conductance_cv": 0.04890623646473342,
+              "conductance_fixed_spearman": -0.25802982307474576,
+              "conductance_mean": 0.8135617713133494,
+              "conductance_std": 0.03978824436651804,
+              "marginal_entropy": 0.9968516412117822,
+              "marginal_fixed_spearman": 0.9347495477424752,
+              "marginal_inverse_degree_spearman": null,
+              "marginal_max": 1.0,
+              "marginal_mean": 0.600000003973643,
+              "marginal_min": 0.521842360496521,
+              "marginal_std": 0.08367622926200524,
+              "num_edges": 150.0
+            },
+            "layers.1.heads.3": {
+              "conductance_cv": 0.05421942815659415,
+              "conductance_fixed_spearman": -0.01703970529738887,
+              "conductance_mean": 0.6199657440185546,
+              "conductance_std": 0.03361418811736346,
+              "marginal_entropy": 0.9968415074849221,
+              "marginal_fixed_spearman": 0.9347495477424752,
+              "marginal_inverse_degree_spearman": null,
+              "marginal_max": 1.0,
+              "marginal_mean": 0.6000000079472859,
+              "marginal_min": 0.5034448504447937,
+              "marginal_std": 0.0837307984805631,
+              "num_edges": 150.0
+            },
+            "layers.2.heads.0": {
+              "conductance_cv": 0.0939888810719851,
+              "conductance_fixed_spearman": 0.8958016499198721,
+              "conductance_mean": 0.6563568572203319,
+              "conductance_std": 0.06169024659406368,
+              "marginal_entropy": 0.9962008602040179,
+              "marginal_fixed_spearman": 0.9347495477424752,
+              "marginal_inverse_degree_spearman": null,
+              "marginal_max": 1.0,
+              "marginal_mean": 0.600000011920929,
+              "marginal_min": 0.5023609399795532,
+              "marginal_std": 0.09090670576856362,
+              "num_edges": 150.0
+            },
+            "layers.2.heads.1": {
+              "conductance_cv": 0.017375865884125208,
+              "conductance_fixed_spearman": -0.6548115321425152,
+              "conductance_mean": 0.6758912801742554,
+              "conductance_std": 0.011744196236557557,
+              "marginal_entropy": 0.9966322060862153,
+              "marginal_fixed_spearman": 0.9347495477424752,
+              "marginal_inverse_degree_spearman": null,
+              "marginal_max": 1.0,
+              "marginal_mean": 0.600000011920929,
+              "marginal_min": 0.48992156982421875,
+              "marginal_std": 0.08605428481711502,
+              "num_edges": 150.0
+            },
+            "layers.2.heads.2": {
+              "conductance_cv": 0.12403527349093289,
+              "conductance_fixed_spearman": -0.25802982307474576,
+              "conductance_mean": 0.7054965774218241,
+              "conductance_std": 0.08750646092743307,
+              "marginal_entropy": 0.9971662068552993,
+              "marginal_fixed_spearman": 0.9347495477424752,
+              "marginal_inverse_degree_spearman": null,
+              "marginal_max": 1.0,
+              "marginal_mean": 0.600000015894572,
+              "marginal_min": 0.5305535197257996,
+              "marginal_std": 0.07998397053037368,
+              "num_edges": 150.0
+            },
+            "layers.2.heads.3": {
+              "conductance_cv": 0.11996510093721444,
+              "conductance_fixed_spearman": 0.9223434703033913,
+              "conductance_mean": 0.8963180541992187,
+              "conductance_std": 0.10752688584385692,
+              "marginal_entropy": 0.9958708638012321,
+              "marginal_fixed_spearman": 0.9347495477424752,
+              "marginal_inverse_degree_spearman": null,
+              "marginal_max": 1.0,
+              "marginal_mean": 0.6000000079472859,
+              "marginal_min": 0.49910789728164673,
+              "marginal_std": 0.09440923170601086,
+              "num_edges": 150.0
+            }
+          },
+          "test_accuracy": 1.0,
+          "test_macro_f1": 1.0,
+          "val_accuracy": 1.0
+        }
+      ]
+    },
+    "st_d": {
+      "accuracy_ci95": 0.0,
+      "accuracy_mean": 1.0,
+      "individual": [
+        {
+          "best_epoch": 4,
+          "peak_memory_mb": 65.6474609375,
+          "seconds": 15.341469899751246,
+          "structural_diagnostics": {
+            "layers.0": {
+              "conductance_cv": 0.0,
+              "conductance_fixed_spearman": null,
+              "conductance_mean": 0.7356436252593994,
+              "conductance_std": 0.0,
+              "marginal_entropy": 0.9965892417209409,
+              "marginal_fixed_spearman": 0.9347495477424752,
+              "marginal_inverse_degree_spearman": null,
+              "marginal_max": 1.0,
+              "marginal_mean": 0.6000000198682149,
+              "marginal_min": 0.5,
+              "marginal_std": 0.08660253884898823,
+              "num_edges": 150.0
+            }
+          },
+          "test_accuracy": 1.0,
+          "test_macro_f1": 1.0,
+          "val_accuracy": 1.0
+        }
+      ]
+    }
+  }
+}

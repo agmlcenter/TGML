@@ -1,0 +1,267 @@
+{
+  "config": {
+    "batch_size": 1024,
+    "case": "pglib_opf_case14_ieee",
+    "data_root": "D:\\SC-GNN\\SC-GNN\\data\\OPFData",
+    "device": "auto",
+    "dropout": 0.1,
+    "epochs": 60,
+    "heads": 4,
+    "hidden": 64,
+    "layers": 3,
+    "learning_rate": 0.001,
+    "max_eval_samples": 0,
+    "max_train_samples": 0,
+    "models": "gat,local_gate,fixed_er,st_a",
+    "num_groups": 1,
+    "output": "D:\\SC-GNN\\SC-GNN\\results_v2\\opfdata\\opfdata_priority.json",
+    "patience": 12,
+    "resolved_device": "cuda",
+    "seeds": "42,43,44",
+    "task": "bus-state regression",
+    "test_samples": 750,
+    "topology": true,
+    "train_samples": 13500,
+    "val_samples": 750,
+    "weight_decay": 1e-05
+  },
+  "runs": {
+    "fixed_er": [
+      {
+        "best_epoch": 60,
+        "parameters": 38565,
+        "peak_memory_mb": 152.82568359375,
+        "seconds": 6607.686109900009,
+        "seed": 42,
+        "test": {
+          "mae_mean": 0.010497359558939934,
+          "mae_per_target": [
+            0.013218061067163944,
+            0.007776658516377211
+          ],
+          "rmse_mean": 0.01497606560587883,
+          "rmse_per_target": [
+            0.01928113028407097,
+            0.010670999996364117
+          ]
+        }
+      },
+      {
+        "best_epoch": 60,
+        "parameters": 38565,
+        "peak_memory_mb": 152.82568359375,
+        "seconds": 6613.322093099938,
+        "seed": 43,
+        "test": {
+          "mae_mean": 0.010659024119377136,
+          "mae_per_target": [
+            0.013524675741791725,
+            0.007793373428285122
+          ],
+          "rmse_mean": 0.014865869656205177,
+          "rmse_per_target": [
+            0.01903609186410904,
+            0.010695647448301315
+          ]
+        }
+      },
+      {
+        "best_epoch": 60,
+        "parameters": 38565,
+        "peak_memory_mb": 152.8232421875,
+        "seconds": 6611.256551699946,
+        "seed": 44,
+        "test": {
+          "mae_mean": 0.01082204096019268,
+          "mae_per_target": [
+            0.0138262202963233,
+            0.007817860692739487
+          ],
+          "rmse_mean": 0.015188470482826233,
+          "rmse_per_target": [
+            0.019665682688355446,
+            0.01071125827729702
+          ]
+        }
+      }
+    ],
+    "gat": [
+      {
+        "best_epoch": 54,
+        "parameters": 40194,
+        "peak_memory_mb": 463.20947265625,
+        "seconds": 171.17840430000797,
+        "seed": 42,
+        "test": {
+          "mae_mean": 0.014259173534810543,
+          "mae_per_target": [
+            0.018498999997973442,
+            0.010019347071647644
+          ],
+          "rmse_mean": 0.019013701006770134,
+          "rmse_per_target": [
+            0.025509368628263474,
+            0.012518033385276794
+          ]
+        }
+      },
+      {
+        "best_epoch": 48,
+        "parameters": 40194,
+        "peak_memory_mb": 463.20947265625,
+        "seconds": 153.81003080005758,
+        "seed": 43,
+        "test": {
+          "mae_mean": 0.013972658663988113,
+          "mae_per_target": [
+            0.018062913790345192,
+            0.00988240260630846
+          ],
+          "rmse_mean": 0.019454702734947205,
+          "rmse_per_target": [
+            0.026276802644133568,
+            0.012632603757083416
+          ]
+        }
+      },
+      {
+        "best_epoch": 50,
+        "parameters": 40194,
+        "peak_memory_mb": 463.10400390625,
+        "seconds": 150.96768060000613,
+        "seed": 44,
+        "test": {
+          "mae_mean": 0.013494342565536499,
+          "mae_per_target": [
+            0.01739368587732315,
+            0.009595000185072422
+          ],
+          "rmse_mean": 0.01907891035079956,
+          "rmse_per_target": [
+            0.02575247548520565,
+            0.012405346147716045
+          ]
+        }
+      }
+    ],
+    "local_gate": [
+      {
+        "best_epoch": 60,
+        "parameters": 38565,
+        "peak_memory_mb": 217.45458984375,
+        "seconds": 152.06132839992642,
+        "seed": 42,
+        "test": {
+          "mae_mean": 0.010827429592609406,
+          "mae_per_target": [
+            0.014024309813976288,
+            0.007630548905581236
+          ],
+          "rmse_mean": 0.015431519597768784,
+          "rmse_per_target": [
+            0.01995767652988434,
+            0.010905362665653229
+          ]
+        }
+      },
+      {
+        "best_epoch": 56,
+        "parameters": 38565,
+        "peak_memory_mb": 217.45458984375,
+        "seconds": 151.62872109992895,
+        "seed": 43,
+        "test": {
+          "mae_mean": 0.01087114866822958,
+          "mae_per_target": [
+            0.014130126684904099,
+            0.007612171117216349
+          ],
+          "rmse_mean": 0.01545717567205429,
+          "rmse_per_target": [
+            0.019954374060034752,
+            0.010959976352751255
+          ]
+        }
+      },
+      {
+        "best_epoch": 53,
+        "parameters": 38565,
+        "peak_memory_mb": 217.43359375,
+        "seconds": 151.8085588000249,
+        "seed": 44,
+        "test": {
+          "mae_mean": 0.011014172807335854,
+          "mae_per_target": [
+            0.013959712348878384,
+            0.008068632334470749
+          ],
+          "rmse_mean": 0.015504129230976105,
+          "rmse_per_target": [
+            0.019900990650057793,
+            0.011107266880571842
+          ]
+        }
+      }
+    ],
+    "st_a": [
+      {
+        "best_epoch": 60,
+        "parameters": 38565,
+        "peak_memory_mb": 235.12744140625,
+        "seconds": 10462.703615200007,
+        "seed": 42,
+        "test": {
+          "mae_mean": 0.009531098417937756,
+          "mae_per_target": [
+            0.011688759550452232,
+            0.007373437751084566
+          ],
+          "rmse_mean": 0.01310202106833458,
+          "rmse_per_target": [
+            0.01576833613216877,
+            0.010435706935822964
+          ]
+        }
+      },
+      {
+        "best_epoch": 59,
+        "parameters": 38565,
+        "peak_memory_mb": 235.12744140625,
+        "seconds": 10532.243610800011,
+        "seed": 43,
+        "test": {
+          "mae_mean": 0.009711295366287231,
+          "mae_per_target": [
+            0.012197187170386314,
+            0.007225402630865574
+          ],
+          "rmse_mean": 0.013457797467708588,
+          "rmse_per_target": [
+            0.01658255234360695,
+            0.010333042591810226
+          ]
+        }
+      },
+      {
+        "best_epoch": 59,
+        "parameters": 38565,
+        "peak_memory_mb": 235.1083984375,
+        "seconds": 10513.467810199829,
+        "seed": 44,
+        "test": {
+          "mae_mean": 0.009906144812703133,
+          "mae_per_target": [
+            0.012389405630528927,
+            0.007422883529216051
+          ],
+          "rmse_mean": 0.01356503739953041,
+          "rmse_per_target": [
+            0.016667567193508148,
+            0.010462506674230099
+          ]
+        }
+      }
+    ]
+  },
+  "source": "PyG 2.7 OPFDataset; aigrids/OPFData_raw mirror"
+}

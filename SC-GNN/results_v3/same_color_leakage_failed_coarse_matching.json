@@ -1,0 +1,95 @@
+{
+  "config": {
+    "batch_size": 64,
+    "data_root": "D:\\SC-GNN\\SC-GNN\\data\\same_color_v3",
+    "epochs": 50,
+    "graphs": 2000,
+    "hidden": 64,
+    "k_values": "10,20,32",
+    "layers": 4,
+    "learning_rate": 0.001,
+    "output": "D:\\SC-GNN\\SC-GNN\\results_v3\\same_color_leakage.json",
+    "patience": 10,
+    "seeds": "0,1,2,3,4",
+    "sizes": "24,40,64"
+  },
+  "pass": null,
+  "runs": {
+    "n24_k10": [
+      {
+        "best_val_accuracy": 0.695,
+        "seed": 0,
+        "test_accuracy": 0.605
+      },
+      {
+        "best_val_accuracy": 0.63,
+        "seed": 1,
+        "test_accuracy": 0.665
+      },
+      {
+        "best_val_accuracy": 0.665,
+        "seed": 2,
+        "test_accuracy": 0.62
+      },
+      {
+        "best_val_accuracy": 0.665,
+        "seed": 3,
+        "test_accuracy": 0.66
+      },
+      {
+        "best_val_accuracy": 0.6,
+        "seed": 4,
+        "test_accuracy": 0.58
+      }
+    ],
+    "n40_k20": [
+      {
+        "best_val_accuracy": 0.57,
+        "seed": 0,
+        "test_accuracy": 0.515
+      },
+      {
+        "best_val_accuracy": 0.59,
+        "seed": 1,
+        "test_accuracy": 0.575
+      },
+      {
+        "best_val_accuracy": 0.59,
+        "seed": 2,
+        "test_accuracy": 0.595
+      },
+      {
+        "best_val_accuracy": 0.545,
+        "seed": 3,
+        "test_accuracy": 0.475
+      },
+      {
+        "best_val_accuracy": 0.61,
+        "seed": 4,
+        "test_accuracy": 0.555
+      }
+    ],
+    "n64_k32": [
+      {
+        "best_val_accuracy": 0.555,
+        "seed": 0,
+        "test_accuracy": 0.54
+      },
+      {
+        "best_val_accuracy": 0.59,
+        "seed": 1,
+        "test_accuracy": 0.55
+      },
+      {
+        "best_val_accuracy": 0.535,
+        "seed": 2,
+        "test_accuracy": 0.5
+      },
+      {
+        "best_val_accuracy": 0.535,
+        "seed": 3,
+        "test_accuracy": 0.535
+      }
+    ]
+  }
+}

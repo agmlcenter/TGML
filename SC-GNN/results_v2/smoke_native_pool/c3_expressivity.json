@@ -1,0 +1,85 @@
+{
+  "config": {
+    "device": "cuda",
+    "epochs": 1,
+    "graphs": 20,
+    "models": "gcn,fixed_er",
+    "output_root": "results_v2\\smoke_native_pool",
+    "runs": 1
+  },
+  "results": {
+    "fixed_er": {
+      "accuracy_ci95": 0.0,
+      "accuracy_mean": 0.5,
+      "individual": [
+        {
+          "best_epoch": 1,
+          "peak_memory_mb": 64.58984375,
+          "seconds": 0.4361451002769172,
+          "structural_diagnostics": {
+            "layers.0": {
+              "conductance_cv": 0.0,
+              "conductance_fixed_spearman": null,
+              "conductance_mean": 1.0,
+              "conductance_std": 0.0,
+              "marginal_entropy": 0.996589241720941,
+              "marginal_fixed_spearman": 0.9359019226174954,
+              "marginal_inverse_degree_spearman": null,
+              "marginal_max": 1.0,
+              "marginal_mean": 0.6000000198682149,
+              "marginal_min": 0.5,
+              "marginal_std": 0.08660253884898823,
+              "num_edges": 30.0
+            },
+            "layers.1": {
+              "conductance_cv": 0.0,
+              "conductance_fixed_spearman": null,
+              "conductance_mean": 1.0,
+              "conductance_std": 0.0,
+              "marginal_entropy": 0.996589241720941,
+              "marginal_fixed_spearman": 0.9359019226174954,
+              "marginal_inverse_degree_spearman": null,
+              "marginal_max": 1.0,
+              "marginal_mean": 0.6000000198682149,
+              "marginal_min": 0.5,
+              "marginal_std": 0.08660253884898823,
+              "num_edges": 30.0
+            },
+            "layers.2": {
+              "conductance_cv": 0.0,
+              "conductance_fixed_spearman": null,
+              "conductance_mean": 1.0,
+              "conductance_std": 0.0,
+              "marginal_entropy": 0.996589241720941,
+              "marginal_fixed_spearman": 0.9359019226174954,
+              "marginal_inverse_degree_spearman": null,
+              "marginal_max": 1.0,
+              "marginal_mean": 0.6000000198682149,
+              "marginal_min": 0.5,
+              "marginal_std": 0.08660253884898823,
+              "num_edges": 30.0
+            }
+          },
+          "test_accuracy": 0.5,
+          "test_macro_f1": 0.3333333333333333,
+          "val_accuracy": 0.5
+        }
+      ]
+    },
+    "gcn": {
+      "accuracy_ci95": 0.0,
+      "accuracy_mean": 0.5,
+      "individual": [
+        {
+          "best_epoch": 1,
+          "peak_memory_mb": 64.40771484375,
+          "seconds": 0.5721904002130032,
+          "structural_diagnostics": null,
+          "test_accuracy": 0.5,
+          "test_macro_f1": 0.3333333333333333,
+          "val_accuracy": 0.5
+        }
+      ]
+    }
+  }
+}

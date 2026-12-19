@@ -1,0 +1,124 @@
+{
+  "config": {
+    "batch_size": 20,
+    "deep_layers": 4,
+    "device": "cuda",
+    "dropout": 0.1,
+    "epochs": 1,
+    "hidden": 16,
+    "layers": 2,
+    "learning_rates": "0.003",
+    "models": "st_a,deep_gat,graphgps",
+    "output": "results_v2\\critical_link\\smoke.json",
+    "patience": 1,
+    "resolved_device": "cuda",
+    "seeds": "42",
+    "test_graphs": 20,
+    "train_graphs": 40,
+    "val_graphs": 20,
+    "weight_decay": 1e-05
+  },
+  "results": {
+    "deep_gat": [
+      {
+        "best_epoch": 1,
+        "feature_ood": {
+          "accuracy": 0.5
+        },
+        "id": {
+          "accuracy": 0.5
+        },
+        "seconds": 0.2968259999761358,
+        "seed": 42,
+        "selected_learning_rate": 0.003,
+        "topology_ood": {
+          "accuracy": 0.5
+        },
+        "val_accuracy": 0.5
+      }
+    ],
+    "graphgps": [
+      {
+        "best_epoch": 1,
+        "feature_ood": {
+          "accuracy": 0.5
+        },
+        "id": {
+          "accuracy": 0.5
+        },
+        "seconds": 0.22240540001075715,
+        "seed": 42,
+        "selected_learning_rate": 0.003,
+        "topology_ood": {
+          "accuracy": 0.5
+        },
+        "val_accuracy": 0.5
+      }
+    ],
+    "st_a": [
+      {
+        "best_epoch": 1,
+        "feature_ood": {
+          "accuracy": 0.5,
+          "conductance_spearman": 0.1610207079636307
+        },
+        "id": {
+          "accuracy": 0.5,
+          "conductance_spearman": 0.245180158129276
+        },
+        "seconds": 1.6078632000135258,
+        "seed": 42,
+        "selected_learning_rate": 0.003,
+        "topology_ood": {
+          "accuracy": 0.5,
+          "conductance_spearman": 0.23247556592802607
+        },
+        "val_accuracy": 0.5
+      }
+    ]
+  },
+  "summary": {
+    "deep_gat": {
+      "feature_ood": {
+        "accuracy_ci95": 0.0,
+        "accuracy_mean": 0.5
+      },
+      "id": {
+        "accuracy_ci95": 0.0,
+        "accuracy_mean": 0.5
+      },
+      "topology_ood": {
+        "accuracy_ci95": 0.0,
+        "accuracy_mean": 0.5
+      }
+    },
+    "graphgps": {
+      "feature_ood": {
+        "accuracy_ci95": 0.0,
+        "accuracy_mean": 0.5
+      },
+      "id": {
+        "accuracy_ci95": 0.0,
+        "accuracy_mean": 0.5
+      },
+      "topology_ood": {
+        "accuracy_ci95": 0.0,
+        "accuracy_mean": 0.5
+      }
+    },
+    "st_a": {
+      "feature_ood": {
+        "accuracy_ci95": 0.0,
+        "accuracy_mean": 0.5
+      },
+      "id": {
+        "accuracy_ci95": 0.0,
+        "accuracy_mean": 0.5
+      },
+      "topology_ood": {
+        "accuracy_ci95": 0.0,
+        "accuracy_mean": 0.5
+      }
+    }
+  }
+}

@@ -128,3 +128,10 @@ results_v13/smoke_run/
 # Run logs contain local machine paths
 *.err
 *.pid
+/results_v19/checkpoints/
+/results_v19/smoke/
+/results_v19/*.err
+/results_v19/*.log
+/results_v19/*.lock
+/results_v19/PAUSE
+/results_v19/driver_status.json

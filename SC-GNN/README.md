@@ -27,9 +27,14 @@ per-seed JSON files in the same folder.
 | Table 5 | Exact vs JL+PCG resistance, time and memory | `results_v16` | `scripts/run_v16_all.py` |
 | Table 6 | GRIT (+ resistance) on ZINC-12k | `results_v13` | `scripts/run_v13_all.py` |
 | Figure 1, Sec. 5.2 gradients | Conductance diagnostics | `results_v17` | `scripts/run_v17.py`, `scripts/make_paper_figure1.py` |
+| Post-hoc tables (decoy-centrality signal, walk reconstruction), statistics of T, confidence intervals | Exact CPU computations, no training | `results_paper_v2` | `scripts/paper_v2_analyses.py` |
 
 Folders `results`, `results_v2` to `results_v4`, `results_v9` and `results_v14`
 hold earlier exploratory rounds that the paper does not use as evidence.
+
+`results_v19` holds the preregistration of a follow-up round on ZINC-12k (pair/node
+ablation, walk-count controls, a published training recipe; `scripts/run_v19_all.py`).
+Its results are not part of the paper.
 
 ## Tests
 
@@ -38,8 +43,9 @@ pip install -r requirements.txt   # install PyTorch for your platform first
 PYTHONPATH=src pytest tests
 ```
 
-`tests/test_paper_theory.py` checks every formula in Section 3 of the paper
-against the implementation in float64. It covers the closed-form derivative of
+`tests/test_paper_theory.py` and `tests/test_paper_theory_v2.py` check every
+statement in Section 3 of the paper against the implementation in float64 and,
+where feasible, against brute-force enumeration of spanning trees. It covers the closed-form derivative of
 spanning centrality, the conservation lemma, the cycle and clique formulas,
 and a finite-difference `gradcheck` of the differentiable resistance layer.
 It runs on CPU in a few seconds.

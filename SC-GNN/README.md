@@ -1,5 +1,8 @@
 # Effective Resistance in Graph Neural Networks: Theory and Controlled Experiments
 
+By zahed Rahmati & Aminreza Najafinia
+
+
 Code, study protocols, deviation logs and per-seed results for the paper
 *Effective Resistance in Graph Neural Networks: Theory and Controlled
 Experiments* by Zahed Rahmati and Aminreza Najafinia.

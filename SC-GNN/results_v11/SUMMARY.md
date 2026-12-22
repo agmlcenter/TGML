@@ -12,7 +12,7 @@ Incomplete comparisons are not significance claims. See PREREGISTRATION.md.
 | rd_stopgrad | 10 | 0.059942 ± 0.002942 | 132870 (41605) | 0.482 | 371 | 52: 0.05694, 53: 0.06097, 54: 0.05599, 55: 0.06757, 56: 0.05715, 57: 0.05671, 58: 0.06566, 59: 0.05647, 60: 0.06223, 61: 0.05974 |
 | rd_pair_only | 10 | 0.066193 ± 0.003724 | 91265 (192) | 0.217 | 369 | 52: 0.06905, 53: 0.06529, 54: 0.05687, 55: 0.06497, 56: 0.06071, 57: 0.06462, 58: 0.06653, 59: 0.06771, 60: 0.07595, 61: 0.07023 |
 | rd_node_only | 10 | 0.153658 ± 0.003951 | 91265 (1280) | 0.208 | 325 | 52: 0.15138, 53: 0.14975, 54: 0.14859, 55: 0.16144, 56: 0.15369, 57: 0.15452, 58: 0.15326, 59: 0.14599, 60: 0.16405, 61: 0.15391 |
-| rd_local | 9 | 0.032286 ± 0.002652 | 132870 (0) | 0.318 | 522 | 52: 0.03128, 53: 0.02875, 54: 0.03146, 55: 0.03761, 56: 0.03080, 57: 0.03870, 58: 0.03162, 59: 0.03021, 60: 0.03016 |
+| rd_local | 10 | 0.031549 ± 0.002863 | 132870 (0) | 0.317 | 522 | 52: 0.03128, 53: 0.02875, 54: 0.03146, 55: 0.03761, 56: 0.03080, 57: 0.03870, 58: 0.03162, 59: 0.03021, 60: 0.03016, 61: 0.02491 |
 ## cycle4
 
 | Model | n/10 | Mean ± 95% t CI | Params (inactive) | s/epoch | Peak MB | Per-seed test scores |
@@ -48,10 +48,10 @@ Incomplete comparisons are not significance claims. See PREREGISTRATION.md.
 
 | Task | Comparison | n | Mean difference | Exact p | Holm p |
 |---|---|---|---|---|---|
-| cycle3 | rd_learned − rd | 10 | -0.013478514527033802 | 0.083984375 | 0.16796875 |
-| cycle3 | rd_learned − rd_local | 9 | 0.01368131431409575 | None | None |
-| cycle4 | rd_learned − rd | 10 | -0.010645549744351626 | 0.00390625 | 0.015625 |
-| cycle4 | rd_learned − rd_local | 10 | 0.010103227644153556 | 0.02734375 | 0.08203125 |
+| cycle3 | rd_learned − rd | 10 | -0.013478514527033802 | 0.083984375 | 0.083984375 |
+| cycle3 | rd_learned − rd_local | 10 | 0.01462498546501901 | 0.001953125 | 0.0078125 |
+| cycle4 | rd_learned − rd | 10 | -0.010645549744351626 | 0.00390625 | 0.01171875 |
+| cycle4 | rd_learned − rd_local | 10 | 0.010103227644153556 | 0.02734375 | 0.0546875 |
 
 ## H2
 
@@ -73,4 +73,4 @@ Incomplete comparisons are not significance claims. See PREREGISTRATION.md.
 | cycle6 | rd_learned − rd | 10 | 0.0007345351984955756 | 0.130859375 | 0.130859375 |
 | clique4 | rd_learned − rd | 10 | 0.020135718555084864 | 0.009765625 | 0.01953125 |
 
-Completed: 239/240. Missing/unfinished runs are listed in missing.json.
+Completed: 240/240. Missing/unfinished runs are listed in missing.json.

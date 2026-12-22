@@ -209,11 +209,15 @@
       "own_gain_edges_in_4clique": 0.3905094453426981,
       "edges_in_4clique": 343,
       "own_gain_edges_in_no_triangle": 0.628980840281162,
-      "edges_in_no_triangle": 9945
+      "edges_in_no_triangle": 9945,
+      "min_eig_median": 0.2544195132551921,
+      "min_eig_min": 0.14279984223514994
     },
     "zinc_test": {
       "own_gain_mean": 0.8920085321691996,
-      "frac_eig_below_half": 0.0019296763007777625
+      "frac_eig_below_half": 0.0019296763007777625,
+      "min_eig_median": 0.7499999999999993,
+      "min_eig_min": 0.4999999999999992
     }
   },
   "rrwp": {
@@ -225,35 +229,35 @@
         "p90_rel_error_all_pairs": 0.8022254710851198,
         "median_rel_error_within2": 0.13724922839506237,
         "p90_rel_error_within2": 0.3666766689529042,
-        "median_bound_mu_tilde_pow_K": 0.9467159182348536
+        "median_walk_bound": 0.9402802457328198
       },
       "K8": {
         "median_rel_error_all_pairs": 0.4647742821288751,
         "p90_rel_error_all_pairs": 0.7346791700536841,
         "median_rel_error_within2": 0.07136469874963883,
         "p90_rel_error_within2": 0.26669889264732355,
-        "median_bound_mu_tilde_pow_K": 0.8962710299068157
+        "median_walk_bound": 0.8901782763124642
       },
       "K12": {
         "median_rel_error_all_pairs": 0.38848292146978725,
         "p90_rel_error_all_pairs": 0.6807811730755585,
         "median_rel_error_within2": 0.0489286253460805,
         "p90_rel_error_within2": 0.21358081082764938,
-        "median_bound_mu_tilde_pow_K": 0.8485140511934374
+        "median_walk_bound": 0.8427459443867982
       },
       "K16": {
         "median_rel_error_all_pairs": 0.33198279669161934,
         "p90_rel_error_all_pairs": 0.6343588018298337,
         "median_rel_error_within2": 0.037274374076098196,
         "p90_rel_error_within2": 0.17950956081211777,
-        "median_bound_mu_tilde_pow_K": 0.8033017592924101
+        "median_walk_bound": 0.7978410007667165
       },
       "K20": {
         "median_rel_error_all_pairs": 0.28804283189489277,
         "p90_rel_error_all_pairs": 0.5924726237780003,
         "median_rel_error_within2": 0.0296582107575709,
         "p90_rel_error_within2": 0.15551824446214907,
-        "median_bound_mu_tilde_pow_K": 0.7604985628974686
+        "median_walk_bound": 0.755328775881067
       }
     },
     "probe": {
@@ -293,19 +297,19 @@
       ]
     },
     "v11_cycle3_learned_minus_local": {
-      "n": 9,
-      "mean": 0.013680000000000001,
+      "n": 10,
+      "mean": 0.014624000000000002,
       "ci95": [
-        -0.001321920666926383,
-        0.028681920666926385
+        0.0012889122893760905,
+        0.027959087710623914
       ]
     },
     "v11_cycle3_local_minus_rd": {
-      "n": 9,
-      "mean": -0.027822222222222217,
+      "n": 10,
+      "mean": -0.028101999999999995,
       "ci95": [
-        -0.03184483325628325,
-        -0.023799611188161186
+        -0.03168781650926078,
+        -0.024516183490739214
       ]
     },
     "v11_cycle4_learned_minus_rd": {

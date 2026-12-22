@@ -149,7 +149,7 @@ def zinc_graphs():
 def response():
     out = {}
     raw = sio.loadmat(str(ROOT / "data/count_v10/graphlet.mat")); adjs = raw["A"][0]
-    stats = {"own_gain_mean": [], "frac_eig_below_half": [], "n_minus_k_over_m": []}
+    stats = {"own_gain_mean": [], "frac_eig_below_half": [], "n_minus_k_over_m": []}; low = []
     in_clique, in_no_triangle = [], []
     for i in raw["test_idx"][0].astype(int)[:500]:
         a = np.asarray(adjs[i].todense() if sp.issparse(adjs[i]) else adjs[i], dtype=float)
@@ -157,7 +157,7 @@ def response():
             continue
         t, edges = response_operator(a); eig = np.linalg.eigvals(t).real
         stats["own_gain_mean"].append(np.diag(t).mean()); stats["frac_eig_below_half"].append((eig < 0.5).mean())
-        stats["n_minus_k_over_m"].append(np.trace(t) / len(edges))
+        stats["n_minus_k_over_m"].append(np.trace(t) / len(edges)); low.append(eig.min())
         a2 = a @ a
         for j, (u, v) in enumerate(edges):
             common = np.where((a[u] > 0) & (a[v] > 0))[0]
@@ -170,11 +170,14 @@ def response():
     out["counting"].update(own_gain_edges_in_4clique=float(np.mean(in_clique)), edges_in_4clique=len(in_clique),
                            own_gain_edges_in_no_triangle=float(np.mean(in_no_triangle)),
                            edges_in_no_triangle=len(in_no_triangle))
-    stats = {"own_gain_mean": [], "frac_eig_below_half": []}
+    out["counting"].update(min_eig_median=float(np.median(low)), min_eig_min=float(min(low)))
+    stats = {"own_gain_mean": [], "frac_eig_below_half": []}; low = []
     for a in zinc_graphs():
         t, _ = response_operator(a); eig = np.linalg.eigvals(t).real
         stats["own_gain_mean"].append(np.diag(t).mean()); stats["frac_eig_below_half"].append((eig < 0.5).mean())
+        low.append(eig.min())
     out["zinc_test"] = {k: float(np.mean(v)) for k, v in stats.items()}
+    out["zinc_test"].update(min_eig_median=float(np.median(low)), min_eig_min=float(min(low)))
     return out
 
 
@@ -196,7 +199,7 @@ def rrwp():
         mu_t = max(abs(x) for x in mu if abs(abs(x) - 1) > 1e-9)
         for k in ks:
             r_hat = 0.5 * (rho[:k].sum(0) + rho[:k + 1].sum(0)); e = np.abs(r - r_hat) / r
-            rel[k]["all"].append(e[off]); rel[k]["within2"].append(e[off & (dist <= 2)]); bound[k].append(mu_t ** k)
+            rel[k]["all"].append(e[off]); rel[k]["within2"].append(e[off & (dist <= 2)]); bound[k].append(mu_t ** k * (1 + mu_t) / 2)
         pw = np.stack(powers)                                        # [t, u, v]
         iu, iv = np.where(off)
         feats.append(np.concatenate([pw[:, iu, iv].T, pw[:, iv, iu].T, pw[:, iu, iu].T, pw[:, iv, iv].T], 1))
@@ -207,7 +210,7 @@ def rrwp():
         out["reconstruction"][f"K{k}"] = {
             "median_rel_error_all_pairs": float(np.median(a_)), "p90_rel_error_all_pairs": float(np.quantile(a_, .9)),
             "median_rel_error_within2": float(np.median(w_)), "p90_rel_error_within2": float(np.quantile(w_, .9)),
-            "median_bound_mu_tilde_pow_K": float(np.median(bound[k]))}
+            "median_walk_bound": float(np.median(bound[k]))}
     x, y, g = np.concatenate(feats), np.concatenate(target), np.concatenate(graph_id)
     train, test = g < 700, g >= 700; out["probe"] = {}
     for k in ks:                                                    # same walk steps t = 0..K as R_hat_K

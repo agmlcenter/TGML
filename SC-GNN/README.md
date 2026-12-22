@@ -26,15 +26,15 @@ per-seed JSON files in the same folder.
 | Table 4 | Learned conductances and controls | `results_v11` | `scripts/run_v11_all.py` |
 | Table 5 | Exact vs JL+PCG resistance, time and memory | `results_v16` | `scripts/run_v16_all.py` |
 | Table 6 | GRIT (+ resistance) on ZINC-12k | `results_v13` | `scripts/run_v13_all.py` |
+| Attribution table (ZINC-12k: pair/node ablation, walk-count controls) | Stage A of V19 | `results_v19` | `scripts/run_v19_all.py` |
 | Figure 1, Sec. 5.2 gradients | Conductance diagnostics | `results_v17` | `scripts/run_v17.py`, `scripts/make_paper_figure1.py` |
 | Post-hoc tables (decoy-centrality signal, walk reconstruction), statistics of T, confidence intervals | Exact CPU computations, no training | `results_paper_v2` | `scripts/paper_v2_analyses.py` |
 
 Folders `results`, `results_v2` to `results_v4`, `results_v9` and `results_v14`
 hold earlier exploratory rounds that the paper does not use as evidence.
 
-`results_v19` holds the preregistration of a follow-up round on ZINC-12k (pair/node
-ablation, walk-count controls, a published training recipe; `scripts/run_v19_all.py`).
-Its results are not part of the paper.
+`results_v19` also preregisters a second stage (three models under a published
+training recipe). That stage is not finished and is not part of the paper.
 
 ## Tests
 

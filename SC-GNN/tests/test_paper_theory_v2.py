@@ -190,7 +190,7 @@ def test_walk_expansion_and_truncation_bound(name):
     for k in (3, 6, 12, 20):
         rho = walk_terms(adj, k + 1); r_hat = 0.5 * (rho[:k].sum(0) + rho[:k + 1].sum(0))
         off = ~np.eye(n, dtype=bool)
-        assert np.all(np.abs(r - r_hat)[off] <= mu_tilde ** k * r[off] + 1e-12)
+        assert np.all(np.abs(r - r_hat)[off] <= mu_tilde ** k * (1 + mu_tilde) / 2 * r[off] + 1e-12)
     if name == "nonbipartite":
         assert np.allclose(walk_terms(adj, 4000).sum(0), r, atol=1e-8)
 
@@ -284,3 +284,50 @@ def test_first_order_decoy_excess_in_class_zero_is_exactly_n2_minus_4_over_24(n)
         n0, n1 = int((decoys == 1).sum()), int((decoys == 2).sum()); h = n // 2
         assert n0 == h ** 3 and n1 * 6 == h ** 3 * (h ** 2 - 1)
         assert np.isclose(n1 / n0, (n ** 2 - 4) / 24)
+
+
+# ------------------------------------------- Theorem 3(vi) and Corollary 7 of the Computing manuscript
+@pytest.mark.parametrize("seed", range(12))
+def test_response_operator_is_invertible_and_resistances_determine_conductances(seed):
+    rng = np.random.default_rng(seed); n = 7
+    edges = edge_list(random_connected(n, 11, seed)); w = np.exp(rng.normal(size=len(edges)))
+    assert np.linalg.eigvals(response_operator(n, edges, w)).real.min() > 1e-6
+    b = incidence(n, edges); b = b if b.shape[0] == len(edges) else b.T
+    target = np.log(np.diag(b @ np.linalg.pinv(laplacian(n, edges, w)) @ b.T)); s = np.zeros(len(edges))
+    for _ in range(400):                                             # damped Newton from unit conductances
+        cur = np.log(np.diag(b @ np.linalg.pinv(laplacian(n, edges, np.exp(s))) @ b.T))
+        step = np.linalg.solve(response_operator(n, edges, np.exp(s)), cur - target)
+        s = s + step * min(1.0, 0.5 / np.abs(step).max())
+        if np.abs(step).max() < 1e-12:
+            break
+    assert np.allclose(s, np.log(w), atol=1e-7)
+
+
+def test_response_operator_is_singular_with_parallel_edges():
+    edges = [(0, 1), (0, 1), (1, 2), (0, 2)]
+    assert abs(np.linalg.det(response_operator(3, edges, np.array([1.0, 2.0, 1.5, 0.7])))) < 1e-12
+
+
+@pytest.mark.parametrize("seed", range(12))
+def test_average_distance_from_separate_rescaling_of_edges(seed):
+    rng = np.random.default_rng(100 + seed); n = 8; m = 8 + seed % 6
+    edges = edge_list(random_connected(n, m, seed)); m = len(edges); s = rng.normal(size=m) * 1.5
+    x, q = np.polynomial.legendre.leggauss(60)
+    bar = sum(qi / 2 * response_operator(n, edges, np.exp((xi + 1) / 2 * s)) for xi, qi in zip(x, q))
+    assert np.isclose(np.abs(bar - np.eye(m)).sum(), 2 * (m - n + 1), atol=1e-8)
+    b = incidence(n, edges); b = b if b.shape[0] == m else b.T
+    log_r = lambda w: np.log(np.diag(b @ np.linalg.pinv(laplacian(n, edges, w)) @ b.T))
+    gap = np.abs(log_r(np.exp(s)) - log_r(np.ones(m)) + s)
+    assert gap.sum() <= (m - n + 1) * (s.max() - s.min()) + 1e-8
+
+
+@pytest.mark.parametrize("n", [12, 16])
+def test_decoy_sum_bound_and_threshold_for_all_conductances(n):
+    for data in make_cycle_barrier(n, 6, seed=n):
+        nn, edges, real, kappa, label = task_graph(data)
+        for eps in (1e-3, 24 / (n * n - 4), 0.3, 1.0, 5.0):
+            total = np.diag(transfer_matrix(nn, edges, np.where(real, 1.0, eps)))[~real].sum()
+            if label == 0:
+                assert total < 1 + eps * (n * n - 4) / 24
+            else:
+                assert total >= 2 - 1e-9

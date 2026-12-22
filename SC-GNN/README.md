@@ -1,40 +1,44 @@
-# When and How Does Effective Resistance Help Graph Neural Networks?
+# Effective Resistance in Graph Neural Networks: Theory and Controlled Experiments
 
-Code, preregistrations, deviation logs and per-seed results for the paper
-*When and How Does Effective Resistance Help Graph Neural Networks? From
-Spanning-Tree Message Passing to Learnable Pairwise Conductances*
-(Rahmati and Najafinia).
+Code, study protocols, deviation logs and per-seed results for the paper
+*Effective Resistance in Graph Neural Networks: Theory and Controlled
+Experiments* by Zahed Rahmati and Aminreza Najafinia.
 
-Every experiment ran in a numbered round `results_vN/`. Before each round, a
-`PREREGISTRATION.md` froze the models, seeds, comparisons and success
-criteria. Changes made during a run are logged in `deviations.md`, and results
-are never overwritten. Each folder's `SUMMARY.md` is generated from the
-per-seed JSON files in the same folder.
+Every experiment ran in a numbered round `results_vN/`. A round reported in the
+paper has an internal protocol, `PREREGISTRATION.md`, with its models, data and,
+for confirmatory comparisons, its hypotheses and tests. These protocols were
+not filed with an external registry, and they became public together with the
+results. Changes made during a run are in `deviations.md`. `SUMMARY.md` is
+generated from the per-seed JSON files in the same folder.
 
 ## Where each result in the paper comes from
 
-| Paper | Content | Folder | Runner |
+Table numbers with an S refer to Online Resource 1.
+
+| Paper | Content | Folder | Script |
 |---|---|---|---|
-| Table 1, cycle task | Spanning-tree message weights, synthetic barrier | `results_v7` | `scripts/run_v7_all.py` |
-| Table 1, OPF | OPFData case118 / case500 | `results_v5` | `scripts/run_opf_scaling_v5.py` |
-| Table 1, PowerGraph | IEEE24, step-matched audit | `results_v6` | `scripts/run_low_data_v6.py` |
-| Table 1, NCI1 | TUDataset NCI1 | `results_v8` | `scripts/run_v8_all.py` |
-| Table 2 | I2-GNN substructure counting, ZINC-12k | `results_v10` | `scripts/run_v10_all.py` |
-| Table 3, ZINC replication | rd vs GINE+RWSE / GPS+RWSE | `results_v12` | `scripts/run_v12_all.py` |
-| Table 3, Peptides-struct | Pair GNN variants, Graphormer-GD adaptation | `results_v15`, `results_v18` | `scripts/run_v15_all.py`, `scripts/run_v18_all.py` |
-| Table 3, ogbg-molhiv | Pair GNN variants | `results_v18` | `scripts/run_v18_all.py` |
-| Table 4 | Learned conductances and controls | `results_v11` | `scripts/run_v11_all.py` |
-| Table 5 | Exact vs JL+PCG resistance, time and memory | `results_v16` | `scripts/run_v16_all.py` |
-| Table 6 | GRIT (+ resistance) on ZINC-12k | `results_v13` | `scripts/run_v13_all.py` |
-| Attribution table (ZINC-12k: pair/node ablation, walk-count controls) | Stage A of V19 | `results_v19` | `scripts/run_v19_all.py` |
-| Figure 1, Sec. 5.2 gradients | Conductance diagnostics | `results_v17` | `scripts/run_v17.py`, `scripts/make_paper_figure1.py` |
-| Post-hoc tables (decoy-centrality signal, walk reconstruction), statistics of T, confidence intervals | Exact CPU computations, no training | `results_paper_v2` | `scripts/paper_v2_analyses.py` |
+| Table 1, coloured cycle task | Centralities as message weights | `results_v7` | `scripts/run_v7_all.py` |
+| Table 1, optimal power flow | OPFData, 118 and 500 buses | `results_v5` | `scripts/run_opf_scaling_v5.py` |
+| Table 1, PowerGraph | IEEE24 with 20% of the training data | `results_v6` | `scripts/run_low_data_v6.py` |
+| Table 1, NCI1 | Graph classification | `results_v8` | `scripts/run_v8_all.py` |
+| Table 2; Table 3, ZINC-12k; Table S5 | Substructure counting and ZINC-12k | `results_v10` | `scripts/run_v10_all.py` |
+| Table 3, Peptides-struct, sum readout | Pair network and controls | `results_v15` | `scripts/run_v15_all.py` |
+| Table 3, Peptides-struct, mean readout; ogbg-molhiv | Pair network and controls | `results_v18` | `scripts/run_v18_all.py` |
+| Table 4 | Source of the gain on ZINC-12k | `results_v19` (stage A) | `scripts/run_v19_all.py` |
+| Table 5, Table S4 | Learned conductances and controls | `results_v11` | `scripts/run_v11_all.py` |
+| Section 7.3, RD-Local on ZINC-12k | Local rescaling | `results_v12` | `scripts/run_v12_all.py` |
+| Table 6 | Exact and approximate resistance, time and memory | `results_v16` | `scripts/run_v16_all.py` |
+| Table 7 | Resistance in GRIT | `results_v13` | `scripts/run_v13_all.py` |
+| Figures 1 and 2 | Examples; learned conductances | `results_v17` | `scripts/make_computing_figures.py` |
+| Tables S1 and S2, response operator, intervals | CPU computations without training | `results_paper_v2` | `scripts/paper_v2_analyses.py` |
+| Section S2, smaller cycle graphs and fixed task-dependent conductances | Earlier round of the cycle task | `results_v5` | `scripts/run_cycle_v5.py` |
+| Section S2, conductances per layer | Diagnostics | `results_v6`, `results_v17` | `scripts/run_cycle_diagnostics_v6.py`, `scripts/run_v17.py` |
 
-Folders `results`, `results_v2` to `results_v4`, `results_v9` and `results_v14`
-hold earlier exploratory rounds that the paper does not use as evidence.
-
-`results_v19` also preregisters a second stage (three models under a published
-training recipe). That stage is not finished and is not part of the paper.
+The names of the models in the paper and in the code are matched in Section S3
+of Online Resource 1. The other result folders hold earlier rounds; Section S4
+of Online Resource 1 describes them. The protocol of `results_v19` contains a
+second stage with a longer training schedule, which is not finished and not
+part of the paper.
 
 ## Tests
 
@@ -43,27 +47,30 @@ pip install -r requirements.txt   # install PyTorch for your platform first
 PYTHONPATH=src pytest tests
 ```
 
-`tests/test_paper_theory.py` and `tests/test_paper_theory_v2.py` check every
-statement in Section 3 of the paper against the implementation in float64 and,
-where feasible, against brute-force enumeration of spanning trees. It covers the closed-form derivative of
-spanning centrality, the conservation lemma, the cycle and clique formulas,
-and a finite-difference `gradcheck` of the differentiable resistance layer.
-It runs on CPU in a few seconds.
+`tests/test_paper_theory.py` and `tests/test_paper_theory_v2.py` check the main
+statements of Sections 4 and 5 numerically, where feasible against a complete
+enumeration of spanning trees, and check the gradients of the resistance layer.
+They run on a CPU in a few seconds.
 
 ## Running a round
 
-Each round is a single resumable driver. It checkpoints every epoch, skips
-completed seeds and can be stopped and restarted at any time. All runs used
-seeds 42-51 (or the seeds named in the preregistration) on one RTX 5060 Ti.
-For example:
+Each round has one driver that can be stopped and restarted. It skips finished
+seeds and continues interrupted ones from their checkpoints. The runs used one
+NVIDIA RTX 5060 Ti. For example:
 
 ```bash
 python scripts/run_v18_all.py
 ```
 
-On Windows, `Resume_V15.cmd` to `Resume_V18.cmd` start rounds 15 to 18 and
-`Pause_*.cmd` pause them between epochs. Read the round's `README.md` or
-`RUN_V*.md` for dataset downloads and its smoke test.
+On Windows, `Resume_V15.cmd` to `Resume_V19.cmd` start rounds 15 to 19, and the
+`Pause_*.cmd` files pause them. The `README.md` or `RUN_V*.md` of a round
+describes its data and its smoke test.
+
+## Licence
+
+The code is released under the MIT licence (`LICENSE`). Third-party code and
+its licences are listed in `THIRD_PARTY_NOTICES.md`. The datasets keep the
+licences of their authors.
 
 ## Earlier exploratory experiments
 
